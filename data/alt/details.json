@@ -141,11 +141,11 @@
    "Bittime",
    "Bitvavo",
    "Gate",
-   "HTX",
    "Kraken",
    "KuCoin",
    "MEXC",
    "Mudrex",
+   "TokoCrypto",
    "Toobit"
   ],
   "cex_count": 14,
@@ -160,7 +160,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xade00c28244d5ce17d72e40330b1c318cd12b7c3",
-  "fetched": "2026-11-25T17:14:06.017168+00:00",
+  "fetched": "2026-11-28T15:32:05.269675+00:00",
   "genesis": "2017-07-01",
   "github": "https://github.com/heyauradev",
   "homepage": "https://www.heyaura.com/",
@@ -217,6 +217,49 @@
   "twitter_followers": null,
   "watchers": 382
  },
+ "alphabet-coinbase-tokenized-stock": {
+  "categories": [
+   "Tokenized Assets",
+   "Tokenized Stocks",
+   "Real World Assets (RWA)",
+   "Base Ecosystem",
+   "Coinbase Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Matcha (Base)",
+   "Nami",
+   "Solidly V3 (Base)",
+   "o1 Launchpad"
+  ],
+  "cex_count": 5,
+  "chat": null,
+  "commits_4w": null,
+  "description": "About Alphabet (Coinbase Tokenized Stock) (GOOGLc)\n\nAlphabet (Coinbase Tokenized Stock) is an onchain certificate that provides economic exposure to shares of Alphabet through a tokenized security issued by Coinbase Onchain SPV Ltd in the Abu Dhabi Global Market (ADGM).\n\nEach token initially represents a 1:1 beneficial interest in shares held in a segregated custody account with a regulated broker-dealer and custodian. The applicable share-to-token ratio may change over time to reflect reinvested distributions, fees, taxes, corporate actions, and other adjustments.\n\nThe token can be held and transferred through supported blockchain networks and used in decentralized finance markets. Dividends and other distributions received on the underlying shares are generally reinvested, after applicable taxes, fees, and expenses, with the resulting economic benefit reflected through an adjustment to the share-to-token ratio.\n\nWhat Is Alphabet (Coinbase Tokenized Stock)?\n\nAlphabet (Coinbase Tokenized Stock) is part of Coinbase's onchain capital-markets infrastructure, designed to represent traditional financial instruments as regulated digital securities.\n\nThe token is a certificate over shares rather than a direct investment in Alphabet. Each token represents a proportional beneficial interest in the pool of underlying shares and related property held on trust by Coinbase Onchain SPV Ltd. The underlying shares are held in segregated custody, while Onchain Marketplace Ltd operates the tok",
+  "dex": [
+   "Aerodrome Slipstream 3",
+   "PancakeSwap V3 (Base)",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/token/0xb2000000000000000000002D0BA3164cc74f58B7",
+  "fetched": "2026-11-28T15:35:40.763416+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.coinbase.com/tokenize",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/coinbase",
+  "twitter_followers": null,
+  "watchers": 100
+ },
  "altura": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -231,14 +274,13 @@
    "Base Native"
   ],
   "cex": [
-   "BingX",
    "Gate",
    "HTX",
    "KuCoin",
    "LBank",
    "MEXC"
   ],
-  "cex_count": 6,
+  "cex_count": 5,
   "chat": null,
   "commits_4w": null,
   "description": "What is Altura (ALU)?\n\nAltura is revolutionizing the gaming industry by making it easy to build, scale, and monetize Web3 and AI-powered games. By combining blockchain technology with cutting-edge artificial intelligence, Altura enables developers to create immersive gaming experiences with intelligent non-player characters (NPCs) and dynamic in-game assets.\n\nWhy use Altura?\n\nSimplify Web3 and AI Integration: Implementing blockchain and AI technologies can be complex and time-consuming. Altura's developer-friendly APIs and SDKs simplify this process, allowing you to deploy your Web3 stack and integrate AI features efficiently.\n\nSave Time and Resources: Altura's solutions help reduce development costs and streamline your process, so you can focus on building and enhancing your game.\n\nConnect with a Vibrant Community: Promote your game to a large audience of gamers, developers, and Web3 enthusiasts through Altura's marketplace and community tools. List and sell your NFTs where thousands of players buy, sell, and trade daily.\n\nBuild with Confidence: Altura's built-in authentication tools and support for multiple blockchains and NFT standards help you build a secure and trustworthy NFT economy for your game.",
@@ -249,7 +291,7 @@
   ],
   "discord": "https://discord.gg/GgQWeK8jmS",
   "explorer": "https://bscscan.com/token/0x8263cd1601fe73c066bf49cc09841f35348e3be0",
-  "fetched": "2026-11-27T04:17:56.710492+00:00",
+  "fetched": "2026-11-28T15:34:27.815120+00:00",
   "genesis": null,
   "github": "https://github.com/alturanft",
   "homepage": "https://www.altura.com/",
@@ -264,7 +306,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/altura",
   "twitter_followers": null,
-  "watchers": 113411
+  "watchers": 113407
  },
  "anthropic-bstocks-tokenized-stock": {
   "categories": [
@@ -705,45 +747,6 @@
   "twitter_followers": null,
   "watchers": 6178
  },
- "bobo-coin-2": {
-  "categories": [
-   "Solana Ecosystem",
-   "Meme",
-   "Solana Meme",
-   "Pump.fun Ecosystem",
-   "4chan-Themed"
-  ],
-  "cex": [
-   "KCEX",
-   "LBank",
-   "MEXC",
-   "XT.COM"
-  ],
-  "cex_count": 4,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Bobo Coin is a meme Solana token based off of Bobo the Bear. Bobo the Bear is a meme character associated with bearish markets and is often posted on 4chan's /biz/ board. It originated in 2018 and has since gained popularity with over 40,000 mentions. Bobo is commonly shared alongside Apu Apustaja and Pepe the Frog memes to satirize poor investment choices and express pessimism in financial markets.",
-  "dex": [
-   "PumpSwap"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump",
-  "fetched": "2026-11-25T04:56:59.627392+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://bobothebear.io",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/bobocouncil",
-  "twitter_followers": null,
-  "watchers": 436
- },
  "brickken": {
   "categories": [
    "Tokenized Assets",
@@ -1063,7 +1066,7 @@
    "Bitunix",
    "BloFin"
   ],
-  "cex_count": 32,
+  "cex_count": 33,
   "chat": "https://docs.cookie.community/cookie-dao",
   "commits_4w": null,
   "description": "Cookie DAO is the largest AI agents index and a data layer for AI and humans. It created crypto\u2019s first AI Agents index, [cookie.fun](http://cookie.fun/), giving investors and traders a top-level overview of the AI agents market. It eliminates the need to blindly invest in hundreds of new AI agents by providing data that allows for informed and targeted investments. Real-time analytics make powerful decision-making easier and safer for traders to laser-pick the most promising agents to invest in or spot market and sentiment shifts in real time.\n\nBased on 7TB of live data feeds, Cookie DAO is building the primary infrastructure for AI agents-driven reality. Cookie DAO is the first project on the market to aggregate and index live data of all AI agents, presenting it in human\u2014and AI-friendly formats\u2014index dashboards and agent APIs.\n\nCookie DAO is powered by the COOKIE token, which guarantees that Cookie DAO keeps gathering and indexing the growing amount of AI agent data. It is a utility token that that grants access to the token-gated sections of the [cookie.fun](http://cookie.fun) index and is required for AI agents that plug into the Cookie DAO APIs.",
@@ -1076,7 +1079,7 @@
   ],
   "discord": "https://discord.com/invite/XKhHrHtSHK",
   "explorer": "https://bscscan.com/token/0xc0041ef357b183448b235a8ea73ce4e4ec8c265f",
-  "fetched": "2026-11-27T04:17:59.887479+00:00",
+  "fetched": "2026-11-28T15:34:21.331259+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.cookie.fun/",
@@ -1092,7 +1095,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/cookiedotfun",
   "twitter_followers": null,
-  "watchers": 33270
+  "watchers": 33271
  },
  "coq-inu": {
   "categories": [
@@ -1184,57 +1187,6 @@
   "twitter_followers": null,
   "watchers": 1364
  },
- "deapcoin": {
-  "categories": [
-   "Entertainment",
-   "Gaming (GameFi)",
-   "NFT",
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "Avalanche Ecosystem",
-   "Play To Earn",
-   "Ethereum Ecosystem",
-   "Gaming Platform"
-  ],
-  "cex": [
-   "Gate",
-   "Indodax",
-   "Kanga Global",
-   "MEXC",
-   "OKJ"
-  ],
-  "cex_count": 5,
-  "chat": "https://t.me/DEAP001",
-  "commits_4w": null,
-  "description": "The entertaining platform \u201cPlayMining\u201d allows users to acquire the cryptocurrency through enjoying games and cartoons that are available for free on the platform; simultaneously, the roles and goods within will be sold as the cryptocurrency, and used for second transaction among users through Digital Art Auction, which adopts ERC721 private blockchain to manage securely users cryptocurrency. The ERC20-based token DEP will be used for transaction, within which the part of it will be return to the creators. The concept of distributing cryptocurrency to users can attract a large amount of users across the world to participate in, and thereby building the DEP ecosystem.",
-  "dex": [
-   "ApeSwap",
-   "KnightSwap",
-   "Mdex BSC",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x1a3496c18d558bd9c6c8f609e1b129f67ab08163",
-  "fetched": "2026-11-25T05:00:42.351986+00:00",
-  "genesis": null,
-  "github": "https://github.com/Digita-Entertainment-Asset/DEP",
-  "homepage": "https://dea.sg/",
-  "platforms": [
-   "avalanche",
-   "binance-smart-chain",
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/DEAPcoin_group",
-  "telegram_users": null,
-  "twitter": "https://x.com/PlayMining_SG",
-  "twitter_followers": null,
-  "watchers": 10316
- },
  "debridge": {
   "categories": [
    "Solana Ecosystem",
@@ -1283,6 +1235,47 @@
   "twitter_followers": null,
   "watchers": 5937
  },
+ "diem": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "Base Native",
+   "Venice Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Aero Volatile (Base)",
+   "Coinbase Exchange"
+  ],
+  "cex_count": 3,
+  "chat": "https://www.youtube.com/@askvenice",
+  "commits_4w": null,
+  "description": "DIEM transforms AI compute from a service you rent into an onchain asset you own: tokenized intelligence. Each Diem token represents $1 per day of Venice API capacity that never expires and never changes value. \nDIEM are ERC20 tokens on Base and can be transferred, traded, and staked. DIEM can only be minted by locking staked VVV (sVVV), making DIEM and VVV a foundational assets for onchain AI.\nTokenizing intelligence with DIEM creates new possibilities:\n\nDevelopers/agents: 1 DIEM = $1/day Venice API access, forever\nVVV holders: Monetize unused compute as DIEM \u2192 earn yield \u2192 buy back later to unlock VVV\nApps: Fixed AI costs, guaranteed capacity, no variable API bills\nOnchain economy: Agents own their intelligence, DeFi collateralizes compute\n\nMinting DIEM with VVV creates a brand-new onchain building block for AI \u2013 programmable, composable compute\n",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Aerodrome Slipstream 3",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/address/0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
+  "fetched": "2026-11-28T15:31:58.105583+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://venice.ai",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 33.33,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/AskVenice",
+  "twitter_followers": null,
+  "watchers": 1477
+ },
  "dmt-nat": {
   "categories": [
    "Ethereum Ecosystem",
@@ -1315,73 +1308,6 @@
   "twitter": "https://x.com/natgmi",
   "twitter_followers": null,
   "watchers": 1187
- },
- "dodo": {
-  "categories": [
-   "Decentralized Exchange (DEX)",
-   "Exchange-based Tokens",
-   "Decentralized Finance (DeFi)",
-   "BNB Chain Ecosystem",
-   "Binance Launchpool",
-   "Polygon Ecosystem",
-   "Near Protocol Ecosystem",
-   "Arbitrum Ecosystem",
-   "Ethereum Ecosystem",
-   "DWF Labs Portfolio",
-   "Coinbase Ventures Portfolio",
-   "Alameda Research Portfolio",
-   "DeFiance Capital Portfolio",
-   "Pantera Capital Portfolio",
-   "Aurora Ecosystem",
-   "Energi Ecosystem",
-   "YZi Labs (Prev. Binance Labs) Portfolio",
-   "Galaxy Digital Portfolio",
-   "Made in China"
-  ],
-  "cex": [
-   "BTCC",
-   "Biconomy.com",
-   "Binance",
-   "BingX",
-   "Bitget",
-   "Bitrue",
-   "Bittime",
-   "Bitunix",
-   "Bitvavo",
-   "CoinUp.io",
-   "Coinone",
-   "DODO (BSC)"
-  ],
-  "cex_count": 31,
-  "chat": null,
-  "commits_4w": null,
-  "description": "DODO is a Decentralized Exchange (DEX) running on Ethereum and Binance Smart Chain.&nbsp;\n\nDeveloped by the DODO team, Proactive Market Maker (PMM) is an oracle-aided algorithm with an advanced pricing formula that provides contract-fillable liquidity. Traders get lower slippage with PMM than Automated Market Maker (AMM).\n\nPMM leverages price oracles to retrieve accurate market prices of assets as input. It then aims to provide sufficient liquidity near the market price for every asset. The result is that liquidity decreases rapidly when far away from the market price. The following graphs compare the price curves of DODO (PMM) and Uniswap (AMM).",
-  "dex": [
-   "PancakeSwap (v2)",
-   "PancakeSwap V1 (BSC)",
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V2 (Ethereum)"
-  ],
-  "discord": "https://discord.com/invite/tyKReUK",
-  "explorer": "https://etherscan.io/token/0x43dfc4159d86f3a37a5a4b3d4580b888ad7d4ddd",
-  "fetched": "2026-11-25T11:31:01.498339+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://dodoex.io/",
-  "platforms": [
-   "arbitrum-one",
-   "aurora",
-   "binance-smart-chain",
-   "energi"
-  ],
-  "reddit": "https://www.reddit.com/r/DodoEx/",
-  "sentiment_up": 33.33,
-  "stars": null,
-  "telegram": "https://t.me/dodoex_official",
-  "telegram_users": null,
-  "twitter": "https://x.com/BreederDodo",
-  "twitter_followers": null,
-  "watchers": 38699
  },
  "dogwifjob": {
   "categories": [
@@ -1620,7 +1546,7 @@
   ],
   "discord": null,
   "explorer": "https://tonscan.org/address/EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp",
-  "fetched": "2026-11-25T05:01:55.523145+00:00",
+  "fetched": "2026-11-28T15:33:18.075777+00:00",
   "genesis": null,
   "github": "https://github.com/evaafi",
   "homepage": "https://app.evaa.finance/",
@@ -1629,74 +1555,13 @@
    "the-open-network"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": 70.0,
   "stars": null,
   "telegram": "https://t.me/evaaprotocol",
   "telegram_users": null,
   "twitter": "https://x.com/evaaprotocol",
   "twitter_followers": null,
-  "watchers": 4432
- },
- "flock-2": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Base Ecosystem",
-   "AI Applications",
-   "Binance Alpha Spotlight",
-   "HyperEVM Ecosystem",
-   "x402 Ecosystem",
-   "Base Native",
-   "Robinhood Ecosystem"
-  ],
-  "cex": [
-   "Aero Slipstream (Base)",
-   "Biconomy.com",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bitkub",
-   "Bitrue",
-   "Bitvavo",
-   "BloFin",
-   "Bybit",
-   "Coinbase Exchange",
-   "Coinone"
-  ],
-  "cex_count": 25,
-  "chat": "https://flock-io.medium.com/",
-  "commits_4w": null,
-  "description": "FLock.io is a decentralised AI model training and validation network. It breaks down the walled gardens of model creation and development from the few tech companies by making compute, data contribution, and training composable. The team consists of cutting-edge researchers, including several CS PhDs from the University of Oxford. It is backed by leading investors: DCG, Lightspeed Faction, Volt, Tagus, OKX Ventures, etc.",
-  "dex": [
-   "Aerodrome (Base)",
-   "Aerodrome SlipStream",
-   "Pancakeswap Infinity CLMM (BSC)",
-   "Raydium (CLMM)",
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://basescan.org/token/0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691",
-  "fetched": "2026-11-25T05:01:52.281210+00:00",
-  "genesis": null,
-  "github": "https://github.com/FLock-io",
-  "homepage": "https://flock.io/",
-  "platforms": [
-   "base",
-   "binance-smart-chain",
-   "ethereum",
-   "hyperevm"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/flock_io_community",
-  "telegram_users": null,
-  "twitter": "https://x.com/flock_io",
-  "twitter_followers": null,
-  "watchers": 5161
+  "watchers": 4504
  },
  "forta": {
   "categories": [
@@ -1828,38 +1693,6 @@
   "twitter": "https://x.com/GeorgePlayClash",
   "twitter_followers": null,
   "watchers": 1284
- },
- "golden-butterfly-sacred-armor": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Meme",
-   "Chinese Meme"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": null,
-  "commits_4w": null,
-  "description": "\u91d1\u8776\u5723\u7532\nDung Beetle International Alliance \u00b7 1,000 Iron Army Members Holding 100,000 Tokens + 150 Core Foundation Members Holding 300,000 Tokens\nNational Offline Promotion: Over 70 Offline Promotion Workshops Operating Simultaneously\nPangu has enabled countless people to witness that \"community is power\". Today, the Dung Beetle ecosystem features a more mature model, a clearer closed loop, and more determined executors!\n\n\ud83d\udfe9 Transaction Tax Mechanism (3% charged on both buying and selling sides)\n\u00b7 1% \u2192 Used for repurchase and burning of Dung Beetle tokens\n\u00b7 1% \u2192 Used to purchase Dung Beetle tokens to form LP, which flows back to the Dung Beetle liquidity pool\n\u00b7 1% \u2192 Dividends for token holders (distributed in Dung Beetle tokens to holders with no less than 20,000 tokens held)\n\n\u2705 Ecological Supporting Partners\n\u00b7 \ud83d\udd39 Butterfly Platform ecological support (traffic + technical empowerment)\n\u00b7 \ud83d\udd39 Professional market value management team &amp; market maker (stable market protection)\n\u00b7 \ud83d\udd39 Joint consolidation by the consensus iron army of Dung Beetle International Alliance (community consensus backing)\n\u00b7 \ud83d\udd39 Post-market boosting support of US$1.5 million from the Foundation of Dung Beetle International Alliance (capital backing)",
-  "dex": [
-   "PancakeSwap (v2)"
-  ],
-  "discord": null,
-  "explorer": "https://bscscan.com/address/0x3e86832b28854b5c7a86e8666ac4ab92cda1843e",
-  "fetched": "2026-11-25T11:28:32.450286+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://x.com/skl_flap",
-  "platforms": [
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/SKL_Flap",
-  "telegram_users": null,
-  "twitter": "https://x.com/skl_flap",
-  "twitter_followers": null,
-  "watchers": 46
  },
  "golem": {
   "categories": [
@@ -2571,6 +2404,46 @@
   "twitter_followers": null,
   "watchers": 38901
  },
+ "mamo": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "AI Agents",
+   "Virtuals Protocol Ecosystem",
+   "DeFAI",
+   "Base Native"
+  ],
+  "cex": [
+   "Coinbase Exchange",
+   "LBank"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Mamo turns what used to be complex into easy, human-first routines.\n\nIt works quietly in the background, finding smart opportunities for your money while you focus on what matters in your life. Think of Mamo as your knowledgeable friend who understands how to help your money grow and explain everything in plain language.\n\nBehind the scenes, Mamo applies proven strategies and real-time data to optimize your portfolio, reinvest earnings when conditions are right, and adapt to market shifts \u2014 all with your approval and full transparency.\n\nNo noise. No confusion. Just calm, steady growth.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V2 (Base)",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/address/0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
+  "fetched": "2026-11-28T15:35:37.550606+00:00",
+  "genesis": null,
+  "github": "https://github.com/moonwell-fi/mamo-contracts",
+  "homepage": "https://mamo.bot",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/MamoAIbot",
+  "telegram_users": null,
+  "twitter": "https://x.com/mamo",
+  "twitter_followers": null,
+  "watchers": 3767
+ },
  "mass-vehicle-ledger": {
   "categories": [
    "Internet of Things (IOT)",
@@ -2668,55 +2541,6 @@
   "twitter": "https://x.com/matrixdock",
   "twitter_followers": null,
   "watchers": 953
- },
- "memecoin-2": {
-  "categories": [
-   "NFT",
-   "Binance Launchpool",
-   "Meme",
-   "Ethereum Ecosystem",
-   "YZi Labs (Prev. Binance Labs) Portfolio",
-   "GMCI Meme Index",
-   "GMCI Index"
-  ],
-  "cex": [
-   "Azbit",
-   "BTCC",
-   "BVOX",
-   "Biconomy.com",
-   "Binance",
-   "BingX",
-   "BitDelta",
-   "BitKan",
-   "Bitget",
-   "Bitkub",
-   "Bitlo",
-   "Bitrue"
-  ],
-  "cex_count": 47,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": "https://discord.gg/memeland",
-  "explorer": "https://etherscan.io/token/0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74",
-  "fetched": "2026-11-25T11:28:26.035394+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.memecoin.org/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/memecoin",
-  "twitter_followers": null,
-  "watchers": 157756
  },
  "merlin-chain": {
   "categories": [
@@ -3070,6 +2894,61 @@
   "twitter_followers": null,
   "watchers": 132
  },
+ "opengradient": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Infrastructure",
+   "BNB Chain Ecosystem",
+   "Mantle Ecosystem",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "Binance Wallet IDO"
+  ],
+  "cex": [
+   "Binance",
+   "BingX",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "Bybit",
+   "Coinbase Exchange",
+   "DigiFinex",
+   "Gate",
+   "GroveX",
+   "HTX",
+   "Hotcoin"
+  ],
+  "cex_count": 22,
+  "chat": "https://opengradient.medium.com/",
+  "commits_4w": null,
+  "description": "OpenGradient is the Network for Open Intelligence \u2014 a decentralized infrastructure network designed to host, inference, and verify AI models at scale. Rather than functioning as a standalone blockchain, OpenGradient operates as a specialized AI coprocessor: it enables applications, blockchains, and autonomous agents to outsource computationally-heavy AI tasks to a dedicated network of GPU and Trusted Execution Environment (TEE) nodes. The validator set verifies every computational proof (TEE attestation or zkML proof) at the consensus level before it is committed on-chain, enabling trustless usage of AI from any network or application.",
+  "dex": [
+   "Aerodrome Slipstream 3",
+   "PancakeSwap V3 (Base)",
+   "Uniswap V3 (BSC)",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/address/0xFbC2051AE2265686a469421b2C5A2D5462FbF5eB",
+  "fetched": "2026-11-28T15:34:24.549216+00:00",
+  "genesis": null,
+  "github": "https://github.com/OpenGradient",
+  "homepage": "https://www.opengradient.ai/",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "mantle"
+  ],
+  "reddit": null,
+  "sentiment_up": 40.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/OpenGradient",
+  "twitter_followers": null,
+  "watchers": 2644
+ },
  "osaka-protocol": {
   "categories": [
    "BNB Chain Ecosystem",
@@ -3219,7 +3098,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xE018d1E8747Ac44D87D35197ba1E9A73A721097c",
-  "fetched": "2026-11-26T16:53:51.865156+00:00",
+  "fetched": "2026-11-28T15:30:41.923984+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pepewojak.fun/",
@@ -3227,13 +3106,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 71.43,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/pepewojak_X",
   "twitter_followers": null,
-  "watchers": 86
+  "watchers": 146
  },
  "pinlink": {
   "categories": [
@@ -3257,7 +3136,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-11-27T04:18:09.396078+00:00",
+  "fetched": "2026-11-28T15:32:01.580276+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -3265,13 +3144,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16916
+  "watchers": 16914
  },
  "propy": {
   "categories": [
@@ -3289,11 +3168,12 @@
    "CoinUp.io",
    "Coinbase Exchange",
    "Gate",
+   "HTX",
    "Kraken",
    "KuCoin",
    "MEXC"
   ],
-  "cex_count": 8,
+  "cex_count": 9,
   "chat": null,
   "commits_4w": null,
   "description": "Propy is a decentralized real-estate market place backed by superior blockchain infrastructure to facilitate real-time unified transaction in order to reduce fraud and redundancy. Propy is the world\u2019s first international real-estate marketplace.",
@@ -3304,7 +3184,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x226bb599a12c826476e3a771454697ea52e9e220",
-  "fetched": "2026-11-27T04:21:38.416003+00:00",
+  "fetched": "2026-11-28T15:33:11.677306+00:00",
   "genesis": "2017-07-18",
   "github": "https://github.com/Propy/ethereum",
   "homepage": "https://propy.com",
@@ -3319,7 +3199,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/PropyInc",
   "twitter_followers": null,
-  "watchers": 23061
+  "watchers": 23064
  },
  "proshares-ultrapro-qqq-bstocks-tokenized-stock": {
   "categories": [
@@ -3573,6 +3453,46 @@
   "twitter_followers": null,
   "watchers": 12558
  },
+ "reppo": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Infrastructure",
+   "Base Ecosystem",
+   "AI Agents",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Hydrex Integral",
+   "Kraken",
+   "Ourbit"
+  ],
+  "cex_count": 4,
+  "chat": null,
+  "commits_4w": null,
+  "description": "AI TRAINING DATA \ud83e\udd1d PREDICTION MARKETS\n\nOn REPPO.AI, user A publishes AI collabs - Vibe coded apps, GenAI videos/images, interaction with robots etc. &amp; user B predicts quality by voting in weekly epochs. Both split emissions 50-50 while high quality AI training data is created.",
+  "dex": [
+   "Aerodrome Slipstream 2",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/token/0xff8104251e7761163fac3211ef5583fb3f8583d6",
+  "fetched": "2026-11-28T15:35:34.241702+00:00",
+  "genesis": null,
+  "github": "https://github.com/Reppo-Labs",
+  "homepage": "https://reppo.xyz/",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/Reppo",
+  "twitter_followers": null,
+  "watchers": 1260
+ },
  "reserve-rights-token": {
   "categories": [
    "Decentralized Finance (DeFi)",
@@ -3599,21 +3519,21 @@
    "Bitkub",
    "Bitlo"
   ],
-  "cex_count": 53,
+  "cex_count": 52,
   "chat": "https://www.youtube.com/@reserveprotocol",
   "commits_4w": null,
   "description": "What Is Reserve Rights (RSR)?\n\nReserve Rights (RSR) is an ERC-20 token that serves two main purposes for the Reserve protocol: overcollateralization of Reserve stablecoins (RTokens) through staking and governing them through proposing &amp; voting on changes to their configuration.\n\nThe Reserve Rights (RSR) token was launched in May 2019 following a successful initial exchange offering IEO on the Huobi Prime platform.\n\n\nWhat is Reserve Rights (RSR) used for?\n\nBesides being the governance token for Reserve stablecoins (RTokens), by which changes to RTokens can be proposed &amp; voted for with RSR, Reserve Rights exists as a backstop to make Reserve stablecoin (RToken) holders whole in the unlikely event of a collateral token default. In order for RSR holders to provide this overcollateralization, they can decide to stake on any one RToken, or divide their RSR tokens by staking on multiple RTokens. RSR holders can also decide not to stake their RSR at all.\n\nIn return for providing this first-loss capital, RSR stakers can expect to receive a portion of the revenue the RToken they stake on makes. As a general rule, RSR stakers can expect higher returns (APYs) the bigger the market cap of the RToken they stake on becomes.\n\nIn contrast with the \u201cstaking\u201d you see in a lot of other projects these days, RSR staking is built to last. In Reserve\u2019s model, late participants do not pay for early participants, nor is a trust in staking of other parties required.\n\nFor more detailed informati",
   "dex": [
    "Aerodrome (Base)",
    "Aerodrome SlipStream",
+   "Curve (Arbitrum)",
    "Curve (Ethereum)",
    "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Base)",
-   "Uniswap V3 (Ethereum)"
+   "Uniswap V3 (Base)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-11-27T04:18:06.253799+00:00",
+  "fetched": "2026-11-28T15:33:14.875199+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -3630,7 +3550,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90711
+  "watchers": 90709
  },
  "resistance-dog": {
   "categories": [
@@ -3651,7 +3571,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://tonviewer.com/EQBZ_cafPyDr5KUTs0aNxh0ZTDhkpEZONmLJA2SNGlLm4Cko",
-  "fetched": "2026-11-27T04:16:47.079680+00:00",
+  "fetched": "2026-11-28T15:30:45.130742+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://redoton.com",
@@ -3665,7 +3585,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/redotoken",
   "twitter_followers": null,
-  "watchers": 12905
+  "watchers": 12904
  },
  "rna-2": {
   "categories": [
@@ -3759,55 +3679,6 @@
   "twitter_followers": null,
   "watchers": 25873
  },
- "sanctum-2": {
-  "categories": [
-   "Decentralized Finance (DeFi)",
-   "Solana Ecosystem",
-   "Liquid Staking Governance Tokens",
-   "LSDFi",
-   "Liquid Staking",
-   "Governance"
-  ],
-  "cex": [
-   "Bitrue",
-   "Bybit",
-   "Coinone",
-   "Crypto.com Exchange",
-   "Gate",
-   "KCEX",
-   "Kraken",
-   "KuCoin",
-   "MEXC",
-   "Mudrex",
-   "Ourbit",
-   "Upbit"
-  ],
-  "cex_count": 12,
-  "chat": "https://www.twitch.tv/sanctumso",
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "Meteora",
-   "Orca"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
-  "fetched": "2026-11-25T05:00:39.072161+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.sanctum.so/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/+YbdmERNxJxNiMjU0",
-  "telegram_users": null,
-  "twitter": "https://x.com/sanctumso",
-  "twitter_followers": null,
-  "watchers": 5763
- },
  "saucecoin": {
   "categories": [
    "BNB Chain Ecosystem",
@@ -3855,7 +3726,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa314a620827b87a08ec21941ada465066585b5b8",
-  "fetched": "2026-11-27T04:16:53.445311+00:00",
+  "fetched": "2026-11-28T15:30:38.732499+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://snowmoon.pro/",
@@ -4250,7 +4121,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xA1313eb9f3A445606D9583bcAc3ebeB56a858279",
-  "fetched": "2026-11-27T04:20:35.161001+00:00",
+  "fetched": "2026-11-28T15:33:08.487736+00:00",
   "genesis": null,
   "github": "https://github.com/src-company/tacit",
   "homepage": "https://tacit.finance",
@@ -4264,7 +4135,54 @@
   "telegram_users": null,
   "twitter": "https://x.com/tacitfi",
   "twitter_followers": null,
-  "watchers": 281
+  "watchers": 290
+ },
+ "test-3": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Meme",
+   "Binance Alpha Spotlight",
+   "Four.meme Ecosystem (BNB Memes)"
+  ],
+  "cex": [
+   "BTCC",
+   "BTSE",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitrue",
+   "Bitunix",
+   "CoinUp.io",
+   "Coinstore",
+   "DigiFinex",
+   "Gate",
+   "GroveX"
+  ],
+  "cex_count": 19,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Say \"Hello\" to , Test Token, deployed by Binance on four.meme!\n\nThis innovative memecoin is designed to captivate the crypto community with its unique features and promising potential.\n\nTest Token is set to make waves in the crypto market.\n\nGet ready to embark on an exciting journey with Test Token, and be part of the future of decentralized finance and meme culture.\n\nDev's previous project hit 100b",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V3 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
+  "fetched": "2026-11-28T15:31:48.442233+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://testtoken.vip/",
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": 66.67,
+  "stars": null,
+  "telegram": "https://t.me/Testonbsc",
+  "telegram_users": null,
+  "twitter": "https://x.com/TestonBSC",
+  "twitter_followers": null,
+  "watchers": 3154
  },
  "test-liquid-staking": {
   "categories": [
@@ -4359,7 +4277,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xab78b89b5bb00236be0b4b20704cbfa04efc711c",
-  "fetched": "2026-11-27T04:18:03.075619+00:00",
+  "fetched": "2026-11-28T15:35:31.043370+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.binance.com/bstocks-landing",
@@ -4464,6 +4382,37 @@
   "twitter": "https://x.com/TonUtyacoin",
   "twitter_followers": null,
   "watchers": 1964
+ },
+ "variational-x": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Variational ($VAR) is a community token on Ethereum. The project presents Variational as a simple DeFi layer for the Plasma Network, where builders can issue, launch and grow their own assets, and everyday users can mint, send, receive and earn without needing deep technical knowledge. Our goal is to make multi-asset DeFi easy, fast and open to everyone. $VAR is the token that connects the community around this vision and rewards the people who take part in it.",
+  "dex": [
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x3a050fd9cc79d0d9f22eb0da381dcd6f1e238f95",
+  "fetched": "2026-11-28T15:31:54.814600+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://variational.link/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 86.67,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/variationalonx",
+  "twitter_followers": null,
+  "watchers": 219
  },
  "wingbits": {
   "categories": [
@@ -4706,7 +4655,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9ac9468e7e3e1d194080827226b45d0b892c77fd",
-  "fetched": "2026-11-27T04:16:40.700624+00:00",
+  "fetched": "2026-11-28T15:31:51.691672+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://yeetoken.vip/",
@@ -4714,13 +4663,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/yeeogmeme",
   "telegram_users": null,
   "twitter": "https://x.com/YeeErc20",
   "twitter_followers": null,
-  "watchers": 661
+  "watchers": 660
  },
  "yield-basis": {
   "categories": [
