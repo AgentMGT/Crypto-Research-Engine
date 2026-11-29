@@ -391,7 +391,7 @@
   ],
   "discord": null,
   "explorer": "https://www.arbiscan.io/token/0x9d275685dc284c8eb1c79f6aba7a63dc75ec890a",
-  "fetched": "2026-11-27T04:21:41.603897+00:00",
+  "fetched": "2026-11-29T15:37:27.056931+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://xstocks.com/",
@@ -402,13 +402,13 @@
    "mantle"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/xstocksfi",
   "telegram_users": null,
   "twitter": "https://x.com/xStocksFi",
   "twitter_followers": null,
-  "watchers": 983
+  "watchers": 985
  },
  "aurora-near": {
   "categories": [
@@ -425,15 +425,15 @@
    "Coinbase Exchange",
    "Crypto.com Exchange",
    "Gate",
-   "HTX",
    "KuCoin",
    "MEXC",
    "Mudrex",
    "Near Intents",
    "Rhea Finance",
-   "Trisolaris"
+   "Trisolaris",
+   "WhiteBIT"
   ],
-  "cex_count": 13,
+  "cex_count": 12,
   "chat": null,
   "commits_4w": null,
   "description": "Aurora is an EVM built on the NEAR Protocol, delivering a turn-key solution for developers to operate their apps on an Ethereum-compatible, high-throughput, scalable and future-safe platform, with low transaction costs for their users.",
@@ -442,7 +442,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-11-28T03:59:47.665750+00:00",
+  "fetched": "2026-11-29T15:35:04.621911+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -452,13 +452,13 @@
    "near-protocol"
   ],
   "reddit": null,
-  "sentiment_up": 87.5,
+  "sentiment_up": 80.0,
   "stars": null,
   "telegram": "https://t.me/auroraisnear",
   "telegram_users": null,
   "twitter": "https://x.com/auroraisnear",
   "twitter_followers": null,
-  "watchers": 23722
+  "watchers": 23729
  },
  "ava-ai": {
   "categories": [
@@ -788,6 +788,45 @@
   "twitter_followers": null,
   "watchers": 114126
  },
+ "buttcoin-7": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Solana Meme",
+   "Pump.fun Ecosystem"
+  ],
+  "cex": [
+   "KCEX",
+   "LBank"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Back in 2011, long before \u201ccrypto Twitter\u201d, NFTs, or VC-backed chains existed, users of the BitcoinTalk forum came up with a new currency - not to launch a network, but to make fun of btc.... and so: The first memecoin/memecurrency was born.\n\nOn May 23, 2011, a Something Awful poster cracked, \u201cHas anyone called them buttcoins yet?\u201d. It was sophomoric and perfect. Within weeks the gag metastasized into Buttcoin.org, a parody blog that described a \u201cpeer to peer butt\u201d economy while cataloging mining fiascos, exchange blowups, and MLM-adjacent \u201cinnovations\u201d.\n",
+  "dex": [
+   "Meteora",
+   "Orca",
+   "PumpSwap",
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
+  "fetched": "2026-11-29T15:32:31.653892+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.buttcoinfoundation.org/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/ButtCoin",
+  "twitter_followers": null,
+  "watchers": 962
+ },
  "cartoon-money": {
   "categories": [
    "Solana Ecosystem",
@@ -906,7 +945,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x861a85a78c371bc0a02675bbe00a4cbc0826b421",
-  "fetched": "2026-11-27T04:20:25.372657+00:00",
+  "fetched": "2026-11-29T15:35:00.977040+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://realityfinance.xyz/",
@@ -921,7 +960,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/RealityFi_xyz",
   "twitter_followers": null,
-  "watchers": 22
+  "watchers": 25
  },
  "claudia-2": {
   "categories": [
@@ -962,48 +1001,6 @@
   "twitter": "https://x.com/SolClaudia_",
   "twitter_followers": null,
   "watchers": 176
- },
- "clearpool-2": {
-  "categories": [
-   "Ethereum Ecosystem"
-  ],
-  "cex": [
-   "Biconomy.com",
-   "Bitget",
-   "Bitunix",
-   "Bybit",
-   "KCEX",
-   "KuCoin",
-   "MEXC",
-   "OrangeX",
-   "Ourbit",
-   "WEEX",
-   "XT.COM"
-  ],
-  "cex_count": 11,
-  "chat": "https://clearpool.medium.com/",
-  "commits_4w": null,
-  "description": "Clearpool is an institutional credit marketplace that connects lenders with vetted institutional borrowers through on-chain vaults. Currently on EVM, Ripple has committed a significant investment to make Clearpool the flagship lending market on the XRP Ledger.\n\nEach vault is an independent market with a risk curator, who underwrites borrowers off-chain, structures legal agreements and monitors repayments. Lenders deposit stablecoins and earn yield from professional trading firms and stablecoin enabled Fintechs.\n\nProducts include credit vaults (including revolving credit lines for fintech and payments companies), the Treasury Pool backed by short-term U.S. Treasury bills, X-Pool for delta-neutral fund strategies, and Clearpool Prime, a permissioned environment for KYC/AML-verified counterparties. \n\nClearpool runs on Ethereum and other EVM networks and is extending to the XRP Ledger. \n\nCLEAR is the protocol\u2019s governance and utility token.",
-  "dex": [
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.com/invite/YYzxscA4nu",
-  "explorer": "https://etherscan.io/token/0x5200f539478F58D9aEA962095ba3b16b5e550E00",
-  "fetched": "2026-11-26T04:15:09.865830+00:00",
-  "genesis": null,
-  "github": "https://github.com/clearpool-finance",
-  "homepage": "https://clearpool.finance/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 80.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/ClearpoolFin",
-  "twitter_followers": null,
-  "watchers": 184
  },
  "conconai": {
   "categories": [
@@ -1261,7 +1258,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
-  "fetched": "2026-11-28T15:31:58.105583+00:00",
+  "fetched": "2026-11-29T15:34:47.708564+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://venice.ai",
@@ -1269,13 +1266,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 33.33,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/AskVenice",
   "twitter_followers": null,
-  "watchers": 1477
+  "watchers": 1476
  },
  "dmt-nat": {
   "categories": [
@@ -1466,7 +1463,7 @@
   ],
   "discord": null,
   "explorer": "https://tonscan.org/address/EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp",
-  "fetched": "2026-11-28T15:33:18.075777+00:00",
+  "fetched": "2026-11-29T15:37:20.700803+00:00",
   "genesis": null,
   "github": "https://github.com/evaafi",
   "homepage": "https://app.evaa.finance/",
@@ -1475,13 +1472,74 @@
    "the-open-network"
   ],
   "reddit": null,
-  "sentiment_up": 70.0,
+  "sentiment_up": 40.0,
   "stars": null,
   "telegram": "https://t.me/evaaprotocol",
   "telegram_users": null,
   "twitter": "https://x.com/evaaprotocol",
   "twitter_followers": null,
-  "watchers": 4504
+  "watchers": 4589
+ },
+ "flock-2": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Solana Ecosystem",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "AI Applications",
+   "Binance Alpha Spotlight",
+   "HyperEVM Ecosystem",
+   "x402 Ecosystem",
+   "Base Native",
+   "Robinhood Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Biconomy.com",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bitvavo",
+   "BloFin",
+   "Bybit",
+   "Coinbase Exchange",
+   "Coinone"
+  ],
+  "cex_count": 26,
+  "chat": "https://flock-io.medium.com/",
+  "commits_4w": null,
+  "description": "FLock.io is a decentralised AI model training and validation network. It breaks down the walled gardens of model creation and development from the few tech companies by making compute, data contribution, and training composable. The team consists of cutting-edge researchers, including several CS PhDs from the University of Oxford. It is backed by leading investors: DCG, Lightspeed Faction, Volt, Tagus, OKX Ventures, etc.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Pancakeswap Infinity CLMM (BSC)",
+   "Raydium (CLMM)",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/token/0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691",
+  "fetched": "2026-11-29T15:37:23.894345+00:00",
+  "genesis": null,
+  "github": "https://github.com/FLock-io",
+  "homepage": "https://flock.io/",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum",
+   "hyperevm"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": "https://t.me/flock_io_community",
+  "telegram_users": null,
+  "twitter": "https://x.com/flock_io",
+  "twitter_followers": null,
+  "watchers": 5157
  },
  "forta": {
   "categories": [
@@ -1887,6 +1945,46 @@
   "twitter_followers": null,
   "watchers": 288
  },
+ "intel-tokenized-bstocks": {
+  "categories": [
+   "Tokenized Assets",
+   "BNB Chain Ecosystem",
+   "Tokenized Stocks",
+   "Real World Assets (RWA)",
+   "bStocks Ecosystem"
+  ],
+  "cex": [
+   "Binance",
+   "BingX",
+   "LBank",
+   "Poloniex"
+  ],
+  "cex_count": 4,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V4 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0xe614e2fc6c787035ff51f452e8e826bfd32d5283",
+  "fetched": "2026-11-29T15:36:07.861082+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": null,
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/binance",
+  "twitter_followers": null,
+  "watchers": 72
+ },
  "ishares-silver-trust-ondo-tokenized-stock": {
   "categories": [
    "Tokenized Assets",
@@ -1944,39 +2042,6 @@
   "twitter": "https://x.com/ondo",
   "twitter_followers": null,
   "watchers": 1154
- },
- "jager-hunter": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Meme",
-   "Binance Alpha Spotlight"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "PancakeSwap (v2)",
-   "PancakeSwap V3 (BSC)"
-  ],
-  "discord": null,
-  "explorer": "https://bscscan.com/token/0x74836cC0E821A6bE18e407E6388E430B689C66e9",
-  "fetched": "2026-11-26T04:12:31.467602+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://jager.meme/",
-  "platforms": [
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/jager_BSC",
-  "telegram_users": null,
-  "twitter": "https://x.com/jager_BSC",
-  "twitter_followers": null,
-  "watchers": 1862
  },
  "jobcoin-2": {
   "categories": [
@@ -2124,7 +2189,7 @@
   ],
   "discord": "https://discord.gg/e92uH2xNyx",
   "explorer": "https://arbiscan.io/token/0x11e969e9b3f89cb16d686a03cd8508c9fc0361af",
-  "fetched": "2026-11-27T23:55:13.232493+00:00",
+  "fetched": "2026-11-29T15:33:44.487816+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.lavanet.xyz/",
@@ -2141,54 +2206,6 @@
   "twitter": "https://x.com/lavanetxyz",
   "twitter_followers": null,
   "watchers": 3596
- },
- "liquity-bold-2": {
-  "categories": [
-   "Stablecoins",
-   "Decentralized Finance (DeFi)",
-   "USD Stablecoin",
-   "Ethereum Ecosystem",
-   "Optimism Ecosystem",
-   "Base Ecosystem",
-   "Crypto-backed Stablecoin",
-   "Base Native"
-  ],
-  "cex": [
-   "Aero Slipstream (Ethereum)",
-   "Aero Stable (Optimism)",
-   "Ekubo V2 (Ethereum)",
-   "Velodrome Finance V2 (Optimism)"
-  ],
-  "cex_count": 4,
-  "chat": null,
-  "commits_4w": null,
-  "description": "BOLD is a fully redeemable USD-pegged stablecoin issued by the Liquity Protocol. It is used to pay out loans within the Liquity ecosystem, which allows users to set their own interest rates and borrow against ETHm, wstETH, and rETH as collateral. Loans must maintain a minimum collateral ratio of 110% and are secured by a Stability Pool containing BOLD and by fellow borrowers acting as guarantors of last resort.",
-  "dex": [
-   "Aerodrome (Base)",
-   "Curve (Ethereum)",
-   "Curve (Optimism)",
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/address/0x6440f144b7e50d6a8439336510312d2f54beb01d",
-  "fetched": "2026-11-26T04:15:02.193514+00:00",
-  "genesis": null,
-  "github": "https://github.com/liquity/bold",
-  "homepage": "https://www.liquity.org/",
-  "platforms": [
-   "base",
-   "ethereum",
-   "optimistic-ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/LiquityProtocol",
-  "twitter_followers": null,
-  "watchers": 312
  },
  "lisk": {
   "categories": [
@@ -2221,7 +2238,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f",
-  "fetched": "2026-11-27T23:52:37.272262+00:00",
+  "fetched": "2026-11-29T15:34:57.427421+00:00",
   "genesis": null,
   "github": "https://github.com/LiskHQ/lisk-sdk",
   "homepage": "https://lisk.com",
@@ -2237,7 +2254,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/Lisk",
   "twitter_followers": null,
-  "watchers": 30379
+  "watchers": 30382
  },
  "livepeer": {
   "categories": [
@@ -2637,7 +2654,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xf2c88757f8d03634671208935974B60a2a28Bdb3",
-  "fetched": "2026-11-27T16:42:34.693037+00:00",
+  "fetched": "2026-11-29T15:34:54.204563+00:00",
   "genesis": null,
   "github": "https://github.com/myshell-ai",
   "homepage": "https://myshell.ai/",
@@ -2652,7 +2669,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/myshell_ai",
   "twitter_followers": null,
-  "watchers": 3929
+  "watchers": 3927
  },
  "natix-network": {
   "categories": [
@@ -2773,38 +2790,6 @@
   "twitter": "https://x.com/ninjasquadnft",
   "twitter_followers": null,
   "watchers": 2897
- },
- "non-playable-shiba": {
-  "categories": [
-   "Meme",
-   "Ethereum Ecosystem",
-   "Dog-Themed"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Non-Playable Shiba isn\u2019t just another dog coin riding the endless wave of canine memes. It\u2019s the memecoin powered by the original Shiba Inu meme\u2014the one so instantly recognizable it almost feels illegal to claim. While countless tokens borrow the dog, Non-Playable Shiba owns the cultural weight of the meme itself. Non-playable means no forced utility theater, no fake game, no empty roadmap promises. Just pure, unapologetic meme energy backed by the most iconic dog face on the internet. The question isn\u2019t whether dogs are over. The question is: which Shiba is actually playable? This one isn\u2019t. And that\u2019s the point.",
-  "dex": [
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0xb1dc57ed65b3bce06e1d5645d0304fe84cc8963d",
-  "fetched": "2026-11-26T04:12:28.250776+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.npshiba.fun",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 66.67,
-  "stars": null,
-  "telegram": "https://t.me/npshibacoin",
-  "telegram_users": null,
-  "twitter": "https://x.com/npshibacoin",
-  "twitter_followers": null,
-  "watchers": 132
  },
  "nvidia-ondo-tokenized-stock": {
   "categories": [
@@ -3035,7 +3020,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9579dde255f9a982d2598ff87fdcf2887ea8a273",
-  "fetched": "2026-11-28T03:57:12.292276+00:00",
+  "fetched": "2026-11-29T15:32:28.483024+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.pepeintel.com",
@@ -3049,7 +3034,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/pei_erc20",
   "twitter_followers": null,
-  "watchers": 252
+  "watchers": 254
  },
  "pepe-wojak": {
   "categories": [
@@ -3222,7 +3207,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Fo2HAwr7ZAUM2bSZ7MWSi16e3aWGpbw5MsUDYCttpump",
-  "fetched": "2026-11-27T16:42:40.972572+00:00",
+  "fetched": "2026-11-29T15:34:50.997173+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.thepumpchan.lol",
@@ -3230,13 +3215,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/ThePumpChan",
   "twitter_followers": null,
-  "watchers": 8
+  "watchers": 140
  },
  "purple-pepe": {
   "categories": [
@@ -3501,7 +3486,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-11-28T15:33:14.875199+00:00",
+  "fetched": "2026-11-29T15:36:14.267163+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -3518,7 +3503,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90709
+  "watchers": 90703
  },
  "resistance-dog": {
   "categories": [
@@ -3695,6 +3680,58 @@
   "twitter": "https://x.com/sanctumso",
   "twitter_followers": null,
   "watchers": 5764
+ },
+ "simon-s-cat": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Solana Ecosystem",
+   "Meme",
+   "Cat-Themed",
+   "TokenFi Launchpad",
+   "Binance HODLer Airdrops",
+   "IP Meme"
+  ],
+  "cex": [
+   "Azbit",
+   "Biconomy.com",
+   "BingX",
+   "Bitrue",
+   "Bittime",
+   "Bitvavo",
+   "BloFin",
+   "Bybit",
+   "CoinW",
+   "Gate",
+   "Hibt",
+   "Indodax"
+  ],
+  "cex_count": 19,
+  "chat": "https://www.youtube.com/user/simonscat",
+  "commits_4w": null,
+  "description": "Simon\u2019s Cat Token is the officially endorsed memecoin, backed by full IP rights from the iconic Simon\u2019s Cat brand.\n\nOriginating from the beloved British animated series created by Simon Tofield, Simon\u2019s Cat has garnered over 1.6 billion views on its official YouTube channel and even more across various social networks. \n\nThe project aims to establish the brand\u2019s presence in Web3 while also contributing to initiatives aimed at feeding and rescuing cats globally.",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V3 (BSC)",
+   "Raydium"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x6894cde390a3f51155ea41ed24a33a4827d3063d",
+  "fetched": "2026-11-29T15:33:38.110809+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.simons.cat",
+  "platforms": [
+   "binance-smart-chain",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/SimonsCatWorld",
+  "telegram_users": null,
+  "twitter": "https://x.com/SimonsCatMeme",
+  "twitter_followers": null,
+  "watchers": 119589
  },
  "snowmoon-2": {
   "categories": [
@@ -3954,94 +3991,6 @@
   "twitter_followers": null,
   "watchers": 10220
  },
- "status": {
-  "categories": [
-   "Infrastructure",
-   "Smart Contract Platform",
-   "SocialFi",
-   "Ethereum Ecosystem",
-   "Layer 2 (L2)",
-   "Privacy Infrastructure",
-   "Privacy"
-  ],
-  "cex": [
-   "Bitkub",
-   "Bitunix",
-   "Coinone",
-   "DigiFinex",
-   "Gate",
-   "HTX",
-   "Indodax",
-   "MEXC",
-   "OKX",
-   "Ourbit",
-   "Upbit",
-   "Upbit Indonesia "
-  ],
-  "cex_count": 12,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Status is a mobile operating system that will completely change the way the world interacts with the Ethereum network.  Designed as a decentralized browser and private messenger, Status allows you to connect to the entire Ethereum network right in the palm of your hand. Status provides you access to all of Ethereum\u2019s decentralized applications (dapps) through an app on your smartphone. It opens the door to mass adoption of Ethereum dapps by targeting the fastest growing computer segment in the world \u2013 smartphone users.\n\nThe creators behind Status are working towards bringing a decentralized world to life. Status essentially combines a messenger and a browser that allows everyday smartphone users to use decentralized applications, also known as dapps. Status is available on both Android and iOS. Status users can safely send, receive, and store Ether and other Ethereum crypto assets on their phone. They can also discover nearby Status users to exchange currency, services, and ideas locally.\n\nThe first time the world heard about the idea of Status was September 2016, at DevCon2, an annual conference for developers on the Ethereum blockchain. Co-founders Carl Bennetts and Jarrad Hope gave a presentation revealing the plans for their Ethereum light client.\n\nSNT is currently available for trade on many online exchanges, including Huobi, Binance, and Bittrex.",
-  "dex": [
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x744d70fdbe2ba4cf95131626614a1763df805b9e",
-  "fetched": "2026-11-26T04:15:05.918918+00:00",
-  "genesis": "2017-06-19",
-  "github": "https://github.com/status-im/status-react",
-  "homepage": "https://status.im/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/statusim/",
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/ethstatus",
-  "twitter_followers": null,
-  "watchers": 18262
- },
- "surplus-intelligence": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Base Ecosystem",
-   "Bankr Ecosystem"
-  ],
-  "cex": [
-   "Hydrex Integral",
-   "KCEX",
-   "LBank",
-   "Matcha (Base)"
-  ],
-  "cex_count": 4,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Surplus Intelligence is a free market for AI inference on Base.\n\nInference is becoming a core cost of software. Agents, coding tools, and automated workflows will call models constantly. That creates a demand for a cheaper, more liquid, more programmable market for inference.\n\nSurplus turns unused capacity into revenue, and turns inference into a market-priced resource.\n\nOil has NYMEX. Equities have Nasdaq. Inference has Surplus.",
-  "dex": [
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Base)"
-  ],
-  "discord": "https://discord.gg/HhkJR6HCd",
-  "explorer": "https://basescan.org/token/0xC52aeDec3374422d7510E294cfAa90799595CBa3",
-  "fetched": "2026-11-26T04:15:13.541768+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.surplusintelligence.ai/",
-  "platforms": [
-   "base"
-  ],
-  "reddit": null,
-  "sentiment_up": 20.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/AskSurplus",
-  "twitter_followers": null,
-  "watchers": 681
- },
  "swarms": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -4096,8 +4045,10 @@
    "Decentralized Finance (DeFi)",
    "Ethereum Ecosystem"
   ],
-  "cex": [],
-  "cex_count": 0,
+  "cex": [
+   "Matcha (Ethereum)"
+  ],
+  "cex_count": 1,
   "chat": null,
   "commits_4w": null,
   "description": "Tacit is a family of immutable privacy pools: shield ETH, then pay, swap and withdraw privately on Ethereum, Base and Robinhood Chain. TAC is its token. It was etched on Bitcoin with a fixed supply of 21,000,000 and no mint authority, with amounts confidential by default. On Ethereum, TAC is an ERC-20 that Tacit's pool mints when TAC is withdrawn from the private pool and burns when TAC is shielded into it, so the ERC-20's supply is only the public part of the 21,000,000.",
@@ -4107,7 +4058,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xA1313eb9f3A445606D9583bcAc3ebeB56a858279",
-  "fetched": "2026-11-28T15:33:08.487736+00:00",
+  "fetched": "2026-11-29T15:36:17.478480+00:00",
   "genesis": null,
   "github": "https://github.com/src-company/tacit",
   "homepage": "https://tacit.finance",
@@ -4121,7 +4072,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tacitfi",
   "twitter_followers": null,
-  "watchers": 290
+  "watchers": 298
  },
  "test-3": {
   "categories": [
@@ -4154,7 +4105,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
-  "fetched": "2026-11-28T15:31:48.442233+00:00",
+  "fetched": "2026-11-29T15:33:34.917091+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://testtoken.vip/",
@@ -4162,13 +4113,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/Testonbsc",
   "telegram_users": null,
   "twitter": "https://x.com/TestonBSC",
   "twitter_followers": null,
-  "watchers": 3154
+  "watchers": 3155
  },
  "tornado-cash": {
   "categories": [
@@ -4567,6 +4518,61 @@
   "twitter_followers": null,
   "watchers": 43533
  },
+ "xsgd": {
+  "categories": [
+   "Stablecoins",
+   "Solana Ecosystem",
+   "Avalanche Ecosystem",
+   "Polygon Ecosystem",
+   "Arbitrum Ecosystem",
+   "Zilliqa Ecosystem",
+   "Ethereum Ecosystem",
+   "SGD Stablecoin",
+   "Base Ecosystem",
+   "Hedera Ecosystem",
+   "XRP Ledger Ecosystem",
+   "Fiat-backed Stablecoin",
+   "Monad Ecosystem",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Coinbase Exchange",
+   "Pharaoh DLMM"
+  ],
+  "cex_count": 3,
+  "chat": "https://www.facebook.com/Xfers/",
+  "commits_4w": null,
+  "description": "XSGD is the world's first Travel Rule compliant stablecoin - backed by the Singapore-Dollar. XSGD is part of the StraitsX stablecoin initiative for SEA by Xfers.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Meteora",
+   "Orca",
+   "Uniswap V2 (Ethereum)",
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x70e8de73ce538da2beed35d14187f6959a8eca96",
+  "fetched": "2026-11-29T15:36:11.051185+00:00",
+  "genesis": null,
+  "github": "https://github.com/Xfers/StraitsX-tokens/tree/master/Ethereum",
+  "homepage": "https://www.straitsx.com/sg/xsgd",
+  "platforms": [
+   "arbitrum-one",
+   "avalanche",
+   "base",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/StraitsX",
+  "twitter_followers": null,
+  "watchers": 1721
+ },
  "yee-token": {
   "categories": [
    "Meme",
@@ -4587,7 +4593,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9ac9468e7e3e1d194080827226b45d0b892c77fd",
-  "fetched": "2026-11-28T15:31:51.691672+00:00",
+  "fetched": "2026-11-29T15:32:25.281948+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://yeetoken.vip/",
@@ -4595,7 +4601,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/yeeogmeme",
   "telegram_users": null,
@@ -4636,7 +4642,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x01791F726B4103694969820be083196cC7c045fF",
-  "fetched": "2026-11-28T04:00:54.094266+00:00",
+  "fetched": "2026-11-29T15:33:41.302978+00:00",
   "genesis": null,
   "github": "https://github.com/yield-basis",
   "homepage": "https://yieldbasis.com/",
@@ -4651,7 +4657,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/yieldbasis",
   "twitter_followers": null,
-  "watchers": 2389
+  "watchers": 2392
  },
  "zentry": {
   "categories": [
