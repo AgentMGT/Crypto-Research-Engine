@@ -56,7 +56,9 @@
     "gap_min_volume_usd": 1000000,
     "gap_from_ath_max": -50,
     "gap_min_signals": 2,
-    "listings_refresh_hours": 20,
+    "listings_refresh_hours": 44,
+    "futures_exchanges_watch": ["binance_futures", "bybit"],
+    "futures_exchanges_scan": ["binance_futures", "bybit", "okex_swap", "bitget_futures", "gate_futures"],
     "listings_max_pages": 25,
     "sleep_seconds": 2.5
   },

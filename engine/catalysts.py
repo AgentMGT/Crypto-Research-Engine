@@ -38,39 +38,43 @@ def _hours_since(ts):
 
 # ------------------------------------------------------------------ futures
 
-def derivatives(errors):
-    """{SYMBOL: {oi, fvol, funding, venues, binance}} for perpetual futures, from one CoinGecko call.
+def derivatives(errors, exchanges=("binance_futures", "bybit")):
+    """{SYMBOL: {oi, fvol, funding, venues, binance}} for perpetual futures on the given futures exchanges
+    (CoinGecko /derivatives/exchanges/{id}: every contract, one call each; the plain /derivatives feed
+    stops at the 100 busiest contracts, which leaves out exactly the small coins this screen is for).
     funding is the open-interest-weighted rate per funding period, in percent (0.01 = 0.01%)."""
-    try:
-        rows = get_json(f"{CG}/derivatives", headers=CG_HEADERS, retries=2)
-    except Exception as e:
-        errors.append(f"CoinGecko futures: {str(e)[:50]}")
-        return {}
     out = {}
-    if isinstance(rows, list):
-        from collections import Counter
-        print(f"  futures: {len(rows)} tickers; contract types {dict(Counter((r.get('contract_type') or '?') for r in rows).most_common(4))}; "
-              f"markets {len({r.get('market') for r in rows})}; sample {[(r.get('market'), r.get('symbol'), r.get('index_id')) for r in rows[:3]]}")
-    for r in rows if isinstance(rows, list) else []:
-        if (r.get("contract_type") or "").lower() != "perpetual":
+    for ex in exchanges:
+        try:
+            got = get_json(f"{CG}/derivatives/exchanges/{ex}", params={"include_tickers": "unexpired"}, headers=CG_HEADERS, retries=2)
+        except Exception as e:
+            errors.append(f"futures {ex}: {str(e)[:50]}")
             continue
-        sym = (r.get("index_id") or "").upper()
-        if not sym:
-            continue
-        oi = float(r.get("open_interest") or 0)
-        a = out.setdefault(sym, {"oi": 0.0, "fvol": 0.0, "fw": 0.0, "venues": [], "binance": False})
-        a["oi"] += oi
-        a["fvol"] += float(r.get("volume_24h") or 0)
-        if r.get("funding_rate") is not None and oi:
-            a["fw"] += float(r["funding_rate"]) * oi
-        m = r.get("market") or ""
-        if m and m not in a["venues"]:
-            a["venues"].append(m)
-        if m.lower().startswith("binance"):
-            a["binance"] = True
+        name = (got or {}).get("name") or ex
+        tk = (got or {}).get("tickers") or []
+        n = 0
+        for r in tk:
+            if (r.get("contract_type") or "").lower() != "perpetual":
+                continue
+            sym = (r.get("base") or r.get("index_id") or "").upper()
+            if not sym:
+                continue
+            oi = float(r.get("open_interest_usd") or r.get("open_interest") or 0)
+            vol = (r.get("converted_volume") or {}).get("usd") if isinstance(r.get("converted_volume"), dict) else None
+            vol = float(vol if vol is not None else (r.get("h24_volume") or r.get("volume_24h") or 0))
+            a = out.setdefault(sym, {"oi": 0.0, "fvol": 0.0, "fw": 0.0, "venues": [], "binance": False})
+            a["oi"] += oi
+            a["fvol"] += vol
+            if r.get("funding_rate") is not None and oi:
+                a["fw"] += float(r["funding_rate"]) * oi
+            if name not in a["venues"]:
+                a["venues"].append(name)
+            if ex.startswith("binance"):
+                a["binance"] = True
+            n += 1
+        print(f"  futures {ex}: {n} perpetual contracts")
     for a in out.values():
         a["funding"] = a.pop("fw") / a["oi"] if a["oi"] else None
-        a["venues"] = a["venues"][:8]
     return out
 
 
