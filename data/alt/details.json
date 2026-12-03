@@ -170,6 +170,57 @@
   "twitter_followers": null,
   "watchers": 386
  },
+ "aevo-exchange": {
+  "categories": [
+   "Smart Contract Platform",
+   "Decentralized Finance (DeFi)",
+   "Binance Launchpool",
+   "Derivatives",
+   "Perpetuals",
+   "Ethereum Ecosystem",
+   "Layer 2 (L2)",
+   "DragonFly Capital Portfolio",
+   "Pantera Capital Portfolio"
+  ],
+  "cex": [
+   "BTCC",
+   "BTSE",
+   "BVOX",
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitDelta",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitlo",
+   "Bitrue"
+  ],
+  "cex_count": 43,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xb528edbef013aff855ac3c50b381f253af13b997",
+  "fetched": "2026-12-03T01:14:48.987012+00:00",
+  "genesis": null,
+  "github": "https://github.com/aevoxyz",
+  "homepage": "https://www.aevo.xyz/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/aevoxyz",
+  "twitter_followers": null,
+  "watchers": 25521
+ },
  "aixbt": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -304,7 +355,7 @@
   ],
   "discord": "https://discord.gg/GgQWeK8jmS",
   "explorer": "https://bscscan.com/token/0x8263cd1601fe73c066bf49cc09841f35348e3be0",
-  "fetched": "2026-12-01T10:56:40.824471+00:00",
+  "fetched": "2026-12-03T01:16:05.139501+00:00",
   "genesis": null,
   "github": "https://github.com/alturanft",
   "homepage": "https://www.altura.com/",
@@ -786,6 +837,40 @@
   "twitter_followers": null,
   "watchers": 7472
  },
+ "chutes": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Bittensor Ecosystem",
+   "Bittensor Subnets"
+  ],
+  "cex": [
+   "Kraken",
+   "MEXC",
+   "Subnet Tokens"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [],
+  "discord": null,
+  "explorer": "https://taostats.io/subnets/64/chart",
+  "fetched": "2026-12-03T01:15:58.655919+00:00",
+  "genesis": null,
+  "github": "https://github.com/rayonlabs/chutes",
+  "homepage": "https://chutes.ai/",
+  "platforms": [
+   "bittensor"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/chutes_ai",
+  "twitter_followers": null,
+  "watchers": 2137
+ },
  "claudia-2": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -954,6 +1039,69 @@
   "twitter": "https://x.com/cookiedotfun",
   "twitter_followers": null,
   "watchers": 33271
+ },
+ "cow-protocol": {
+  "categories": [
+   "Decentralized Exchange (DEX)",
+   "Exchange-based Tokens",
+   "Decentralized Finance (DeFi)",
+   "BNB Chain Ecosystem",
+   "Polygon Ecosystem",
+   "Gnosis Chain Ecosystem",
+   "MEV Protection",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "Intent",
+   "Delphi Ventures Portfolio",
+   "Blockchain Capital Portfolio"
+  ],
+  "cex": [
+   "Balancer V2",
+   "Balancer V2 (Gnosis)",
+   "Biconomy.com",
+   "BigONE",
+   "Binance",
+   "BingX",
+   "Bit2Me",
+   "BitKan",
+   "Bitget",
+   "Bitrue",
+   "Bittime",
+   "Bitunix"
+  ],
+  "cex_count": 33,
+  "chat": null,
+  "commits_4w": null,
+  "description": "COW token allows its holders the right to govern and curate the infrastructure of the CoW Protocol ecosystem through the CowDAO. Additionally, COW token holders receive fee discounts when trading on CowSwap &amp; some other perks.",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V2 (Base)",
+   "Swapr (Xdai)",
+   "Uniswap V2 (Arbitrum)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Arbitrum)"
+  ],
+  "discord": "https://discord.gg/cowprotocol",
+  "explorer": "https://etherscan.io/token/0xdef1ca1fb7fbcdc777520aa7f396b4e015f497ab",
+  "fetched": "2026-12-03T01:14:42.554136+00:00",
+  "genesis": null,
+  "github": "https://github.com/gnosis/cow-token/",
+  "homepage": "https://cow.fi",
+  "platforms": [
+   "arbitrum-one",
+   "base",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/CoWSwap",
+  "twitter_followers": null,
+  "watchers": 10734
  },
  "daydreams": {
   "categories": [
@@ -1484,6 +1632,37 @@
   "twitter": "https://x.com/GeorgePlayClash",
   "twitter_followers": null,
   "watchers": 1284
+ },
+ "gittensor": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Bittensor Ecosystem"
+  ],
+  "cex": [
+   "Subnet Tokens"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [],
+  "discord": null,
+  "explorer": "https://taostats.io/subnets/74/chart",
+  "fetched": "2026-12-03T01:15:55.409493+00:00",
+  "genesis": null,
+  "github": "https://github.com/entrius/gittensor/tree/main",
+  "homepage": "https://gittensor.io/",
+  "platforms": [
+   "bittensor"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/gittensor_io",
+  "twitter_followers": null,
+  "watchers": 84
  },
  "golden-butterfly-sacred-armor": {
   "categories": [
@@ -2392,6 +2571,54 @@
   "twitter_followers": null,
   "watchers": 7987
  },
+ "newton-protocol": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "Binance HODLer Airdrops",
+   "DeFAI"
+  ],
+  "cex": [
+   "BTCC",
+   "BTSE",
+   "Biconomy.com",
+   "BigONE",
+   "Binance",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo"
+  ],
+  "cex_count": 32,
+  "chat": "https://www.tiktok.com/@magic.newton",
+  "commits_4w": null,
+  "description": "The Newton Protocol is a decentralized infrastructure layer for verifiable onchain automation and secure agent authorization. It enables protocols, DAOs, and users to execute complex actions through verifiable agents, without relying on centralized bots or offchain coordination. Users can securely authorize agents to act on their behalf using programmable permissions, ensuring that actions occur only under conditions they approve. By combining trusted execution environments (TEEs), zero-knowledge proofs, and a modular agent architecture, Newton Protocol brings automation fully onchain, enhancing transparency, composability, and trust.",
+  "dex": [
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xD0eC028a3D21533Fdd200838F39c85B03679285D",
+  "fetched": "2026-12-03T01:16:01.928517+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://newt.foundation/",
+  "platforms": [
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/newtfoundation",
+  "twitter_followers": null,
+  "watchers": 2680
+ },
  "ni-hao-cat-2": {
   "categories": [
    "Solana Ecosystem",
@@ -2415,7 +2642,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
-  "fetched": "2026-11-30T19:07:14.610657+00:00",
+  "fetched": "2026-12-03T01:14:35.990805+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://mihao.fun/",
@@ -2429,7 +2656,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/iamnihaocat",
   "twitter_followers": null,
-  "watchers": 264
+  "watchers": 266
  },
  "ninja-squad": {
   "categories": [
@@ -2523,6 +2750,102 @@
   "twitter": "https://x.com/nym",
   "twitter_followers": null,
   "watchers": 30300
+ },
+ "onyc": {
+  "categories": [
+   "Solana Ecosystem",
+   "Ethereum Ecosystem",
+   "Real World Assets (RWA)",
+   "Yield-Bearing Stablecoin"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
+  "dex": [
+   "Meteora",
+   "Orca",
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+  "fetched": "2026-12-03T01:14:39.349410+00:00",
+  "genesis": null,
+  "github": "https://github.com/onre-finance",
+  "homepage": "https://onre.finance",
+  "platforms": [
+   "ethereum",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/onrefinance",
+  "twitter_followers": null,
+  "watchers": 421
+ },
+ "orbs": {
+  "categories": [
+   "Infrastructure",
+   "Smart Contract Platform",
+   "Decentralized Finance (DeFi)",
+   "BNB Chain Ecosystem",
+   "Avalanche Ecosystem",
+   "Polygon Ecosystem",
+   "Fantom Ecosystem",
+   "Harmony Ecosystem",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem",
+   "DWF Labs Portfolio",
+   "Layer 3 (L3)",
+   "Outlier Ventures Portfolio"
+  ],
+  "cex": [
+   "BVOX",
+   "Bilaxy",
+   "BitKan",
+   "Coinone",
+   "Gate",
+   "Indodax",
+   "KoinBX",
+   "KuCoin",
+   "LBank",
+   "OKX",
+   "OrangeX",
+   "Ourbit"
+  ],
+  "cex_count": 14,
+  "chat": "https://www.linkedin.com/company/27118944/",
+  "commits_4w": null,
+  "description": "Orbs was built to bridge the unoccupied gap between the functionality of a public blockchain with the ironclad security of a private one.\n\nIn a time where people are trusting major companies less than ever before, those enterprises can, at best, ask users to trust them. By empowering those enterprises with the option of operating on a public blockchain safely, Orbs grants them a major competitive edge in the form of digital guarantees to users: No need to trust when users can simply verify.",
+  "dex": [
+   "KyberSwap Classic (Ethereum)",
+   "Quickswap",
+   "Uniswap V2 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xff56cc6b1e6ded347aa0b7676c85ab0b3d08b0fa",
+  "fetched": "2026-12-03T01:16:08.352726+00:00",
+  "genesis": null,
+  "github": "https://github.com/orbs-network/orbs-spec",
+  "homepage": "https://www.orbs.com/",
+  "platforms": [
+   "arbitrum-one",
+   "avalanche",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/ORBS_Network/",
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": "https://t.me/OrbsNetwork",
+  "telegram_users": null,
+  "twitter": "https://x.com/orbs_network",
+  "twitter_followers": null,
+  "watchers": 9059
  },
  "osaka-protocol": {
   "categories": [
@@ -2709,7 +3032,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-11-30T03:35:12.444550+00:00",
+  "fetched": "2026-12-03T01:14:45.778934+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -2717,13 +3040,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16913
+  "watchers": 16914
  },
  "proshares-ultrapro-qqq-bstocks-tokenized-stock": {
   "categories": [
@@ -3234,6 +3557,53 @@
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
   "watchers": 25869
+ },
+ "safe": {
+  "categories": [
+   "Infrastructure",
+   "Wallets",
+   "Gnosis Chain Ecosystem",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "Bybit",
+   "Coinbase Exchange",
+   "Crypto.com Exchange",
+   "Gate"
+  ],
+  "cex_count": 25,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Safe is the ownership layer of web3 securing &gt;$100B+. It includes Safe{Core} a full stack of account abstraction infrastructure and the industry-standard multi-sig, Safe{Wallet}. The project is focused on making every Ethereum account, a smart account and enabling new use cases like AI, Staking, Gaming, SocialFi, DeFi, and Payments to flourish with  gasless transaction, easy face-ID like logins, onramps, recovery and more. Safe currently has a large ecosystem of 200+ projects including Gnosis Pay and Worldcoin, deployed in over 15 networks, building on the Safe smart account standard. Safe{Wallet} is also used widely by individuals like Vitalik Buterin, Punk6529 as well as web2 giants like Shopify and Reddit for self-custody of assets and high value NFTs.\n\nAs of April 2023, over 8M Safe accounts have been created, making &gt;40 million transactions. The open-source contracts are battle-tested and have been formally verified and audited multiple times. There have been no critical security incidents since Safe was deployed in 2018 and Safe remains the benchmark of security in the industry.\n",
+  "dex": [
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x5afe3855358e112b5647b952709e6165e1c1eeee",
+  "fetched": "2026-12-03T01:15:52.233771+00:00",
+  "genesis": null,
+  "github": "https://github.com/safe-global",
+  "homepage": "https://safe.global/",
+  "platforms": [
+   "ethereum",
+   "xdai"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/safe",
+  "twitter_followers": null,
+  "watchers": 5105
  },
  "snowmoon-2": {
   "categories": [
