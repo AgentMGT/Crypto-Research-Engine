@@ -693,6 +693,13 @@ def build(crypto_sig, crypto_data):
         cats = " ".join(c.get("_cats") or [])
         if STABLE_CATS.search(cats) or re.search(r"usd|eur|wrapped|bridged|staked", c.get("name") or "", re.I):
             continue
+        # Tokenized stocks track a share price, and an unlabelled stablecoin sits at $1 with a flat week:
+        # neither is an altcoin, and their pools trip the catalyst screens for the wrong reasons.
+        if re.search(r"tokenized stock|xstock|tokenized equit", cats + " " + (c.get("name") or ""), re.I):
+            continue
+        if 0.97 <= (c.get("current_price") or 0) <= 1.03 and abs(c.get("price_change_percentage_7d_in_currency") or 0) < 1.5 \
+                and abs(c.get("price_change_percentage_30d_in_currency") or 0) < 3:
+            continue
         views.append(market_view(c, llama, btc7, btc30, trending_ids))
     for v in views:
         v["meme"] = "Meme" in v["cats"]
