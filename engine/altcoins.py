@@ -735,7 +735,7 @@ def build(crypto_sig, crypto_data):
     phist = _load(POOLS, {})
     listings = _load(LISTINGS, {})
     dhist = _load(DERIV_HIST, {})
-    deriv = cat.derivatives(errors)
+    deriv = cat.derivatives(errors, cc["futures_exchanges_scan"])
     by_sym = {}
     for v in views:  # a symbol shared by several coins goes to the most traded one
         if v["symbol"] in deriv and (v["symbol"] not in by_sym or v["volume"] > by_sym[v["symbol"]]["volume"]):

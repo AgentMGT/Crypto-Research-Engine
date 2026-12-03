@@ -88,7 +88,7 @@ def run():
                                f"{c['name']} ({c['symbol']}) now trades on {label}. It was on the watchlist for: {', '.join(c['kinds'])}."))
 
     # 2. Futures: funding history for watched coins and for anything with shorts paying.
-    deriv = cat.derivatives(errors)
+    deriv = cat.derivatives(errors, cc["futures_exchanges_watch"])
     dhist = _load(DERIV_HIST, {})
     syms = {c["symbol"] for c in watch} | {s for s, d in deriv.items() if d.get("funding") is not None and d["funding"] <= cc["squeeze_funding_max"]}
     dhist = cat.deriv_history_add(dhist, deriv, syms)
