@@ -99,13 +99,20 @@ def refresh_listings(listings, cfg, errors, max_exchanges=1):
         if _hours_since((listings.get(ex) or {}).get("updated")) < cfg["listings_refresh_hours"]:
             continue
         ids = set()
-        ok = False
+        ok, complete = False, False
         for page in range(1, cfg["listings_max_pages"] + 1):
-            try:
-                got = get_json(f"{CG}/exchanges/{ex}/tickers", params={"page": page, "depth": "false", "order": "volume_desc"},
-                               headers=CG_HEADERS, retries=2)
-            except Exception as e:
-                errors.append(f"listings {ex}: {str(e)[:40]}")
+            got = None
+            for attempt in range(2):
+                try:
+                    got = get_json(f"{CG}/exchanges/{ex}/tickers", params={"page": page, "depth": "false", "order": "volume_desc"},
+                                   headers=CG_HEADERS, retries=2)
+                    break
+                except Exception as e:
+                    if attempt:
+                        errors.append(f"listings {ex} page {page}: {str(e)[-60:]}")
+                    else:
+                        time.sleep(20)  # usually the rate limit: wait it out once
+            if got is None:
                 break
             tk = (got or {}).get("tickers") or []
             ok = True
@@ -113,13 +120,17 @@ def refresh_listings(listings, cfg, errors, max_exchanges=1):
                 if x.get("coin_id") and not x.get("is_stale"):
                     ids.add(x["coin_id"])
             if len(tk) < 100:
+                complete = True
                 break
             time.sleep(cfg["sleep_seconds"])
-        if ok and ids:
-            prev = set((listings.get(ex) or {}).get("ids") or [])
-            listings[ex] = {"updated": _now().isoformat(), "ids": sorted(ids),
-                            # New since the last refresh: a listing just happened.
-                            "new": sorted(ids - prev) if prev else [], "new_at": _now().isoformat() if prev and ids - prev else (listings.get(ex) or {}).get("new_at")}
+        old = listings.get(ex) or {}
+        if ok and ids and (complete or not old.get("ids")):
+            # A partial list is kept only when there's nothing better, and never used to spot new listings:
+            # coins missing from it would show up as "new" next time.
+            prev = set(old.get("ids") or []) if not old.get("partial") else set()
+            new = sorted(ids - prev) if prev and complete else []
+            listings[ex] = {"updated": _now().isoformat() if complete else old.get("updated") or "", "ids": sorted(ids | (set() if complete else prev)),
+                            "partial": not complete, "new": new, "new_at": _now().isoformat() if new else old.get("new_at")}
             done.append(ex)
     return done
 
