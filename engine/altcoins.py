@@ -28,6 +28,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
+from . import catalysts as cat
 from . import fetch_news
 from .fetch_crypto import CG, CG_HEADERS
 from .http import get_json
@@ -325,6 +326,9 @@ def coinmarketcap(cfg, cg_views, errors):
 # ------------------------------------------------------------------ DEX pools per coin
 
 POOLS = CACHE_DIR / "pools.json"
+LISTINGS = CACHE_DIR / "listings.json"     # written by the hourly watch (engine/watch.py)
+DERIV_HIST = CACHE_DIR / "deriv.json"      # written by the hourly watch
+WATCH = CACHE_DIR / "watch.json"           # written here: what the hourly watch keeps an eye on
 # CoinGecko platform id -> DEX Screener chain id
 DS_CHAIN = {"ethereum": "ethereum", "binance-smart-chain": "bsc", "solana": "solana", "base": "base",
             "arbitrum-one": "arbitrum", "polygon-pos": "polygon", "avalanche": "avalanche",
@@ -424,7 +428,7 @@ def buying_up(pool, cfg):
 
 
 # Major exchanges: a listing on one of these is the catalyst the pre-listing system trades toward.
-MAJORS = {"binance": "Binance", "coinbase": "Coinbase", "okx": "OKX", "bybit": "Bybit", "upbit": "Upbit", "kraken": "Kraken"}
+MAJORS = {"binance": "Binance", "coinbase": "Coinbase", "okx": "OKX", "bybit": "Bybit", "upbit": "Upbit", "bithumb": "Bithumb", "kraken": "Kraken"}
 
 
 def on_majors(detail):
@@ -725,8 +729,42 @@ def build(crypto_sig, crypto_data):
         elif in_native_range(v["pool"], cfg):
             v["pre"] += 10  # a working native market: worth a detail lookup to see if it's listed on a major yet
 
+    # Catalyst screens (engine/catalysts.py): pool breakouts, short-squeeze setups, exchange gaps.
+    # Coins that trip one get their detail lookup first.
+    cc = cfg["catalysts"]
+    phist = _load(POOLS, {})
+    listings = _load(LISTINGS, {})
+    dhist = _load(DERIV_HIST, {})
+    deriv = cat.derivatives(errors)
+    by_sym = {}
+    for v in views:  # a symbol shared by several coins goes to the most traded one
+        if v["symbol"] in deriv and (v["symbol"] not in by_sym or v["volume"] > by_sym[v["symbol"]]["volume"]):
+            by_sym[v["symbol"]] = v
+    for v in views:
+        v["breakout"], v["liq_up"], v["vol_up"] = cat.breakout(phist.get(v["id"]), cc)
+        d = deriv.get(v["symbol"]) if by_sym.get(v["symbol"]) is v else None
+        v["deriv"] = ({k: d[k] for k in ("oi", "fvol", "funding", "venues", "binance")} |
+                      {"oi_mcap": d["oi"] / v["mcap"] if v["mcap"] else None, "fut_spot": d["fvol"] / v["volume"] if v["volume"] else None}) if d else None
+        hist = (dhist.get(v["symbol"]) or []) + ([{"funding": d["funding"]}] if d and d.get("funding") is not None else [])
+        v["squeeze_ok"], v["squeeze_why"], v["squeeze_missing"] = cat.squeeze(v, d, hist, cc)
+        v["gap_ok"], v["gap"] = cat.gap(v, listings, d, cc)
+        v["listed"] = v["gap"]["on"]
+        v["pre"] += (25 if v["breakout"] else 0) + (20 if v["squeeze_ok"] else 0) + (10 if v["gap_ok"] else 0)
+    print(f"  catalysts: {len(deriv)} futures symbols, {sum(v['breakout'] for v in views)} pool breakouts, "
+          f"{sum(v['squeeze_ok'] for v in views)} squeeze setups, {sum(v['gap_ok'] for v in views)} exchange gaps; "
+          f"listings known for {', '.join(cat.listings_known(listings)) or 'no exchanges yet'}")
+
     # Detail lookups for the best of each kind, reusing anything fetched in the last day.
     cache = {k: x for k, x in _load(DETAILS, {}).items() if _age_hours(x.get("fetched")) < cfg["detail_cache_hours"] * 3}
+    # Catalyst coins first, whatever their kind: a breakout or squeeze can't wait for the rotation.
+    hot = sorted([v for v in views if v["breakout"] or v["squeeze_ok"]], key=lambda v: -v["pre"])[: cc["detail_hot"]]
+    for v in hot:
+        if _age_hours((cache.get(v["id"]) or {}).get("fetched")) >= cfg["detail_cache_hours"]:
+            try:
+                cache[v["id"]] = coin_detail(v["id"])
+                time.sleep(cfg["sleep_seconds"])
+            except RuntimeError as e:
+                errors.append(f"detail {v['id']}: {str(e)[:50]}")
     util = sorted([v for v in views if not v["meme"]], key=lambda v: -v["pre"])[: cfg["detail_utility"]]
     memes = sorted([v for v in views if v["meme"]], key=lambda v: -v["pre"])[: cfg["detail_meme"]]
     fetched = 0
@@ -742,6 +780,8 @@ def build(crypto_sig, crypto_data):
                 time.sleep(cfg["sleep_seconds"])
             except RuntimeError as e:
                 errors.append(f"detail {v['id']}: {str(e)[:50]}")
+        v["detail"] = cache.get(v["id"])
+    for v in hot:
         v["detail"] = cache.get(v["id"])
     _save(DETAILS, cache)
     print(f"  altcoins: {len(views)} in universe, {fetched} detail lookups, {len(cache)} cached")
@@ -802,13 +842,29 @@ def build(crypto_sig, crypto_data):
     for v in views:
         if not in_native_range(v["pool"], cfg) or not v.get("detail"):
             continue
-        majors = on_majors(v["detail"])
+        majors = sorted(set(on_majors(v["detail"]) or []) | set(v.get("listed") or []))
         if majors:
             continue
         v["on_major"] = majors
         v["news_n"] = len(v["news"])
         prelisting.append(v)
     prelisting.sort(key=lambda v: (-(1 if v["buying_up"] else 0), -(v.get("score") or 0)))
+
+    # Catalyst lists, and the watchlist the hourly watch checks between scans.
+    squeezes = sorted([v for v in views if v["squeeze_ok"]], key=lambda v: -((v.get("deriv") or {}).get("oi_mcap") or 0))[: cc["show"]]
+    gaps = sorted([v for v in views if v["gap_ok"]], key=lambda v: (-len(v["gap"]["signals"]), -(v.get("volume") or 0)))[: cc["show"]]
+    breakouts = sorted([v for v in views if v["breakout"]], key=lambda v: -(v.get("vol_up") or 0))[: cc["show"]]
+    near_sq = sorted([v for v in views if v.get("deriv") and len(v["squeeze_missing"]) == 1],
+                     key=lambda v: -((v.get("deriv") or {}).get("oi_mcap") or 0))[: cc["show"]]
+    watch = {}
+    for kind, lst in (("squeeze", squeezes), ("near_squeeze", near_sq), ("gap", gaps), ("breakout", breakouts), ("prelisting", prelisting[:30])):
+        for v in lst:
+            w = watch.setdefault(v["id"], {"id": v["id"], "symbol": v["symbol"], "name": v["name"], "mcap": v["mcap"], "volume": v["volume"],
+                                           "price": v["price"], "listed": v.get("listed") or [], "kinds": [],
+                                           "float_pct": v.get("float_pct"), "fdv_ratio": v.get("fdv_ratio"), "rs7": v.get("rs7"),
+                                           "pool": {k: (v.get("pool") or {}).get(k) for k in ("chain", "pair", "url", "total_liq", "vol24")} if v.get("pool") else None})
+            w["kinds"].append(kind)
+    _save(WATCH, {"updated": _now().isoformat(), "coins": list(watch.values())})
 
     dex = []
     for p in ((crypto_sig or {}).get("venues") or {}).get("dex_new", []) + ((crypto_sig or {}).get("venues") or {}).get("dex_trending", []):
@@ -828,7 +884,9 @@ def build(crypto_sig, crypto_data):
     slim = lambda v: {k: v.get(k) for k in ("id", "symbol", "name", "image", "rank", "price", "mcap", "fdv", "volume", "fdv_ratio",
                                            "float_pct", "turnover", "ch24", "ch7", "ch30", "rs7", "rs30", "from_ath", "cats", "tvl", "tvl_ch7", "tvl_ch30", "trending",
                                            "meme", "score", "passed", "passed_pct", "quiet_eco", "checks", "flags", "news", "ai",
-                                           "pool", "buying_up", "buying_why", "pregrad_score", "pregrad_missing", "on_major", "news_n")} | {
+                                           "pool", "buying_up", "buying_why", "pregrad_score", "pregrad_missing", "on_major", "news_n",
+                                           "breakout", "liq_up", "vol_up", "deriv", "squeeze_ok", "squeeze_why", "squeeze_missing",
+                                           "gap_ok", "gap", "listed")} | {
         "detail": {k: (v.get("detail") or {}).get(k) for k in ("homepage", "twitter", "telegram", "discord", "chat", "reddit", "github",
                                                               "explorer", "categories", "watchers", "telegram_users", "commits_4w",
                                                               "cex", "cex_count", "dex", "platforms", "genesis")} if v.get("detail") else None,
@@ -849,6 +907,10 @@ def build(crypto_sig, crypto_data):
         "pregrad_close": [slim(v) for v in close],
         "pregrad_in_range": len(in_range),
         "prelisting": [slim(v) for v in prelisting[: cfg["prelist_show"]]],
+        "squeeze": [slim(v) for v in squeezes],
+        "gaps": [slim(v) for v in gaps],
+        "breakouts": [slim(v) for v in breakouts],
+        "listings_known": cat.listings_known(listings),
         "cmc": cmc,
         "headline_count": len(seen),
         "ai_on": bool(os.environ.get("ANTHROPIC_API_KEY")) and bool(cfg.get("ai_due_diligence")),

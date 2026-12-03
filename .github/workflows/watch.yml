@@ -1,0 +1,52 @@
+name: Catalyst watch
+
+# Hourly, between the full scans: exchange listings (one exchange per run), futures funding,
+# and the watchlist's DEX pools. Opens an "Alert: ..." issue and starts a full scan when a
+# listing, squeeze setup or pool breakout fires. Settings: data/altcoins.json "watch".
+on:
+  schedule:
+    - cron: "41 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+  actions: write
+
+concurrency:
+  group: watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - run: pip install -r requirements.txt
+
+      - name: Watch
+        env:
+          COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python -m engine.watch
+
+      - name: Save watch data
+        # Only files this job owns, so it never collides with the full scan's commits.
+        run: |
+          git config user.name "research-engine"
+          git config user.email "actions@github.com"
+          git add data/alt/listings.json data/alt/deriv.json data/alt/watch_state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "watch: $(date -u +'%Y-%m-%d %H:%M UTC')"
+          for i in 1 2 3 4; do
+            git push && exit 0
+            git pull --rebase origin main || { git rebase --abort; sleep 5; }
+          done
+          exit 1

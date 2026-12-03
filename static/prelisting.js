@@ -9,7 +9,7 @@
   var KEY = "paper-prelist-v1";
   var CFG = JSON.parse($("pl-cfg").textContent || "{}");
   var P = CFG.prelist || {}, E = P.entry || {}, FIT = CFG.fit || null;
-  var MAJORS = { binance: "Binance", coinbase: "Coinbase", gdax: "Coinbase", okx: "OKX", okex: "OKX", bybit: "Bybit", upbit: "Upbit", kraken: "Kraken" };
+  var MAJORS = { binance: "Binance", coinbase: "Coinbase", gdax: "Coinbase", okx: "OKX", okex: "OKX", bybit: "Bybit", upbit: "Upbit", bithumb: "Bithumb", kraken: "Kraken" };
   var DEX_RX = /swap|dex|uniswap|pancake|raydium|orca|meteora|aerodrome|velodrome|curve|sushi|jupiter|camelot|trader|balancer|pump/i;
   // CoinGecko platform id -> GeckoTerminal network id
   var NET = { "ethereum": "eth", "binance-smart-chain": "bsc", "solana": "solana", "base": "base", "arbitrum-one": "arbitrum",
@@ -131,6 +131,7 @@
       ((d || {})[k] || []).forEach(function (v) { scanById[v.id] = Object.assign({}, scanById[v.id] || {}, v); });
     });
     renderCands();
+    renderCatalysts();
   });
   fetch("bot.json?t=" + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; }).then(function (d) { bot = d; renderBot(); });
 
@@ -184,7 +185,9 @@
       detail: { cex: cex, cex_count: cex.length, watchers: c.watchlist_portfolio_users, commits_4w: (c.developer_data || {}).commit_count_4_weeks },
       on_major: Object.keys(maj), pool: pool, news_n: s.news_n || (s.news || []).length, trending: s.trending,
       buying_up: s.buying_up != null ? s.buying_up : !!(pool && pool.buy_share_6h >= 0.55 && pool.vol_accel >= 1.2),
-      score: s.score, flags: s.flags, checks: s.checks, meme: s.meme, tvl: s.tvl, tvl_ch30: s.tvl_ch30, ch24: (md.price_change_percentage_24h || null)
+      score: s.score, flags: s.flags, checks: s.checks, meme: s.meme, tvl: s.tvl, tvl_ch30: s.tvl_ch30, ch24: (md.price_change_percentage_24h || null),
+      deriv: s.deriv, squeeze_ok: s.squeeze_ok, squeeze_why: s.squeeze_why, squeeze_missing: s.squeeze_missing, gap_ok: s.gap_ok, gap: s.gap,
+      breakout: s.breakout, liq_up: s.liq_up, vol_up: s.vol_up, inScan: !!s.id
     };
   }
 
@@ -266,6 +269,7 @@
         '<div class="rs-price"><div class="p">' + usd(v.price) + '</div><div class="ch">' + sgn(v.ch24) + " 24h</div></div></div>" +
       '<ul class="rs-flags"><li class="' + vd.cls + '"><b>' + esc(vd.text) + "</b></li></ul>" +
       '<h3 class="rs-h">Pre-listing checklist <span class="faint">the same five rules the bot uses</span></h3>' + checklist(rows) +
+      catalystBlock(v) +
       '<h3 class="rs-h">Native markets <span class="faint">' + (pools.length ? "pick the pool to trade against" : "none found") + "</span></h3>" +
       (pools.length ? '<div class="tablewrap"><table><thead><tr><th class="l">Trade</th><th class="l">Pool</th><th class="l">DEX</th><th class="l">Network</th><th>Price</th><th>Liquidity</th><th>24h volume</th><th>Buys 6h</th></tr></thead><tbody>' +
         pools.slice(0, 12).map(function (p, i) {
@@ -381,6 +385,52 @@
       if (!window.confirm("Reset the pre-listing practice account? This clears its positions and history in this browser.")) return;
       acct = null; try { localStorage.removeItem(KEY); } catch (e) {}
       renderAcct();
+    });
+  }
+
+  // ------------------------------------------------------------ catalysts
+  function fund(f) { return f == null ? "–" : (f > 0 ? "+" : "") + n(f, 3) + "%"; }
+  function catalystBlock(v) {
+    var rows = [], d = v.deriv;
+    if (!v.inScan) return '<h3 class="rs-h">Catalysts</h3><p class="sub">Not in the latest scan\'s universe, so no futures, listing-gap or breakout reading. Majors listing it now: ' + esc((v.on_major || []).join(", ") || "none") + ".</p>";
+    rows.push({ label: "Short squeeze", ok: v.squeeze_ok ? true : d ? false : null,
+      note: d ? "Funding " + fund(d.funding) + ", open interest " + n(d.oi_mcap, 1) + "× market cap, futures volume " + n(d.fut_spot, 1) + "× spot" +
+        (v.squeeze_ok ? ": " + (v.squeeze_why || []).join("; ") : (v.squeeze_missing || []).length ? "; missing " + v.squeeze_missing.join(", ") : "") : "No perpetual futures" });
+    var g = v.gap || {};
+    rows.push({ label: "Exchange gap", ok: v.gap_ok ? true : (g.on || g.binance_futures) ? false : null,
+      note: "On " + ((g.on || []).join(", ") || "no majors") + (g.binance_futures ? " + Binance futures" : "") + (g.missing && g.missing.length ? "; missing " + g.missing.join(", ") : "") +
+        ((g.signals || []).length ? ": " + g.signals.join("; ") : "") });
+    rows.push({ label: "Pool breakout", ok: v.breakout ? true : v.liq_up != null ? false : null,
+      note: v.liq_up != null ? "Liquidity " + (v.liq_up >= 0 ? "+" : "") + n(v.liq_up, 0) + "%, volume " + (v.vol_up >= 0 ? "+" : "") + n(v.vol_up, 0) + "% against the recent average (needs +25% and +75%)" : "Not enough pool history yet" });
+    return '<h3 class="rs-h">Catalysts <span class="faint">from the latest scan</span></h3>' + checklist(rows);
+  }
+  function renderCatalysts() {
+    var s = scan || {}, el = $("pl-catalysts");
+    if (!scan) { el.innerHTML = '<p class="sub" style="margin:0">The altcoin scan hasn\'t produced a list yet.</p>'; return; }
+    function tbl(title, sub, list, head, row) {
+      return '<h3 class="rs-h">' + title + ' <span class="faint">' + sub + "</span></h3>" + (list && list.length ?
+        '<div class="tablewrap"><table><thead><tr><th class="l">Coin</th>' + head + "</tr></thead><tbody>" + list.map(function (v) {
+          return '<tr><td class="l"><b><a href="?id=' + encodeURIComponent(v.id) + '" data-load="' + esc(v.id) + '">' + esc(v.symbol) + '</a></b> <span class="faint">' + esc(v.name) + "</span></td>" + row(v) + "</tr>";
+        }).join("") + "</tbody></table></div>" : '<p class="sub">None in the latest scan.</p>');
+    }
+    var known = s.listings_known || [];
+    el.innerHTML =
+      tbl("Short-squeeze setups", "crowded shorts on a thin float", s.squeeze, "<th>Funding</th><th>Open interest ÷ cap</th><th>Futures ÷ spot</th><th>Market cap</th><th class=\"l\">Why</th>", function (v) {
+        var d = v.deriv || {};
+        return "<td>" + fund(d.funding) + "</td><td>" + n(d.oi_mcap, 1) + "×</td><td>" + n(d.fut_spot, 1) + "×</td><td>" + big(v.mcap) + '</td><td class="l pp-note">' + esc((v.squeeze_why || []).slice(2).join("; ")) + "</td>";
+      }) +
+      tbl("Exchange gaps", known.length >= 4 ? "on some majors, missing Upbit, Bithumb or Binance spot" : "filling in: listings known for " + (known.join(", ") || "no exchanges yet") + " (the hourly watch adds one exchange an hour)", s.gaps,
+        "<th class=\"l\">On</th><th class=\"l\">Missing</th><th>Market cap</th><th>Volume</th><th class=\"l\">Signals</th>", function (v) {
+        var g = v.gap || {};
+        return '<td class="l">' + esc((g.on || []).join(", ") + (g.binance_futures ? (g.on && g.on.length ? " + " : "") + "Binance futures" : "")) + '</td><td class="l">' + esc((g.missing || []).join(", ")) + "</td><td>" + big(v.mcap) + "</td><td>" + big(v.volume) +
+          '</td><td class="l pp-note">' + esc((g.signals || []).join("; ")) + "</td>";
+      }) +
+      tbl("Pool breakouts", "DEX liquidity and volume jumping against their recent average", s.breakouts, "<th>Liquidity</th><th>Volume</th><th>Pool</th><th>Market cap</th>", function (v) {
+        return "<td>+" + n(v.liq_up, 0) + "%</td><td>+" + n(v.vol_up, 0) + "%</td><td>" + big((v.pool || {}).total_liq) + "</td><td>" + big(v.mcap) + "</td>";
+      }) +
+      '<p class="faint" style="margin:10px 0 0">Setups, not certainties: most never pop, and the ones that do can reverse within hours. EVAA fell 28% from its peak the same day.</p>';
+    el.querySelectorAll("[data-load]").forEach(function (a) {
+      a.addEventListener("click", function (e) { e.preventDefault(); choose(a.getAttribute("data-load")); window.scrollTo({ top: 0, behavior: "smooth" }); });
     });
   }
 

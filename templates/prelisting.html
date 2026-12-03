@@ -14,6 +14,9 @@
 <div id="pl-status" class="rs-status" aria-live="polite"></div>
 <div id="pl-out"></div>
 
+<h3 class="pp-h2">Catalyst screens <span class="faint">setups like EVAA's short squeeze and RITUAL's Upbit listing, from the latest scan · the hourly watch alerts you between scans</span></h3>
+<div class="pp-panel" id="pl-catalysts"><p class="sub" style="margin:0">Loading the latest scan…</p></div>
+
 <h3 class="pp-h2">Today's candidates <span class="faint">coins with a working native market and no major listing, from the latest scan</span></h3>
 <div class="pp-panel" id="pl-cands"><p class="sub" style="margin:0">Loading the latest scan…</p></div>
 
@@ -53,7 +56,16 @@
   <li><b>Sell pressure:</b> sell everything if buys fall under {{ (x.sell_pressure_below * 100)|int }}% of trades for {{ x.sell_pressure_ticks }} refreshes in a row.</li>
   <li><b>Time:</b> sell everything after {{ x.max_hold_days }} days without a major listing. The bet was a listing soon; a coin that doesn't get one is tying up money.</li>
 </ul>
-<h4>5. Doing it by hand</h4>
+{% set sq = p.setups.squeeze %}{% set gp = p.setups.gap %}
+<h4>5. Two more setups (added after EVAA and RITUAL)</h4>
+<ul>
+  <li><b>Short squeeze:</b> traders are crowded into bets that the price will fall, on a coin with little supply circulating. Signs: funding negative (shorts paying longs) for several readings in a row, open futures bets worth at least half the market cap, plus two of: futures volume 5× spot or more, under 30% of supply circulating, beating Bitcoin this week, a DEX pool breakout. If the price ticks up, shorts are forced to buy back and the move feeds itself. EVAA went from $1.39 to $19.30 in 39 hours this way. The bot puts in {{ sq.position_pct }}% (at most {{ sq.max_positions }} at once), sells half at {{ sq.exits.take_profit_x }}× and trails the rest {{ sq.exits.trail_after_tp_pct }}% below its high, stops out at -{{ sq.exits.stop_pct }}%, sells everything if funding flips to +{{ sq.exits.funding_exit }}% or more (longs are now the crowded side), and gives it {{ sq.exits.max_hold_days }} days.</li>
+  <li><b>Exchange gap:</b> already on one or two major exchanges, or on Binance futures without Binance spot, but missing Upbit, Bithumb or Binance spot. Korean exchanges tend to list tokens that already trade on Coinbase or Binance, and their listings move prices hardest: RITUAL rose about 1,600% within hours of Upbit's announcement. It needs a market cap of $20M or more, $1M+ daily volume and two signals (Binance futures but no spot, on Coinbase but not in Korea, only on one or two majors, 50%+ below its high, in the news, a pool breakout). The bot puts in {{ gp.position_pct }}% (at most {{ gp.max_positions }}), sells half when a new major lists it and trails the rest, stops out at -{{ gp.exits.stop_pct }}%, and gives it {{ gp.exits.max_hold_days }} days.</li>
+  <li><b>Pool breakout:</b> a DEX pool's liquidity up 25%+ and volume up 75%+ against its recent average. EVAA's pool did this on Nov 29, about 11 hours into its 39-hour run. A breakout moves a coin to the front of the queue for a full check, and counts as a sign for both setups above.</li>
+  <li><b>Hourly watch:</b> between the three daily scans, a watch checks futures data, the watchlist's pools and one major exchange's new listings every hour. When something fires, it opens a GitHub issue titled "Alert: …" (GitHub emails you) and starts a full scan.</li>
+  <li>With futures trading, heavy volume through a small pool is normal arbitrage, so the "organic buying" rule doesn't count it as wash trading.</li>
+</ul>
+<h4>6. Doing it by hand</h4>
 <ul>
   <li>Search a coin above. The checklist shows each rule with the numbers behind it; "can't tell" means the data isn't there, which the bot treats as a no.</li>
   <li>Check what the data can't: the team, the token contract (renounced ownership, no mint or blacklist functions, liquidity locked), and whether listing talk is real or paid promotion.</li>
