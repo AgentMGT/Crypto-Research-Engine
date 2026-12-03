@@ -42,11 +42,15 @@ def derivatives(errors):
     """{SYMBOL: {oi, fvol, funding, venues, binance}} for perpetual futures, from one CoinGecko call.
     funding is the open-interest-weighted rate per funding period, in percent (0.01 = 0.01%)."""
     try:
-        rows = get_json(f"{CG}/derivatives", params={"include_tickers": "unexpired"}, headers=CG_HEADERS, retries=2)
+        rows = get_json(f"{CG}/derivatives", headers=CG_HEADERS, retries=2)
     except Exception as e:
         errors.append(f"CoinGecko futures: {str(e)[:50]}")
         return {}
     out = {}
+    if isinstance(rows, list):
+        from collections import Counter
+        print(f"  futures: {len(rows)} tickers; contract types {dict(Counter((r.get('contract_type') or '?') for r in rows).most_common(4))}; "
+              f"markets {len({r.get('market') for r in rows})}; sample {[(r.get('market'), r.get('symbol'), r.get('index_id')) for r in rows[:3]]}")
     for r in rows if isinstance(rows, list) else []:
         if (r.get("contract_type") or "").lower() != "perpetual":
             continue
