@@ -52,7 +52,8 @@ jobs:
           git commit -m "watch: $(date -u +'%Y-%m-%d %H:%M UTC')"
           for i in 1 2 3 4; do
             git push && exit 0
-            git pull --rebase origin main || { git rebase --abort; sleep 5; }
+            # These files are the watch's own, so on a collision this run's newer copy wins.
+            git pull --rebase -X theirs origin main || { git rebase --abort; sleep 5; }
           done
           exit 1
 
