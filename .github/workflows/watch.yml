@@ -3,6 +3,11 @@ name: Catalyst watch
 # Hourly, between the full scans: exchange listings (one exchange per run), futures funding,
 # and the watchlist's DEX pools. Opens an "Alert: ..." issue and starts a full scan when a
 # listing, squeeze setup or pool breakout fires. Settings: data/altcoins.json "watch".
+#
+# GitHub's cron scheduler drops runs for hours at a time (it went silent for 13+ hours on
+# 2-3 Dec 2026), so each run starts the next one about an hour later, and starts a full scan
+# whenever one is overdue. The schedule below only restarts the chain if it ever breaks; the
+# concurrency group keeps it to one chain.
 on:
   schedule:
     - cron: "41 * * * *"
@@ -20,7 +25,7 @@ concurrency:
 jobs:
   watch:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 80
     steps:
       - uses: actions/checkout@v5
 
@@ -50,3 +55,22 @@ jobs:
             git pull --rebase origin main || { git rebase --abort; sleep 5; }
           done
           exit 1
+
+      - name: Start a full scan if one is overdue
+        # The full scans' own schedule is just as unreliable: start one when the last is over 7.5 hours old.
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          last=$(gh api "repos/${{ github.repository }}/actions/workflows/refresh.yml/runs?per_page=1" --jq '.workflow_runs[0].created_at')
+          age=$(( $(date +%s) - $(date -d "$last" +%s) ))
+          echo "last full scan started ${age}s ago"
+          if [ "$age" -gt 27000 ]; then gh workflow run refresh.yml --repo ${{ github.repository }} --ref main && echo "started a full scan"; fi
+
+      - name: Start the next hourly watch
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep $(( 3240 + RANDOM % 120 ))
+          gh workflow run watch.yml --repo ${{ github.repository }} --ref main
