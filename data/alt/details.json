@@ -76,60 +76,51 @@
   "twitter_followers": null,
   "watchers": 118427
  },
- "adex": {
+ "across-protocol": {
   "categories": [
-   "Artificial Intelligence (AI)",
-   "BNB Chain Ecosystem",
+   "Polygon Ecosystem",
+   "Arbitrum Ecosystem",
    "Ethereum Ecosystem",
-   "AI Agents",
-   "AI Applications",
-   "DeFAI",
-   "x402 Ecosystem",
-   "Robinhood Ecosystem"
+   "Optimism Ecosystem",
+   "Bridge Governance Tokens",
+   "Cross-chain Communication",
+   "Intent",
+   "Boba Network Ecosystem",
+   "Blockchain Capital Portfolio",
+   "Made in USA"
   ],
   "cex": [
-   "Biconomy.com",
-   "Binance",
-   "Bitrue",
-   "Bittime",
-   "Bitvavo",
-   "Gate",
-   "Kraken",
-   "KuCoin",
-   "MEXC",
-   "Mudrex",
-   "TokoCrypto",
-   "Toobit"
+   "Balancer V2",
+   "BingX",
+   "Gate"
   ],
-  "cex_count": 14,
-  "chat": null,
+  "cex_count": 3,
+  "chat": "https://medium.com/across-protocol",
   "commits_4w": null,
-  "description": "heyAura is a personal AI agent, helping users optimize their portfolio by generating yield, identifying opportunities, and automatically claiming airdrops. It gathers real-time data by analyzing onchain activity, assessing risk tolerance, and considering current market conditions and trends to deliver the most suitable suggestions. heyAura can even execute strategies on smart accounts by taking into account the user risk tolerance level.",
+  "description": "Across is an optimistic cross-chain bridge secured by UMA\u2019s optimistic oracle. It is optimized for capital efficiency with a single liquidity pool, a competitive relayer landscape, and a no-slippage fee model. ",
   "dex": [
-   "PancakeSwap (v2)",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V4 (Ethereum)",
-   "Uniswap V4 (Robinhood)"
+   "Uniswap V4 (Ethereum)"
   ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0xade00c28244d5ce17d72e40330b1c318cd12b7c3",
-  "fetched": "2026-11-30T03:34:05.618977+00:00",
-  "genesis": "2017-07-01",
-  "github": "https://github.com/heyauradev",
-  "homepage": "https://www.heyaura.com/",
+  "discord": "https://discord.across.to/",
+  "explorer": "https://etherscan.io/token/0x44108f0223a3c3028f5fe7aec7f9bb2e66bef82f",
+  "fetched": "2026-12-03T15:04:33.284485+00:00",
+  "genesis": null,
+  "github": "https://github.com/across-protocol",
+  "homepage": "https://across.to/",
   "platforms": [
-   "binance-smart-chain",
+   "arbitrum-one",
+   "boba",
    "ethereum",
-   "robinhood"
+   "optimistic-ethereum"
   ],
-  "reddit": "https://www.reddit.com/r/AdEx",
-  "sentiment_up": null,
+  "reddit": null,
+  "sentiment_up": 100.0,
   "stars": null,
-  "telegram": "https://t.me/+Oki8IRbVXVlmNTQ0",
+  "telegram": null,
   "telegram_users": null,
-  "twitter": "https://x.com/heyAura",
+  "twitter": "https://x.com/AcrossProtocol",
   "twitter_followers": null,
-  "watchers": 9348
+  "watchers": 7809
  },
  "aeon-2": {
   "categories": [
@@ -169,6 +160,61 @@
   "twitter": "https://x.com/aeonframework",
   "twitter_followers": null,
   "watchers": 386
+ },
+ "aerodrome-finance": {
+  "categories": [
+   "Decentralized Exchange (DEX)",
+   "Exchange-based Tokens",
+   "Decentralized Finance (DeFi)",
+   "Automated Market Maker (AMM)",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "Made in USA",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Biconomy.com",
+   "Bit2Me",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "BloFin",
+   "BtcTurk | Kripto",
+   "Bybit",
+   "CEX.IO"
+  ],
+  "cex_count": 29,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Aerodrome Finance is a next-generation AMM designed to serve as Base's central liquidity hub, combining a powerful liquidity incentive engine, vote-lock governance model, and friendly user experience. Aerodrome inherits the latest features from Velodrome V2.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Aerodrome Slipstream 2",
+   "Aerodrome Slipstream 3",
+   "Curve (Base)",
+   "PancakeSwap V3 (Base)"
+  ],
+  "discord": "https://discord.gg/aerodrome",
+  "explorer": "https://basescan.org/token/0x940181a94a35a4569e4529a3cdfb74e38fd98631",
+  "fetched": "2026-12-03T15:00:45.610112+00:00",
+  "genesis": null,
+  "github": "https://github.com/aerodrome-finance",
+  "homepage": "https://aerodrome.finance/",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/aerodromefi",
+  "twitter_followers": null,
+  "watchers": 87263
  },
  "aevo-exchange": {
   "categories": [
@@ -372,6 +418,45 @@
   "twitter_followers": null,
   "watchers": 113403
  },
+ "arcblock": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Infrastructure",
+   "Ethereum Ecosystem",
+   "AI Framework",
+   "Made in USA"
+  ],
+  "cex": [
+   "Bitkub",
+   "Coinbase Exchange",
+   "Gate"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "The ArcBlock project was created to create the first Blockchain ecosystem in the world. Develop and develop decentralized applications (DApp) according to objectives. ArcBlock, one of the ICO projects emerging in early 2018. Just launched on 3/1/2018, ArcBlock has quickly attracted the attention of technology as well as investors. ArcBlock brings great technological advancements that will open the third generation of blockchain applications.\n\nArcblock work by bridging the gap between different blockchains and their respective ecosystems has not been easy. There are some solutions which attempt to solve this problem, but it is evident there is plenty of room for competition in this regard. Building an open chain access layer capable of spanning multiple new and existing blockchains is a very interesting business model.\n\nBuilding a new ecosystem meant to connect various chains will not be easy. As of right now, the team has completed its token sale, and the first public release candidate for the Open Chain Access Protocol will be released in Q3. Early 2019 will herald the introduction of more technical features and an Ethereum Blocklet prototype.",
+  "dex": [
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xb98d4c97425d9908e66e53a6fdf673acca0be986",
+  "fetched": "2026-12-03T15:03:23.160483+00:00",
+  "genesis": null,
+  "github": "https://github.com/ArcBlock/ArcBlock-Token",
+  "homepage": "https://www.arcblock.io/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/arcblock/",
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/ArcBlock",
+  "telegram_users": null,
+  "twitter": "https://x.com/ArcBlock_io",
+  "twitter_followers": null,
+  "watchers": 11104
+ },
  "aurora-near": {
   "categories": [
    "Near Protocol Ecosystem",
@@ -491,7 +576,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/3B1ijcocM5EDga6XxQ7JLW7weocQPWWjuhBYG8Vepump",
-  "fetched": "2026-12-02T12:30:14.913714+00:00",
+  "fetched": "2026-12-03T15:00:49.369308+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://barkingpuppysol.com/",
@@ -662,6 +747,148 @@
   "twitter": "https://x.com/bioprotocol",
   "twitter_followers": null,
   "watchers": 17139
+ },
+ "bittorrent": {
+  "categories": [
+   "Storage",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "DePIN",
+   "Alleged SEC Securities",
+   "Binance Launchpad",
+   "Tron Ecosystem",
+   "Energi Ecosystem",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "BitTorrent Ecosystem",
+   "GMCI DePIN Index",
+   "GMCI Index"
+  ],
+  "cex": [
+   "Azbit",
+   "Binance",
+   "Binance US",
+   "BingX",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bitvavo",
+   "Bybit",
+   "Byte Exchange",
+   "CEX.IO",
+   "CoinW"
+  ],
+  "cex_count": 34,
+  "chat": null,
+  "commits_4w": null,
+  "description": "1. What Is BitTorrent (BTT)?\n\nBitTorrent is a decentralized infrastructure ecosystem spanning peer-to-peer content distribution, decentralized computing, and blockchain scaling and settlement. Its origins date back to the BitTorrent file-sharing protocol released in 2001, and it became part of the TRON ecosystem in 2018.\n\nFollowing its October 2026 brand upgrade, BitTorrent serves as the unified primary brand for three core products: BitTorrent, the P2P content distribution network; BTTInferGrid, the decentralized AI inference compute network; and BitTorrent Chain (BTTC), the scaling and settlement network. BTT is the ecosystem\u2019s utility token, supporting resource payments, gas fees, node incentives, staking, and governance.\n\n2. How Does BTT Work?\n\nBTT serves as the common economic medium across the BitTorrent ecosystem, connecting resource consumption with payments and participant incentives.\n\nIn BitTorrent Speed, users can spend BTT to incentivize faster downloads and earn BTT by contributing upload bandwidth. BTTInferGrid uses BTT for service settlement and rewards for computing contributions, with verification mechanisms assessing task results. On BTTC, BTT is the native token used to pay gas fees, stake with validators, earn staking rewards, and participate in governance.\n\nBitTorrent also allocates 100% of revenue from its decentralized services to quarterly BTT buybacks and burns, linking ecosystem business activity with the removal of tokens from circulation.",
+  "dex": [
+   "Biswap",
+   "PancakeSwap (v2)",
+   "PancakeSwap V3 (BSC)",
+   "SquadSwap Dynamo (BSC)",
+   "SunSwap V2",
+   "SunSwap V3"
+  ],
+  "discord": "https://discordapp.com/invite/JPUTmw2",
+  "explorer": "https://tronscan.org/#/token20/TAFjULxiVgT4qWk6UZwjqwZXTSaGaqnVp4",
+  "fetched": "2026-12-03T15:00:42.032304+00:00",
+  "genesis": null,
+  "github": "https://github.com/bittorrent/bittorrent.org",
+  "homepage": "https://www.bittorrent.com/btt/brand-voice/",
+  "platforms": [
+   "binance-smart-chain",
+   "bittorrent",
+   "energi",
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/Bittorrent/",
+  "sentiment_up": 50.0,
+  "stars": null,
+  "telegram": "https://t.me/BTTBitTorrent",
+  "telegram_users": null,
+  "twitter": "https://x.com/bittorrent",
+  "twitter_followers": null,
+  "watchers": 62626
+ },
+ "bluzelle": {
+  "categories": [
+   "Smart Contract Platform",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "DePIN",
+   "Decentralized Science (DeSci)",
+   "Osmosis Ecosystem",
+   "Energi Ecosystem",
+   "GMCI DePIN Index",
+   "GMCI Index"
+  ],
+  "cex": [
+   "Coinbase Exchange",
+   "Gate",
+   "Kraken",
+   "KuCoin"
+  ],
+  "cex_count": 4,
+  "chat": null,
+  "commits_4w": null,
+  "description": "At Bluzelle, we see technology as a powerful tool to solve humanity's most pressing challenges. As creators of a robust decentralized blockchain ecosystem\u2014including the Bluzelle Chain, BLZ token, and NFT marketplace Capella\u2014we are uniquely positioned to revolutionize how science is conducted, funded, and shared. Our DeSci (Decentralized Science) platform is designed to empower all scientific fields, fostering innovation across disciplines. ",
+  "dex": [
+   "ApeSwap",
+   "Uniswap V2 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x5732046a883704404f284ce41ffadd5b007fd668",
+  "fetched": "2026-12-03T15:04:26.741224+00:00",
+  "genesis": "2018-01-15",
+  "github": "https://github.com/njmurarka/bluzelle",
+  "homepage": "https://bluzelle.com/",
+  "platforms": [
+   "binance-smart-chain",
+   "energi",
+   "ethereum",
+   "osmosis"
+  ],
+  "reddit": "https://www.reddit.com/r/Bluzelle/",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/bluzelle",
+  "telegram_users": null,
+  "twitter": "https://x.com/BluzelleHQ",
+  "twitter_followers": null,
+  "watchers": 23863
+ },
+ "burn-lucky-sheep": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Meme",
+   "Chinese Meme",
+   "Flap Ecosystem"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "BE THE LUCKY SHEEP. TAKE IT ALL.\nA burn-powered game of timing, conviction and one decisive moment. Step into the chamber when the protocol is ready.\n\nWhat is Lucky Sheep?\nThe whitepaper describes a decentralized last-burner game using a \u201cburning means locking\u201d model, a countdown and a grand prize. Custody and release rules for committed tokens need contract clarification.\n\nA simple wager. A relentless clock.\nEvery burn moves the game forward. The round rewards the last participant and the most committed burners. The exact rules and weights await verification against deployed contracts.",
+  "dex": [
+   "PancakeSwap (v2)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x72eff1574f9042adaea5a9832a182735fcd97777#transactions",
+  "fetched": "2026-12-03T15:00:53.510816+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://flap.sh/bnb/0x72EfF1574f9042ADaeA5A9832A182735fcD97777",
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/LuckySheep2027",
+  "telegram_users": null,
+  "twitter": "https://x.com/luckysheep2027",
+  "twitter_followers": null,
+  "watchers": 10
  },
  "buttcoin-7": {
   "categories": [
@@ -947,6 +1174,46 @@
   "twitter_followers": null,
   "watchers": 268
  },
+ "codec-flow": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Solana Ecosystem",
+   "Pump.fun Ecosystem",
+   "Peaq Ecosystem",
+   "Robotics",
+   "x402 Ecosystem"
+  ],
+  "cex": [
+   "MachineX"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "CodecFlow is the first Operator platform built on Vision-Language Actions (VLAs), enabling AI to see, reason, and act across screens or robotic systems. \nIt includes Fabric, a multi-cloud execution layer for GPU-intensive or compute-heavy workloads. Fabric optimizes workload placement by sampling live capacity and pricing across connected providers and selecting the lowest-cost node that meets specified requirements.\n\nCodecFlow also developed Operator Kit (optr), a lightweight toolkit for building agents that operate on desktops, browsers, simulations, and robots. Optr provides composable utilities for managing actions, state, episodes, and safety, with a modular design that keeps other components pluggable. \n\nTogether, these components form a framework that supports the development and deployment of agents across diverse digital and physical environments",
+  "dex": [
+   "Meteora",
+   "PumpSwap",
+   "Raydium"
+  ],
+  "discord": "https://discord.gg/4Vu2CPepng",
+  "explorer": "https://solscan.io/token/69LjZUUzxj3Cb3Fxeo1X4QpYEQTboApkhXTysPpbpump",
+  "fetched": "2026-12-03T15:02:43.280980+00:00",
+  "genesis": null,
+  "github": "https://github.com/codecflow",
+  "homepage": "https://codecflow.ai/",
+  "platforms": [
+   "peaq",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/codecflow",
+  "telegram_users": null,
+  "twitter": "https://x.com/Codecopenflow",
+  "twitter_followers": null,
+  "watchers": 1746
+ },
  "conconai": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -1009,7 +1276,7 @@
    "Bitunix",
    "BloFin"
   ],
-  "cex_count": 32,
+  "cex_count": 31,
   "chat": "https://docs.cookie.community/cookie-dao",
   "commits_4w": null,
   "description": "Cookie DAO is the largest AI agents index and a data layer for AI and humans. It created crypto\u2019s first AI Agents index, [cookie.fun](http://cookie.fun/), giving investors and traders a top-level overview of the AI agents market. It eliminates the need to blindly invest in hundreds of new AI agents by providing data that allows for informed and targeted investments. Real-time analytics make powerful decision-making easier and safer for traders to laser-pick the most promising agents to invest in or spot market and sentiment shifts in real time.\n\nBased on 7TB of live data feeds, Cookie DAO is building the primary infrastructure for AI agents-driven reality. Cookie DAO is the first project on the market to aggregate and index live data of all AI agents, presenting it in human\u2014and AI-friendly formats\u2014index dashboards and agent APIs.\n\nCookie DAO is powered by the COOKIE token, which guarantees that Cookie DAO keeps gathering and indexing the growing amount of AI agent data. It is a utility token that that grants access to the token-gated sections of the [cookie.fun](http://cookie.fun) index and is required for AI agents that plug into the Cookie DAO APIs.",
@@ -1022,7 +1289,7 @@
   ],
   "discord": "https://discord.com/invite/XKhHrHtSHK",
   "explorer": "https://bscscan.com/token/0xc0041ef357b183448b235a8ea73ce4e4ec8c265f",
-  "fetched": "2026-12-02T12:31:39.100077+00:00",
+  "fetched": "2026-12-03T15:01:26.612525+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.cookie.fun/",
@@ -1032,13 +1299,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/cookie_dao",
   "telegram_users": null,
   "twitter": "https://x.com/cookiedotfun",
   "twitter_followers": null,
-  "watchers": 33271
+  "watchers": 33270
  },
  "cow-protocol": {
   "categories": [
@@ -1253,7 +1520,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x23a2847d772803f9efc64b4277b782b06296fe51",
-  "fetched": "2026-12-01T10:57:53.679304+00:00",
+  "fetched": "2026-12-03T15:02:46.591269+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://usedot.xyz",
@@ -1267,7 +1534,109 @@
   "telegram_users": null,
   "twitter": "https://x.com/usedotai",
   "twitter_followers": null,
-  "watchers": 486
+  "watchers": 488
+ },
+ "doublezero": {
+  "categories": [
+   "Infrastructure",
+   "Solana Ecosystem",
+   "Binance Alpha Spotlight",
+   "CoinList Launchpad"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitlo",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "BtcTurk | Kripto",
+   "Bybit"
+  ],
+  "cex_count": 34,
+  "chat": "https://doublezero.xyz/journal",
+  "commits_4w": null,
+  "description": "DoubleZero is a protocol that enables a global fiber network for high-performance data distribution. Powered by independent fiber contributors and coordinated onchain, it delivers low-latency networking and real-time market data for blockchains, prediction markets and other systems where milliseconds matter. Validators route traffic over a private fiber overlay with automatic fallback to the public internet, and DoubleZero Edge delivers real-time market data by multicast over dedicated fiber. 2Z is the network\u2019s native utility token, connecting the people who use the network with the people who build it.",
+  "dex": [
+   "Meteora DAMM V2",
+   "Raydium (CLMM)"
+  ],
+  "discord": "https://discord.com/invite/doublezerotech",
+  "explorer": "https://solscan.io/token/J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+  "fetched": "2026-12-03T15:00:37.195502+00:00",
+  "genesis": null,
+  "github": "http://github.com/doublezerofoundation",
+  "homepage": "https://doublezero.xyz/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/doublezero",
+  "twitter_followers": null,
+  "watchers": 3205
+ },
+ "dusk-network": {
+  "categories": [
+   "Smart Contract Platform",
+   "BNB Chain Ecosystem",
+   "Layer 1 (L1)",
+   "Ethereum Ecosystem",
+   "Zero Knowledge (ZK)",
+   "Real World Assets (RWA)",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "Privacy Blockchain"
+  ],
+  "cex": [
+   "BTCC",
+   "Bancor (V2)",
+   "Biconomy.com",
+   "Binance",
+   "Binance US",
+   "BitKan",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "BloFin",
+   "CEX.IO"
+  ],
+  "cex_count": 28,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Dusk is a public, permissionless Layer 1 blockchain purpose-built for regulated financial markets. It enables the native issuance, trading, and settlement of real-world assets (RWAs) in full compliance with EU regulations such as MiFID II, MiCA, and the DLT Pilot Regime. Through strategic partnerships - including with NPEX, a Dutch MTF-regulated exchange, and Quantoz, a MiCA-compliant EMI issuing EURQ\u2014Dusk facilitates the creation of secondary markets for digital securities. With privacy-preserving smart contracts, zero-knowledge compliance infrastructure, and institutional custody solutions like Dusk Vault, Dusk provides the complete stack for compliant on-chain finance in Europe.",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V1 (BSC)",
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": "https://discord.gg/dusk-official",
+  "explorer": "https://apps.dusk.network/explorer/",
+  "fetched": "2026-12-03T15:03:16.592571+00:00",
+  "genesis": null,
+  "github": "https://github.com/dusk-network/dusk-blockchain",
+  "homepage": "https://dusk.network/",
+  "platforms": [
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/DuskNetwork/",
+  "sentiment_up": 33.33,
+  "stars": null,
+  "telegram": "https://t.me/DuskNetwork",
+  "telegram_users": null,
+  "twitter": "https://x.com/DuskFoundation",
+  "twitter_followers": null,
+  "watchers": 32074
  },
  "egl1": {
   "categories": [
@@ -1664,38 +2033,6 @@
   "twitter_followers": null,
   "watchers": 84
  },
- "golden-butterfly-sacred-armor": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Meme",
-   "Chinese Meme"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": null,
-  "commits_4w": null,
-  "description": "\u91d1\u8776\u5723\u7532\nDung Beetle International Alliance \u00b7 1,000 Iron Army Members Holding 100,000 Tokens + 150 Core Foundation Members Holding 300,000 Tokens\nNational Offline Promotion: Over 70 Offline Promotion Workshops Operating Simultaneously\nPangu has enabled countless people to witness that \"community is power\". Today, the Dung Beetle ecosystem features a more mature model, a clearer closed loop, and more determined executors!\n\n\ud83d\udfe9 Transaction Tax Mechanism (3% charged on both buying and selling sides)\n\u00b7 1% \u2192 Used for repurchase and burning of Dung Beetle tokens\n\u00b7 1% \u2192 Used to purchase Dung Beetle tokens to form LP, which flows back to the Dung Beetle liquidity pool\n\u00b7 1% \u2192 Dividends for token holders (distributed in Dung Beetle tokens to holders with no less than 20,000 tokens held)\n\n\u2705 Ecological Supporting Partners\n\u00b7 \ud83d\udd39 Butterfly Platform ecological support (traffic + technical empowerment)\n\u00b7 \ud83d\udd39 Professional market value management team &amp; market maker (stable market protection)\n\u00b7 \ud83d\udd39 Joint consolidation by the consensus iron army of Dung Beetle International Alliance (community consensus backing)\n\u00b7 \ud83d\udd39 Post-market boosting support of US$1.5 million from the Foundation of Dung Beetle International Alliance (capital backing)",
-  "dex": [
-   "PancakeSwap (v2)"
-  ],
-  "discord": null,
-  "explorer": "https://bscscan.com/address/0x3e86832b28854b5c7a86e8666ac4ab92cda1843e",
-  "fetched": "2026-11-30T03:30:18.982308+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://x.com/skl_flap",
-  "platforms": [
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/SKL_Flap",
-  "telegram_users": null,
-  "twitter": "https://x.com/skl_flap",
-  "twitter_followers": null,
-  "watchers": 46
- },
  "hims-hers-health-ondo-tokenized-stock": {
   "categories": [
    "Tokenized Assets",
@@ -1837,6 +2174,39 @@
   "twitter": "https://x.com/ondo",
   "twitter_followers": null,
   "watchers": 1159
+ },
+ "jager-hunter": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Meme",
+   "Binance Alpha Spotlight"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V3 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x74836cC0E821A6bE18e407E6388E430B689C66e9",
+  "fetched": "2026-12-03T15:01:16.898652+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://jager.meme/",
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/jager_BSC",
+  "telegram_users": null,
+  "twitter": "https://x.com/jager_BSC",
+  "twitter_followers": null,
+  "watchers": 1864
  },
  "kgen": {
   "categories": [
@@ -2260,7 +2630,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
-  "fetched": "2026-12-02T12:32:55.194446+00:00",
+  "fetched": "2026-12-03T15:02:36.595542+00:00",
   "genesis": null,
   "github": "https://github.com/moonwell-fi/mamo-contracts",
   "homepage": "https://mamo.bot",
@@ -2268,13 +2638,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/MamoAIbot",
   "telegram_users": null,
   "twitter": "https://x.com/mamo",
   "twitter_followers": null,
-  "watchers": 3767
+  "watchers": 3768
  },
  "marlin": {
   "categories": [
@@ -2555,7 +2925,7 @@
   ],
   "discord": "https://discord.com/invite/natix-network-811964821000028160",
   "explorer": "https://solscan.io/token/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
-  "fetched": "2026-12-02T12:32:52.031716+00:00",
+  "fetched": "2026-12-03T15:02:39.902749+00:00",
   "genesis": null,
   "github": "https://github.com/natixnetwork",
   "homepage": "https://www.natix.network/",
@@ -2563,13 +2933,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/NATIXNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/NATIXNetwork",
   "twitter_followers": null,
-  "watchers": 7987
+  "watchers": 7990
  },
  "newton-protocol": {
   "categories": [
@@ -2751,6 +3121,37 @@
   "twitter_followers": null,
   "watchers": 30300
  },
+ "obligate-trade-finance-yield": {
+  "categories": [
+   "Solana Ecosystem",
+   "Real World Assets (RWA)"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": "https://medium.com/@obligate",
+  "commits_4w": null,
+  "description": "oTFY is a yield-accruing RWA token providing exposure to a diversified, revolving portfolio of investment-grade digital bonds. The bonds finance asset-backed physical commodity transactions managed by a Singapore-based investment manager. They are issued by a Luxembourg securitization vehicle as Swiss-law ledger-based securities, with Obligate acting as product sponsor.\n\nNear-term priorities include additional on-chain money-market integrations \u2014 such as a dedicated Morpho lending market alongside the existing Kamino market \u2014 and inclusion in multi-issuer RWA vaults, giving holders more venues to use oTFY as collateral and to earn yield",
+  "dex": [
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/BwB3tNH92jKw6naNGDYDbDwRo8bvYxZVvZjRZRcoWR2h",
+  "fetched": "2026-12-03T15:01:29.835977+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.obligate.com/otfy",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/ObligateAG",
+  "telegram_users": null,
+  "twitter": "https://x.com/obligatecom",
+  "twitter_followers": null,
+  "watchers": 18
+ },
  "onyc": {
   "categories": [
    "Solana Ecosystem",
@@ -2931,7 +3332,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-02T12:31:35.873944+00:00",
+  "fetched": "2026-12-03T14:59:26.287435+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -2948,7 +3349,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114907
+  "watchers": 114906
  },
  "pha": {
   "categories": [
@@ -3048,43 +3449,56 @@
   "twitter_followers": null,
   "watchers": 16914
  },
- "proshares-ultrapro-qqq-bstocks-tokenized-stock": {
+ "power-ledger": {
   "categories": [
-   "Tokenized Assets",
-   "BNB Chain Ecosystem",
-   "Tokenized Stocks",
-   "Real World Assets (RWA)",
-   "bStocks Ecosystem"
+   "Energy",
+   "Ethereum Ecosystem",
+   "DePIN",
+   "Alleged SEC Securities",
+   "Energi Ecosystem",
+   "GMCI DePIN Index",
+   "Blockchain Capital Portfolio",
+   "GMCI Index"
   ],
   "cex": [
+   "BTC Markets",
+   "BTCC",
+   "Biconomy.com",
    "Binance",
-   "LBank"
+   "BitKan",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitvavo",
+   "BloFin",
+   "Coinbase Exchange",
+   "Crypto.com Exchange"
   ],
-  "cex_count": 2,
+  "cex_count": 23,
   "chat": null,
   "commits_4w": null,
-  "description": "",
+  "description": "Powerledger (POWR) is a technology company that builds software for distributed and decentralised energy markets for a sustainable future. It has developed a blockchain-based platform that enables the tracking and trading of energy, flexibility services and environmental commodities. Its goal is to provide the platform for a fully modernised, market-driven grid that offers consumers a choice in their energy while driving the democratisation of power.\nHeadquartered in Zug, Switzerland, Powerledger operates in more than 10 countries. Powerledger operates on two blockchain layers; the POWR token is issued on Ethereum as an ERC-20 token, and the Powerledger blockchain - a native Solana based blockchain to process energy transactions on a more scalable network. \n\n\nThe POWR token is an ERC-20 token that acts as a licence required for businesses such as; utilities, renewable energy operators, microgrids, companies committed to 100% renewable energy and property developers to access Powerledger\u2019s platform, and will be able to be used to pay for transactions on the Powerledger blockchain in future. In 2015, 30 countries had reached grid parity, meaning that the price of solar-generated energy was equal to or less than the cost of local retail electricity. Powerledger combines renewable energy and blockchain technology to offer energy solutions that are cheaper and more sustainable than traditional energy alternatives.\n\n\nPowerledger was founded in 2016 to solve a pressing problem: Ener",
   "dex": [
-   "PancakeSwap V3 (BSC)",
-   "Pancakeswap Infinity CLMM (BSC)"
+   "Uniswap V3 (Ethereum)"
   ],
   "discord": null,
-  "explorer": "https://bscscan.com/token/0x462b5f13b7c7748279358962925c5de83bb9e598",
-  "fetched": "2026-11-30T03:35:15.659202+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.binance.com/bstocks-landing",
+  "explorer": "https://etherscan.io/token/0x595832f8fc6bf59c85c527fec3740a1b7a361269",
+  "fetched": "2026-12-03T15:04:29.969123+00:00",
+  "genesis": "2017-06-03",
+  "github": "https://github.com/PowerLedger",
+  "homepage": "https://powerledger.io/",
   "platforms": [
-   "binance-smart-chain"
+   "energi",
+   "ethereum"
   ],
-  "reddit": null,
-  "sentiment_up": null,
+  "reddit": "https://www.reddit.com/r/PowerLedger/",
+  "sentiment_up": 100.0,
   "stars": null,
-  "telegram": null,
+  "telegram": "https://t.me/powerledger",
   "telegram_users": null,
-  "twitter": "https://x.com/binance",
+  "twitter": "https://x.com/PowerLedger_io",
   "twitter_followers": null,
-  "watchers": 28
+  "watchers": 21650
  },
  "prxvt-by-virtuals": {
   "categories": [
@@ -3201,6 +3615,48 @@
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
   "watchers": 21003
+ },
+ "quantus": {
+  "categories": [
+   "Solana Ecosystem",
+   "Layer 1 (L1)",
+   "Near Protocol Ecosystem",
+   "Proof of Work (PoW)",
+   "Quantum-Resistant"
+  ],
+  "cex": [
+   "BigONE",
+   "Near Intents",
+   "Ourbit",
+   "Rhea Finance",
+   "SafeTrade"
+  ],
+  "cex_count": 5,
+  "chat": "https://www.youtube.com/@QuantusNetwork",
+  "commits_4w": null,
+  "description": "Quantus Network is a Proof-of-Work Layer-1 blockchain. It protects assets from quantum computers. It builds post-quantum cryptography into the protocol.\nThe stack uses Parity Substrate. It deploys NIST-approved signatures and encryption. Dilithium (ML-DSA) handles transactions. ML-KEM secures P2P links.\nLegacy elliptic curves fail against Shor. Quantus switches to lattice-based primitives.\nZero-knowledge aggregation with Plonky2 and Poseidon2 keeps throughput high despite big signatures.\nThe network handles value transfer. It manages accounts. It supports apps. Security and self-custody come first.\n",
+  "dex": [
+   "Meteora",
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://explorer.quantus.com/",
+  "fetched": "2026-12-03T14:59:29.487523+00:00",
+  "genesis": null,
+  "github": "https://github.com/Quantus-Network/",
+  "homepage": "https://www.quantus.com/",
+  "platforms": [
+   "near-protocol",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 74.55,
+  "stars": null,
+  "telegram": "https://t.me/QuantusNetwork",
+  "telegram_users": null,
+  "twitter": "https://x.com/QuantusNetwork",
+  "twitter_followers": null,
+  "watchers": 7841
  },
  "redstone-oracles": {
   "categories": [
@@ -3528,7 +3984,7 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 39,
+  "cex_count": 41,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -3540,7 +3996,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-02T12:33:58.428851+00:00",
+  "fetched": "2026-12-03T15:03:19.925363+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -3550,13 +4006,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25869
+  "watchers": 25866
  },
  "safe": {
   "categories": [
@@ -3604,6 +4060,55 @@
   "twitter": "https://x.com/safe",
   "twitter_followers": null,
   "watchers": 5105
+ },
+ "sanctum-2": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Solana Ecosystem",
+   "Liquid Staking Governance Tokens",
+   "LSDFi",
+   "Liquid Staking",
+   "Governance"
+  ],
+  "cex": [
+   "Bithumb",
+   "Bitrue",
+   "Bybit",
+   "Coinone",
+   "Crypto.com Exchange",
+   "Gate",
+   "KCEX",
+   "Kraken",
+   "KuCoin",
+   "MEXC",
+   "Mudrex",
+   "Ourbit"
+  ],
+  "cex_count": 13,
+  "chat": "https://www.twitch.tv/sanctumso",
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Meteora",
+   "Orca"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
+  "fetched": "2026-12-03T15:03:13.358312+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.sanctum.so/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 50.0,
+  "stars": null,
+  "telegram": "https://t.me/+YbdmERNxJxNiMjU0",
+  "telegram_users": null,
+  "twitter": "https://x.com/sanctumso",
+  "twitter_followers": null,
+  "watchers": 5792
  },
  "snowmoon-2": {
   "categories": [
@@ -4212,7 +4717,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-02T12:32:45.574659+00:00",
+  "fetched": "2026-12-03T15:02:33.297736+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -4222,13 +4727,48 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 23505
+  "watchers": 23504
+ },
+ "utya": {
+  "categories": [
+   "Meme",
+   "TON Ecosystem",
+   "TON Meme",
+   "Sticker-Themed Coins"
+  ],
+  "cex": [
+   "DeDust",
+   "LBank",
+   "STON.fi"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "UTYA Token$UTYA is more than just a memecoin \u2013 it\u2019s a community-driven movement dedicated to spreading joy and positivity through the iconic Telegram Duck Emoji. $UTYA is seen by millions of people every year on Telegram, and so we thought it deserved a community to call its own on TON.",
+  "dex": [],
+  "discord": null,
+  "explorer": "https://tonviewer.com/EQBaCgUwOoc6gHCNln_oJzb0mVs79YG7wYoavh-o1ItaneLA",
+  "fetched": "2026-12-03T15:01:23.396635+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://tonutya.com/",
+  "platforms": [
+   "the-open-network"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/UtyaDuck",
+  "telegram_users": null,
+  "twitter": "https://x.com/TonUtyacoin",
+  "twitter_followers": null,
+  "watchers": 1985
  },
  "win-jie": {
   "categories": [
@@ -4375,7 +4915,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9ac9468e7e3e1d194080827226b45d0b892c77fd",
-  "fetched": "2026-11-30T19:06:07.969114+00:00",
+  "fetched": "2026-12-03T15:01:20.175115+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://yeetoken.vip/",
@@ -4389,7 +4929,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/YeeErc20",
   "twitter_followers": null,
-  "watchers": 660
+  "watchers": 661
  },
  "yield-basis": {
   "categories": [
@@ -4424,7 +4964,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x01791F726B4103694969820be083196cC7c045fF",
-  "fetched": "2026-12-02T12:31:32.613413+00:00",
+  "fetched": "2026-12-03T15:03:09.999502+00:00",
   "genesis": null,
   "github": "https://github.com/yield-basis",
   "homepage": "https://yieldbasis.com/",
@@ -4439,7 +4979,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/yieldbasis",
   "twitter_followers": null,
-  "watchers": 2397
+  "watchers": 2400
  },
  "zentry": {
   "categories": [
