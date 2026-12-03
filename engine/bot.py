@@ -666,7 +666,7 @@ def alt_open(acct, cfg, t, kind, x, v, size, why, ai, seen, regime):
 # Buys coins that trade on their own DEX pools ("native markets") before a major exchange lists them,
 # and sells into the listing. Rules live in data/bot.json under "prelist".
 
-MAJOR_KEYS = {"binance": "Binance", "coinbase": "Coinbase", "gdax": "Coinbase", "okx": "OKX", "okex": "OKX",
+MAJOR_KEYS = {"binance": "Binance", "coinbase": "Coinbase", "gdax": "Coinbase", "okx": "OKX", "okex": "OKX", "bithumb": "Bithumb",
               "bybit": "Bybit", "upbit": "Upbit", "kraken": "Kraken"}
 
 
@@ -734,7 +734,9 @@ def prelist_check(v, cfg):
     # 3. Organic demand in the pools: more buys than sells, activity holding up, not wash-traded churn.
     bs, acc = pool.get("buy_share_6h"), pool.get("vol_accel")
     churn = (pool.get("vol24") or 0) / pool["total_liq"] if pool.get("total_liq") else None
-    if bs is None or bs < e["min_buy_share_6h"] or acc is None or acc < e["min_vol_accel"] or churn is None or churn > e["max_churn"]:
+    # With futures trading, arbitrage runs heavy volume through small pools: not a sign of wash trading.
+    churn_ok = churn is not None and (churn <= e["max_churn"] or bool(v.get("deriv")))
+    if bs is None or bs < e["min_buy_share_6h"] or acc is None or acc < e["min_vol_accel"] or not churn_ok:
         missing.append("organic buying")
     # 4. Listing signals: several, not one.
     sig = prelist_signals(v, e)
@@ -750,14 +752,45 @@ def prelist_check(v, cfg):
     return missing, sig
 
 
+def setup_check(kind, v, cfg):
+    """(missing, signals) for the squeeze and gap setups. The scan already ran the screen (engine/catalysts.py);
+    this adds what the account needs to be able to trade it: a price, enough liquidity, no red flags."""
+    s = cfg["prelist"]["setups"][kind]
+    missing = []
+    if kind == "squeeze":
+        sig = list(v.get("squeeze_why") or [])
+        if not v.get("squeeze_ok"):
+            missing += v.get("squeeze_missing") or ["squeeze screen"]
+    else:
+        g = v.get("gap") or {}
+        sig = list(g.get("signals") or []) + ([f"missing {', '.join(g['missing'])}"] if g.get("missing") else [])
+        if not v.get("gap_ok"):
+            missing.append("exchange gap screen")
+    if (v.get("volume") or 0) < s["min_volume_usd"]:
+        missing.append("trading volume")
+    if _alt_blocked(v, cfg["prelist"]):
+        missing.append("red flags")
+    if v.get("score") is not None and v["score"] < s["min_score"]:
+        missing.append("scan score")
+    return missing, sig
+
+
 def prelist_step(acct, alt, cfg, t, regime):
     c = cfg["prelist"]
-    x = c["exits"]
     fee = c["fee_pct"] / 100
-    seen = alt_prices({**(alt or {}), "utility": ((alt or {}).get("utility") or []) + ((alt or {}).get("prelisting") or [])},
+    lists = ("prelisting", "squeeze", "gaps", "breakouts")
+    seen = alt_prices({**(alt or {}), "utility": sum(((alt or {}).get(k) or [] for k in ("utility",) + lists), [])},
                       [p["id"] for p in acct["positions"]])
     listed = majors_now([p["id"] for p in acct["positions"] if not p.get("listed")])
+    deriv = {}
+    if any(p.get("kind") == "squeeze" for p in acct["positions"]):
+        from . import catalysts as cat
+        deriv = cat.derivatives([])
     actions, proposals = [], []
+
+    def exits_for(p):
+        k = p.get("kind") or "prelist"
+        return c["exits"] if k == "prelist" else c["setups"][k]["exits"]
 
     def impact(size, v, pool_liq):
         # Constant-product pool: trading x into a pool holding about L/2 on each side moves price by about x / (L/2).
@@ -773,8 +806,8 @@ def prelist_step(acct, alt, cfg, t, regime):
         acct["cash"] += proceeds
         tr = {"type": "Close", "t": t, "pid": p["pid"], "id": p["id"], "symbol": p["symbol"], "setup": p["setup"], "dir": "long",
               "price": fill, "size": proceeds, "pnl": pnl, "pnl_pct": pnl / cost * 100, "cost": cost, "opened": p["opened"],
-              "held": t - p["opened"], "reason": reason, "rule": rule, "stop_pct": x["stop_pct"], "size_pct": p["size_pct"],
-              "entry_reason": p["reason"], "multiple": price / p["entry"], "listed": p.get("listed"),
+              "held": t - p["opened"], "reason": reason, "rule": rule, "stop_pct": exits_for(p)["stop_pct"], "size_pct": p["size_pct"],
+              "entry_reason": p["reason"], "multiple": price / p["entry"], "listed": p.get("listed"), "kind": p.get("kind") or "prelist",
               "mfe_pct": (p.get("hi", p["entry"]) / p["entry"] - 1) * 100, "mae_pct": (p.get("lo", p["entry"]) / p["entry"] - 1) * 100}
         if frac < 0.999:
             tr["partial"] = frac
@@ -786,6 +819,7 @@ def prelist_step(acct, alt, cfg, t, regime):
         actions.append(f"Sold {'all' if frac >= 0.999 else f'{frac:.0%}'} of {p['symbol']} ({reason}): {pnl:+,.2f} USD")
 
     for p in list(acct["positions"]):
+        x = exits_for(p)
         v = seen.get(p["id"]) or {}
         price = v.get("price")
         if not price:
@@ -798,30 +832,40 @@ def prelist_step(acct, alt, cfg, t, regime):
         pool = v.get("pool") or {}
         if pool.get("liquidity"):
             p["pool_liq"] = pool["liquidity"]
-        # The catalyst: a major exchange lists it. Sell into the news, trail the rest.
-        if not p.get("listed") and listed.get(p["id"]):
-            p["listed"] = {"t": t, "on": listed[p["id"]], "price": price}
+        # The catalyst: a major exchange that didn't list it at entry lists it now. Sell into the news, trail the rest.
+        new = sorted(set(listed.get(p["id"]) or []) - set(p.get("entry_majors") or []))
+        if not p.get("listed") and new:
+            p["listed"] = {"t": t, "on": new, "price": price}
             p["stop"] = max(p.get("stop", 0), price * (1 - x["listing_trail_pct"] / 100))
-            sell(p, x["listing_sell_frac"], price, "Listed on a major", f"Listed on {', '.join(listed[p['id']])}: sold {x['listing_sell_frac']:.0%} into the news; the rest trails {x['listing_trail_pct']}% below its high.")
+            sell(p, x["listing_sell_frac"], price, "Listed on a major", f"Listed on {', '.join(new)}: sold {x['listing_sell_frac']:.0%} into the news; the rest trails {x['listing_trail_pct']}% below its high.")
             continue
-        if p.get("listed"):
-            p["stop"] = max(p["stop"], p["hi"] * (1 - x["listing_trail_pct"] / 100))
+        if p.get("listed") or p.get("trailing"):
+            trail = x["listing_trail_pct"] if p.get("listed") else x["trail_after_tp_pct"]
+            p["stop"] = max(p["stop"], p["hi"] * (1 - trail / 100))
             if price <= p["stop"]:
-                sell(p, 1.0, price, "Trailing stop", f"Fell {x['listing_trail_pct']}% from its high after the listing.")
+                sell(p, 1.0, price, "Trailing stop", f"Fell {trail}% from its high after {'the listing' if p.get('listed') else 'taking profit'}.")
             continue
         if price <= p["entry"] * (1 - x["stop_pct"] / 100):
-            sell(p, 1.0, price, "Stop-loss", f"Down {x['stop_pct']}% from entry before any listing.")
+            sell(p, 1.0, price, "Stop-loss", f"Down {x['stop_pct']}% from entry.")
             continue
         if not p.get("tp_done") and price >= p["entry"] * x["take_profit_x"]:
             p["tp_done"] = True
-            sell(p, x["take_profit_frac"], price, f"Take-profit {x['take_profit_x']:g}x", f"Reached {x['take_profit_x']:g}x before any listing; sold {x['take_profit_frac']:.0%}.")
+            if x.get("trail_after_tp_pct"):  # squeezes reverse fast: bank part, trail the rest tightly
+                p["trailing"] = True
+                p["stop"] = max(p["stop"], p["entry"], p["hi"] * (1 - x["trail_after_tp_pct"] / 100))
+            sell(p, x["take_profit_frac"], price, f"Take-profit {x['take_profit_x']:g}x", f"Reached {x['take_profit_x']:g}x; sold {x['take_profit_frac']:.0%}"
+                 + (f", the rest trails {x['trail_after_tp_pct']}% below its high." if x.get("trail_after_tp_pct") else "."))
+            continue
+        d = deriv.get(p["symbol"]) if p.get("kind") == "squeeze" else None
+        if d and d.get("funding") is not None and x.get("funding_exit") is not None and d["funding"] >= x["funding_exit"]:
+            sell(p, 1.0, price, "Squeeze over", f"Funding flipped to {d['funding']:+.3f}%: longs are now the crowded side.")
             continue
         liq = pool.get("total_liq") or pool.get("liquidity")
-        if liq and p.get("entry_liq") and liq < p["entry_liq"] * (1 - x["liq_drop_pct"] / 100):
+        if x.get("liq_drop_pct") and liq and p.get("entry_liq") and liq < p["entry_liq"] * (1 - x["liq_drop_pct"] / 100):
             sell(p, 1.0, price, "Liquidity pulled", f"DEX liquidity down {(1 - liq / p['entry_liq']) * 100:.0f}% since entry.")
             continue
         bs = pool.get("buy_share_6h")
-        if bs is not None:
+        if x.get("sell_pressure_below") and bs is not None:
             p["sell_ticks"] = p.get("sell_ticks", 0) + 1 if bs < x["sell_pressure_below"] else 0
             if p["sell_ticks"] >= x["sell_pressure_ticks"]:
                 sell(p, 1.0, price, "Sell pressure", f"Sellers outnumbered buyers ({bs:.0%} buys) for {p['sell_ticks']} refreshes in a row.")
@@ -831,7 +875,7 @@ def prelist_step(acct, alt, cfg, t, regime):
             sell(p, 1.0, price, "Red flag", "; ".join(bad) + ".")
             continue
         if t - p["opened"] > x["max_hold_days"] * 86400000:
-            sell(p, 1.0, price, "Time stop", f"No major listing within {x['max_hold_days']} days; the thesis was a listing soon.")
+            sell(p, 1.0, price, "Time stop", f"Nothing happened within {x['max_hold_days']} days; the setup was about something soon.")
 
     if not alt or alt.get("stale"):
         actions.append("Pre-listing: scan didn't refresh this run, no new buys.")
@@ -840,52 +884,79 @@ def prelist_step(acct, alt, cfg, t, regime):
     eq = alt_equity(acct, seen)
     held = {p["id"] for p in acct["positions"]} | {x2["id"] for x2 in acct["trades"] if x2["type"] == "Close" and t - x2["t"] < c["cooldown_days"] * 86400000}
     room = min(c["max_positions"] - len(acct["positions"]), c["max_new_per_tick"])
-    near, n = [], 0
-    for v in alt.get("prelisting") or []:
-        if n >= room:
+    n_kind = {}
+    for p in acct["positions"]:
+        n_kind[p.get("kind") or "prelist"] = n_kind.get(p.get("kind") or "prelist", 0) + 1
+    near = {"prelist": [], "squeeze": [], "gap": []}
+    # Squeezes first (they move within days), then exchange gaps, then classic pre-listing.
+    cands = [("squeeze", v) for v in alt.get("squeeze") or []] + [("gap", v) for v in alt.get("gaps") or []] + \
+            [("prelist", v) for v in alt.get("prelisting") or []]
+    for kind, v in cands:
+        if len(proposals) >= room:
             break
         if v["id"] in held or not v.get("price"):
             continue
-        missing, sig = prelist_check(v, cfg)
+        if kind == "prelist":
+            missing, sig = prelist_check(v, cfg)
+            s = {"label": "Pre-listing", "position_pct": c["position_pct"], "max_positions": c["max_positions"]}
+        else:
+            missing, sig = setup_check(kind, v, cfg)
+            s = c["setups"][kind]
         if missing:
             if len(missing) == 1:
-                near.append(f"{v['symbol']} (missing {missing[0]})")
+                near[kind].append(f"{v['symbol']} (missing {missing[0]})")
+            continue
+        if n_kind.get(kind, 0) >= s["max_positions"]:
             continue
         pool = v.get("pool") or {}
-        size = min(eq * c["position_pct"] / 100, (pool.get("liquidity") or 0) * c["max_pool_share_pct"] / 100, acct["cash"])
+        cap = (pool.get("liquidity") or 0) * c["max_pool_share_pct"] / 100 if pool.get("liquidity") else (v.get("volume") or 0) * c["max_volume_share_pct"] / 100
+        size = min(eq * s["position_pct"] / 100, cap, acct["cash"])
         if size < c["min_order_usd"]:
             continue
-        n += 1
-        why = (f"Native market ${pool.get('liquidity', 0) / 1e3:,.0f}K on {pool.get('dex') or 'DEX'} ({pool.get('chain')}), "
-               f"{(pool.get('buy_share_6h') or 0):.0%} buys in 6h; not on a major exchange ({(v.get('detail') or {}).get('cex_count') or 0} smaller ones). "
-               f"Listing signals: {', '.join(sig)}. Scan score {v.get('score')}.")
-        proposals.append({"account": "prelist", "asset": v["symbol"], "setup": "Pre-listing", "size": round(size, 2), "unit": "USD", "rule_reason": why,
-                          "context": {k: v.get(k) for k in ("name", "price", "mcap", "volume", "ch7", "ch30", "score", "flags", "news")} |
+        held.add(v["id"])
+        n_kind[kind] = n_kind.get(kind, 0) + 1
+        if kind == "prelist":
+            why = (f"Native market ${pool.get('liquidity', 0) / 1e3:,.0f}K on {pool.get('dex') or 'DEX'} ({pool.get('chain')}), "
+                   f"{(pool.get('buy_share_6h') or 0):.0%} buys in 6h; not on a major exchange ({(v.get('detail') or {}).get('cex_count') or 0} smaller ones). "
+                   f"Listing signals: {', '.join(sig)}. Scan score {v.get('score')}.")
+        elif kind == "squeeze":
+            why = "Short-squeeze setup: " + "; ".join(sig) + "."
+        else:
+            g = v.get("gap") or {}
+            why = (f"Exchange gap: on {', '.join(g.get('on') or []) or 'Binance futures only'}; missing {', '.join(g.get('missing') or [])}. "
+                   + "; ".join(g.get("signals") or []) + ".")
+        proposals.append({"account": "prelist", "asset": v["symbol"], "setup": s["label"], "size": round(size, 2), "unit": "USD", "rule_reason": why,
+                          "context": {k: v.get(k) for k in ("name", "price", "mcap", "volume", "ch7", "ch30", "score", "flags", "news", "deriv", "gap")} |
                                      {"pool": {k: pool.get(k) for k in ("liquidity", "total_liq", "buy_share_6h", "vol_accel", "liq_change_pct", "dex", "chain")},
                                       "cex": (v.get("detail") or {}).get("cex"), "regime": regime},
-                          "_do": (v, size, why)})
+                          "_do": (v, size, why, kind)})
     if not proposals:
-        actions.append("Pre-listing: no coin met every rule this run." + (f" Closest: {'; '.join(near[:5])}." if near else ""))
+        close = [f"{lbl}: {'; '.join(near[k][:3])}" for k, lbl in (("squeeze", "squeeze"), ("gap", "gap"), ("prelist", "pre-listing")) if near[k]]
+        actions.append("Pre-listing: no coin met every rule this run." + (f" Closest — {' | '.join(close)}." if close else ""))
     return actions, proposals, seen
 
 
-def prelist_open(acct, cfg, t, v, size, why, ai, seen, regime):
+def prelist_open(acct, cfg, t, v, size, why, kind, ai, seen, regime):
     c = cfg["prelist"]
+    x = c["exits"] if kind == "prelist" else c["setups"][kind]["exits"]
+    label = "Pre-listing" if kind == "prelist" else c["setups"][kind]["label"]
     pool = v.get("pool") or {}
     imp = min(0.3, size / (pool["liquidity"] / 2)) if pool.get("liquidity") else _slip(size, v.get("volume"))
     fill = v["price"] * (1 + imp)
     qty = size * (1 - c["fee_pct"] / 100) / fill
     eq = alt_equity(acct, seen)
     acct["cash"] -= size
-    p = {"pid": acct["next_id"], "id": v["id"], "symbol": v["symbol"], "name": v.get("name"), "setup": "Pre-listing", "qty": qty, "entry": fill,
+    entry_majors = sorted(set(v.get("listed") or []) | set(v.get("on_major") or []))
+    p = {"pid": acct["next_id"], "id": v["id"], "symbol": v["symbol"], "name": v.get("name"), "setup": label, "kind": kind, "qty": qty, "entry": fill,
          "cost": size, "opened": t, "size_pct": round(size / eq * 100, 2), "reason": why, "ai": ai, "mark": v["price"], "hi": fill, "lo": fill,
          "entry_liq": pool.get("total_liq") or pool.get("liquidity"), "pool_liq": pool.get("liquidity"), "pool": {k: pool.get(k) for k in ("dex", "chain", "url", "pair")},
-         "entry_score": v.get("score"), "entry_regime": regime, "stop": fill * (1 - c["exits"]["stop_pct"] / 100)}
+         "entry_score": v.get("score"), "entry_regime": regime, "stop": fill * (1 - x["stop_pct"] / 100), "entry_majors": entry_majors,
+         "entry_funding": (v.get("deriv") or {}).get("funding")}
     acct["next_id"] += 1
     acct["positions"].append(p)
-    acct["trades"].append({"type": "Open", "t": t, "pid": p["pid"], "id": p["id"], "symbol": p["symbol"], "setup": "Pre-listing", "dir": "long",
-                           "price": fill, "size": size, "slip": imp * 100, "reason": why, "ai": ai, "regime": regime})
-    return f"Bought {p['symbol']} (Pre-listing): {size:,.0f} USD"
+    acct["trades"].append({"type": "Open", "t": t, "pid": p["pid"], "id": p["id"], "symbol": p["symbol"], "setup": label, "dir": "long",
+                           "price": fill, "size": size, "slip": imp * 100, "reason": why, "ai": ai, "regime": regime, "kind": kind})
+    return f"Bought {p['symbol']} ({label}): {size:,.0f} USD"
 
 
 # ------------------------------------------------------------------ AI review of entries

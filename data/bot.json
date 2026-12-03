@@ -94,6 +94,7 @@
     "max_new_per_tick": 2,
     "position_pct": 5,
     "max_pool_share_pct": 1,
+    "max_volume_share_pct": 0.5,
     "min_order_usd": 50,
     "no_price_ticks": 6,
     "cooldown_days": 7,
@@ -115,6 +116,27 @@
       "signal_commits_4w": 10,
       "min_score": 45,
       "max_fit_missing": 2
+    },
+    "setups": {
+      "_note": "Added 2 Dec 2026 after EVAA (short squeeze) and RITUAL (Upbit listing). The scan's screens (data/altcoins.json 'catalysts') pick the candidates; these are the account's rules for trading them.",
+      "squeeze": {
+        "label": "Short squeeze",
+        "position_pct": 3,
+        "max_positions": 3,
+        "min_volume_usd": 1000000,
+        "min_score": 0,
+        "exits": {"stop_pct": 25, "take_profit_x": 2, "take_profit_frac": 0.5, "trail_after_tp_pct": 25, "funding_exit": 0.05,
+                  "listing_sell_frac": 0.5, "listing_trail_pct": 20, "max_hold_days": 10, "red_flags": ["Very thin trading"]}
+      },
+      "gap": {
+        "label": "Exchange gap",
+        "position_pct": 3,
+        "max_positions": 4,
+        "min_volume_usd": 1000000,
+        "min_score": 0,
+        "exits": {"stop_pct": 30, "take_profit_x": 3, "take_profit_frac": 0.33, "listing_sell_frac": 0.5, "listing_trail_pct": 20,
+                  "max_hold_days": 45, "red_flags": ["Very thin trading", "Barely listed"]}
+      }
     },
     "exits": {
       "listing_sell_frac": 0.5,
