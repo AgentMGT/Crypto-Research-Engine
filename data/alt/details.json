@@ -631,7 +631,7 @@
   ],
   "discord": "https://discord.com/invite/qnRrcfnm5W",
   "explorer": "https://etherscan.io/token/0x0b38210ea11411557c13457d4da7dc6ea731b88a",
-  "fetched": "2026-12-03T16:37:12.933120+00:00",
+  "fetched": "2026-12-05T15:37:46.370862+00:00",
   "genesis": null,
   "github": "https://github.com/api3dao/airnode",
   "homepage": "https://api3.org/",
@@ -639,13 +639,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/API3/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/API3DAO",
   "telegram_users": null,
   "twitter": "https://x.com/API3DAO",
   "twitter_followers": null,
-  "watchers": 45651
+  "watchers": 45648
  },
  "arcblock": {
   "categories": [
@@ -784,6 +784,57 @@
   "twitter": "https://x.com/AVA_holo",
   "twitter_followers": null,
   "watchers": 6616
+ },
+ "avantis": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Derivatives",
+   "Perpetuals",
+   "Base Ecosystem",
+   "Binance HODLer Airdrops",
+   "Binance Alpha Spotlight",
+   "Made in USA",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Biconomy.com",
+   "Binance",
+   "Binance US",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bitunix",
+   "Bitvavo",
+   "BloFin"
+  ],
+  "cex_count": 42,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Veranta is the largest RWA perps DEX in DeFi, built on and backed by Base. Veranta allows users to trade crypto and real-world assets (RWAs), including FX, commodities, indices, and equities. Backed by Pantera and Coinbase, Veranta is the largest DEX on Base by volumes, and brings institutional-grade products to DeFi, letting users trade with up to 500x leverage in a transparent, permissionless environment.\n\nVeranta is best known for Upside Perps - a first-of-its-kind primitive where traders only pay fees if they profit. They've also brought leveraged RWAs onchain. ",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": "https://discord.gg/veranta",
+  "explorer": "https://basescan.org/token/0x696F9436B67233384889472Cd7cD58A6fB5DF4f1",
+  "fetched": "2026-12-05T15:38:56.019309+00:00",
+  "genesis": null,
+  "github": "https://github.com/Avantis-Labs/avantis_trader_sdk",
+  "homepage": "https://www.veranta.xyz",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/verantaxyz",
+  "twitter_followers": null,
+  "watchers": 16775
  },
  "barking-puppy": {
   "categories": [
@@ -1238,7 +1289,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x72eff1574f9042adaea5a9832a182735fcd97777#transactions",
-  "fetched": "2026-12-03T15:16:04.673380+00:00",
+  "fetched": "2026-12-05T15:37:43.155565+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://flap.sh/bnb/0x72EfF1574f9042ADaeA5A9832A182735fcD97777",
@@ -1387,6 +1438,56 @@
   "twitter": "https://x.com/carv_official",
   "twitter_followers": null,
   "watchers": 7472
+ },
+ "centrifuge-2": {
+  "categories": [
+   "Ethereum Ecosystem",
+   "Real World Assets (RWA)",
+   "Coinbase Ventures Portfolio",
+   "Circle Ventures Portfolio",
+   "Galaxy Digital Portfolio",
+   "RWA Protocol",
+   "CoinList Launchpad"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "Bitkub",
+   "Bitunix",
+   "Bitvavo",
+   "BtcTurk | Kripto",
+   "Bybit",
+   "Byte Exchange",
+   "Coinbase Exchange",
+   "Coinone",
+   "Coinstore"
+  ],
+  "cex_count": 31,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
+  "fetched": "2026-12-05T15:38:49.660321+00:00",
+  "genesis": null,
+  "github": "https://github.com/centrifuge/",
+  "homepage": "https://centrifuge.io/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/centrifuge_chat",
+  "telegram_users": null,
+  "twitter": "https://x.com/centrifuge",
+  "twitter_followers": null,
+  "watchers": 7602
  },
  "chutes": {
   "categories": [
@@ -1662,6 +1763,57 @@
   "twitter": "https://x.com/ConCon_AI",
   "twitter_followers": null,
   "watchers": 277
+ },
+ "convex-finance": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Yield Farming",
+   "Yield Aggregator",
+   "Ethereum Ecosystem",
+   "Metagovernance",
+   "Curve Ecosystem",
+   "Yield Optimizer",
+   "Governance"
+  ],
+  "cex": [
+   "BTCC",
+   "BTSE",
+   "BYDFi",
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "Bit2Me",
+   "BitKan",
+   "Bitazza",
+   "Bitbaby",
+   "Bitlo",
+   "Bitrue"
+  ],
+  "cex_count": 41,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Convex is a protocol that simplifies Curve boosting experience in order to maximize yields. Convex allows Curve liquidity providers to earn trading fees and claim boosted CRV without locking CRV themselves. Liquidity providers can receive boosted CRV and liquidity mining rewards with minimal effort.\nIf you would like to stake CRV, Convex lets users receive trading fees as well as a share of boosted CRV received by liquidity providers. This allows for a better balance between liquidity providers and CRV stakers as well as better capital efficiency.\n\nCurve liquidity providers can deposit their LP tokens into Convex to maximize their CRV earnings with a more efficient boost.\n\nCurve DAO token stakers will be able to earn additional boosted CRV and CVX tokens through the protocol.\n\n",
+  "dex": [
+   "Curve (Ethereum)",
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": "https://discord.com/invite/WHwgFwRG6h",
+  "explorer": "https://etherscan.io/token/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
+  "fetched": "2026-12-05T15:36:27.072911+00:00",
+  "genesis": null,
+  "github": "https://github.com/convex-eth/platform",
+  "homepage": "https://www.convexfinance.com/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": "https://t.me/convexEthChat",
+  "telegram_users": null,
+  "twitter": "https://x.com/convexfinance",
+  "twitter_followers": null,
+  "watchers": 32798
  },
  "cookie": {
   "categories": [
@@ -2016,24 +2168,21 @@
   "cex": [
    "Gate",
    "Indodax",
-   "Kanga Global",
    "MEXC",
    "OKJ"
   ],
-  "cex_count": 5,
+  "cex_count": 4,
   "chat": "https://t.me/DEAP001",
   "commits_4w": null,
   "description": "The entertaining platform \u201cPlayMining\u201d allows users to acquire the cryptocurrency through enjoying games and cartoons that are available for free on the platform; simultaneously, the roles and goods within will be sold as the cryptocurrency, and used for second transaction among users through Digital Art Auction, which adopts ERC721 private blockchain to manage securely users cryptocurrency. The ERC20-based token DEP will be used for transaction, within which the part of it will be return to the creators. The concept of distributing cryptocurrency to users can attract a large amount of users across the world to participate in, and thereby building the DEP ecosystem.",
   "dex": [
-   "ApeSwap",
-   "KnightSwap",
    "Mdex BSC",
    "Uniswap V2 (Ethereum)",
    "Uniswap V3 (Ethereum)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x1a3496c18d558bd9c6c8f609e1b129f67ab08163",
-  "fetched": "2026-12-03T01:05:24.762990+00:00",
+  "fetched": "2026-12-05T15:39:02.397117+00:00",
   "genesis": null,
   "github": "https://github.com/Digita-Entertainment-Asset/DEP",
   "homepage": "https://dea.sg/",
@@ -2044,13 +2193,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/DEAPcoin_group",
   "telegram_users": null,
   "twitter": "https://x.com/PlayMining_SG",
   "twitter_followers": null,
-  "watchers": 10317
+  "watchers": 10318
  },
  "diem": {
   "categories": [
@@ -2092,6 +2241,57 @@
   "twitter": "https://x.com/AskVenice",
   "twitter_followers": null,
   "watchers": 1484
+ },
+ "dogwifcoin": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Dog-Themed",
+   "Solana Meme",
+   "GMCI Meme Index",
+   "GMCI Index",
+   "Unichain Ecosystem"
+  ],
+  "cex": [
+   "Azbit",
+   "BTCC",
+   "BTSE",
+   "BVOX",
+   "BYDFi",
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "Bit2Me",
+   "BitDelta",
+   "BitKan",
+   "Bitazza"
+  ],
+  "cex_count": 68,
+  "chat": null,
+  "commits_4w": null,
+  "description": "dogwifhat (WIF) is a Solana-based memecoin featuring a Shiba Inu dog wearing a pink knitted hat that has become a central figure in the 2024-2026 market. Originally launched anonymously in late 2023, the project operates on a decentralized, community-driven model with no formal venture capital backing or complex tokenomics. It represents a cultural phenomenon on the Solana blockchain that celebrates whimsy and simplicity over technical complexity, focusing on its identity as a playful mascot for the digital finance era. The project\u2019s main value proposition is its \"Pure Meme Identity,\" as it maintains a strict focus on its meme origins without forced utility or a pivot toward DeFi and gaming.\n\nThe project embodies the community-driven nature of the Solana ecosystem, prioritizing \"vibes\" and meme-sharing as its primary growth drivers. It follows a \"hat stays on\" philosophy, maintaining a singular focus on its core meme rather than building a complex ecosystem. While the project does not have a formal governance structure or DAO, decisions are largely driven by social consensus among the community and key influencers. Notable community initiatives include the \"Sphere Wif Hat\" campaign, which raised nearly $700,000 in USDC in March 2024 to put the mascot on the Las Vegas Sphere. However, after a year of negotiations and delays, organizers officially abandoned the advertisement on March 31, 2025, and initiated a full refund process for donors.\n\nThe initial team behind dogwifhat re",
+  "dex": [
+   "Orca",
+   "Raydium"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+  "fetched": "2026-12-05T15:37:33.562999+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://dogwifcoin.org",
+  "platforms": [
+   "solana",
+   "unichain"
+  ],
+  "reddit": "https://www.reddit.com/r/dogwifhat",
+  "sentiment_up": 75.0,
+  "stars": null,
+  "telegram": "https://t.me/dogwifcoin",
+  "telegram_users": null,
+  "twitter": "https://x.com/dogwifcoin",
+  "twitter_followers": null,
+  "watchers": 118986
  },
  "dogwifjob": {
   "categories": [
@@ -2409,7 +2609,7 @@
   ],
   "discord": "https://discord.com/invite/RkMDgWy5XQ",
   "explorer": "https://etherscan.io/token/0x579cea1889991f68acc35ff5c3dd0621ff29b0c9",
-  "fetched": "2026-12-04T00:28:47.028043+00:00",
+  "fetched": "2026-12-05T15:36:30.343663+00:00",
   "genesis": null,
   "github": "https://github.com/EveripediaNetwork/Everipedia",
   "homepage": "https://iqindustries.com",
@@ -2425,7 +2625,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/IQofficial",
   "twitter_followers": null,
-  "watchers": 14924
+  "watchers": 14922
  },
  "fetch-ai": {
   "categories": [
@@ -2683,44 +2883,6 @@
   "twitter": "https://x.com/FUNtoken_io",
   "twitter_followers": null,
   "watchers": 22568
- },
- "gamestop-bstocks-tokenized-stock": {
-  "categories": [
-   "Tokenized Assets",
-   "BNB Chain Ecosystem",
-   "Tokenized Stocks",
-   "Real World Assets (RWA)",
-   "bStocks Ecosystem"
-  ],
-  "cex": [
-   "Binance",
-   "Metric (BSC)"
-  ],
-  "cex_count": 2,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "PancakeSwap (v2)",
-   "PancakeSwap V3 (BSC)"
-  ],
-  "discord": null,
-  "explorer": "https://bscscan.com/token/0x46ceefda28dd7207059ed19b0acdc026955bb15c",
-  "fetched": "2026-12-02T12:35:17.617163+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.bstocks.finance/en/",
-  "platforms": [
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/binance",
-  "twitter_followers": null,
-  "watchers": 47
  },
  "genesysgo-shadow": {
   "categories": [
@@ -3220,64 +3382,6 @@
   "twitter": "https://x.com/ondo",
   "twitter_followers": null,
   "watchers": 286
- },
- "ishares-silver-trust-ondo-tokenized-stock": {
-  "categories": [
-   "Tokenized Assets",
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Real World Assets (RWA)",
-   "HyperEVM Ecosystem",
-   "Tokenized Exchange-Traded Funds (ETFs)",
-   "Ondo Tokenized Assets",
-   "Tokenized Exchange-Traded Product (ETPs)",
-   "Tokenized Commodity Exchange-Traded Products (ETPs)"
-  ],
-  "cex": [
-   "BingX",
-   "Gate",
-   "Hibt",
-   "LBank",
-   "MEXC",
-   "Manifest",
-   "Ondo Stocks",
-   "Ourbit",
-   "Toobit",
-   "XT.COM"
-  ],
-  "cex_count": 10,
-  "chat": null,
-  "commits_4w": null,
-  "description": "SLVon is the Ondo Tokenized version of iShares Silver Trust, giving tokenholders economic exposure similar to holding SLV and reinvesting any dividends. Ondo tokenized stocks enable non-US retail and institutional users around the world to instantly mint and redeem tokenized U.S. stocks and ETFs, 24 hours a day, five days a week with full access to traditional exchange liquidity. Additional restrictions apply. Learn more at ondo.finance/global-markets.",
-  "dex": [
-   "Meteora",
-   "Orca",
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (BSC)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/address/0xF3e4872e6a4cF365888D93b6146a2bAA7348F1A4",
-  "fetched": "2026-12-02T12:34:11.078478+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://app.ondo.finance/assets/slvon",
-  "platforms": [
-   "binance-smart-chain",
-   "ethereum",
-   "hyperevm",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/ondo",
-  "twitter_followers": null,
-  "watchers": 1159
  },
  "jager-hunter": {
   "categories": [
@@ -5346,18 +5450,21 @@
    "Solana Meme",
    "Pump.fun Ecosystem"
   ],
-  "cex": [],
-  "cex_count": 0,
+  "cex": [
+   "MEXC"
+  ],
+  "cex_count": 1,
   "chat": null,
   "commits_4w": null,
   "description": "",
   "dex": [
    "Meteora",
+   "Meteora DLMM Pro",
    "PumpSwap"
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
-  "fetched": "2026-12-04T08:48:57.387756+00:00",
+  "fetched": "2026-12-05T15:37:39.977411+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://poiscto.com/",
@@ -5365,13 +5472,62 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/poisportal",
   "telegram_users": null,
   "twitter": "https://x.com/poisworld",
   "twitter_followers": null,
-  "watchers": 51
+  "watchers": 60
+ },
+ "propy": {
+  "categories": [
+   "Tokenized Real Estate",
+   "Tokenized Assets",
+   "Ethereum Ecosystem",
+   "Real World Assets (RWA)",
+   "Base Ecosystem",
+   "Made in USA",
+   "Base Native"
+  ],
+  "cex": [
+   "Bitrue",
+   "Bitunix",
+   "CoinUp.io",
+   "Coinbase Exchange",
+   "Gate",
+   "HTX",
+   "Kraken",
+   "KuCoin",
+   "MEXC"
+  ],
+  "cex_count": 9,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Propy is a decentralized real-estate market place backed by superior blockchain infrastructure to facilitate real-time unified transaction in order to reduce fraud and redundancy. Propy is the world\u2019s first international real-estate marketplace.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x226bb599a12c826476e3a771454697ea52e9e220",
+  "fetched": "2026-12-05T15:38:52.832874+00:00",
+  "genesis": "2017-07-18",
+  "github": "https://github.com/Propy/ethereum",
+  "homepage": "https://propy.com",
+  "platforms": [
+   "base",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/propy",
+  "telegram_users": null,
+  "twitter": "https://x.com/PropyInc",
+  "twitter_followers": null,
+  "watchers": 23057
  },
  "purple-pepe": {
   "categories": [
@@ -5473,7 +5629,7 @@
   ],
   "discord": "https://discord.com/invite/pEHCdjEJQc",
   "explorer": "https://etherscan.io/token/0xaaa9214f675316182eaa21c85f0ca99160cc3aaa",
-  "fetched": "2026-12-04T08:51:24.132169+00:00",
+  "fetched": "2026-12-05T15:38:59.184076+00:00",
   "genesis": null,
   "github": "https://github.com/qanplatform/qanx-token",
   "homepage": "https://www.qanplatform.com/",
@@ -5482,13 +5638,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/QANplatform/",
-  "sentiment_up": 75.44,
+  "sentiment_up": 83.33,
   "stars": null,
   "telegram": "https://t.me/QANplatform",
   "telegram_users": null,
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
-  "watchers": 21131
+  "watchers": 21168
  },
  "quantus": {
   "categories": [
@@ -6096,7 +6252,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xd7ccd29b6Fd1464Edb425F24B01115556e737777",
-  "fetched": "2026-12-04T10:40:25.377307+00:00",
+  "fetched": "2026-12-05T15:37:36.808162+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://flap.sh/bnb/0xd7ccd29b6fd1464edb425f24b01115556e737777",
@@ -7096,7 +7252,7 @@
   ],
   "discord": "https://discord.com/invite/aiwayfinder",
   "explorer": "https://etherscan.io/token/0x28d38dF637dB75533bD3F71426F3410a82041544",
-  "fetched": "2026-12-04T10:41:38.438825+00:00",
+  "fetched": "2026-12-05T15:39:05.617973+00:00",
   "genesis": null,
   "github": "https://github.com/WayfinderFoundation",
   "homepage": "https://www.wayfinder.ai/",
@@ -7105,13 +7261,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/AIWayfinder",
   "twitter_followers": null,
-  "watchers": 3971
+  "watchers": 3970
  },
  "wojak-8": {
   "categories": [
