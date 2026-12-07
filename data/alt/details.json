@@ -133,9 +133,10 @@
   ],
   "cex": [
    "KCEX",
-   "LBank"
+   "LBank",
+   "Matcha (Base)"
   ],
-  "cex_count": 2,
+  "cex_count": 3,
   "chat": "https://www.youtube.com/@aeonfun",
   "commits_4w": null,
   "description": "Multiply yourself \u2b50 Give every idea its own swarm, 24/7. Outwork any company. Aeon lets one person run what used to take a whole team: AI agents that research, monitor, review and fix things around the clock. Users own everything, since it runs on their own GitHub. $AEON launched fairly on Base, with no team tokens and no unlocks. It has traded over $100M, has more than 9,000 holders, and Aeon uses its fees and revenue to buy $AEON back. It was the first Bedrock project on Base.",
@@ -145,7 +146,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xBf8E8f0e8866a7052F948C16508644347c57aba3",
-  "fetched": "2026-12-05T23:56:51.259963+00:00",
+  "fetched": "2026-12-07T00:06:06.811667+00:00",
   "genesis": null,
   "github": "https://github.com/aeonfun/aeon",
   "homepage": "https://www.aeon.fun/",
@@ -471,7 +472,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xaeeaa594e7dc112d67b8547fe9767a02c15b5597",
-  "fetched": "2026-12-04T19:01:27.363600+00:00",
+  "fetched": "2026-12-07T00:06:13.306066+00:00",
   "genesis": null,
   "github": "https://github.com/AcronymFoundation",
   "homepage": "https://www.anvil.xyz",
@@ -485,7 +486,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/anvil_xyz",
   "twitter_followers": null,
-  "watchers": 1181
+  "watchers": 1183
  },
  "api3": {
   "categories": [
@@ -882,21 +883,21 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 50,
+  "cex_count": 49,
   "chat": null,
   "commits_4w": null,
   "description": "BIO is a curation and liquidity protocol for Decentralized Science (DeSci). Our mission is to accelerate biotechnology by giving global communities of patients, scientists and biotech professionals the ability to collectively fund, build and own tokenized biotech projects and intellectual property (IP). \n\nThe team behind BIO helped create Molecule, a tokenization platform for early-stage biomedicine, and VitaDAO, the largest decentralized community for longevity science. Building on these successes, BIO is designed to catalyze an onchain scientific economy through decentralized funding, incentives and liquidity.\n\nThe BIO token gives holders access to BIO's network of scientific communities and IP, enabling broad exposure to the DeSci economy.",
   "dex": [
    "Aerodrome SlipStream",
    "Aerodrome Slipstream 2",
+   "Aerodrome Slipstream 3",
    "Meteora DAMM V2",
    "PancakeSwap V3 (BSC)",
-   "PancakeSwap V3 (Base)",
-   "Raydium"
+   "PancakeSwap V3 (Base)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xcb1592591996765Ec0eFc1f92599A19767ee5ffA",
-  "fetched": "2026-12-04T19:15:27.030050+00:00",
+  "fetched": "2026-12-07T00:06:16.515974+00:00",
   "genesis": null,
   "github": "https://github.com/bio-xyz",
   "homepage": "https://www.bio.xyz/",
@@ -907,13 +908,44 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/bio_protocol",
   "telegram_users": null,
   "twitter": "https://x.com/bioprotocol",
   "twitter_followers": null,
-  "watchers": 17141
+  "watchers": 17136
+ },
+ "blep": {
+  "categories": [
+   "Meme",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xcc14f3774769bc9c87e82fe8513c4a671ccc9468",
+  "fetched": "2026-12-07T00:03:36.274732+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": null,
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": null,
+  "twitter_followers": null,
+  "watchers": 24
  },
  "bluzelle": {
   "categories": [
@@ -1052,12 +1084,13 @@
   "description": "Back in 2011, long before \u201ccrypto Twitter\u201d, NFTs, or VC-backed chains existed, users of the BitcoinTalk forum came up with a new currency - not to launch a network, but to make fun of btc.... and so: The first memecoin/memecurrency was born.\n\nOn May 23, 2011, a Something Awful poster cracked, \u201cHas anyone called them buttcoins yet?\u201d. It was sophomoric and perfect. Within weeks the gag metastasized into Buttcoin.org, a parody blog that described a \u201cpeer to peer butt\u201d economy while cataloging mining fiascos, exchange blowups, and MLM-adjacent \u201cinnovations\u201d.\n",
   "dex": [
    "Meteora",
+   "Meteora DLMM Pro",
    "Orca",
    "PumpSwap"
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
-  "fetched": "2026-12-04T19:14:13.813615+00:00",
+  "fetched": "2026-12-07T00:03:42.802075+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.buttcoinfoundation.org/",
@@ -1065,7 +1098,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -1733,60 +1766,6 @@
   "twitter_followers": null,
   "watchers": 52870
  },
- "coti": {
-  "categories": [
-   "Smart Contract Platform",
-   "Ethereum Ecosystem",
-   "Layer 2 (L2)",
-   "Zero Knowledge (ZK)",
-   "Alleged SEC Securities",
-   "Privacy Blockchain",
-   "Privacy Infrastructure",
-   "Privacy"
-  ],
-  "cex": [
-   "BTCC",
-   "Binance",
-   "BingX",
-   "Bit2Me",
-   "BitDelta",
-   "BitKan",
-   "Bitlo",
-   "Bitrue",
-   "Bittime",
-   "Bitunix",
-   "Bitvavo",
-   "BloFin"
-  ],
-  "cex_count": 34,
-  "chat": "https://www.facebook.com/COTInetwork",
-  "commits_4w": null,
-  "description": "COTI is a fast and light confidentiality layer on Ethereum. Powered by the breakthrough cryptographic protocol Garbled Circuits and secured by Ethereum, COTI introduces the most advanced and compliant solution for data protection on the public blockchain. Paving the way for the next wave of Web3 innovation and adoption, COTI unlocks a whole new world of use cases, including confidential transactions, Artificial Intelligence, DeFi, decentralized identification, and more.\n",
-  "dex": [
-   "ApeSwap",
-   "Sushiswap V3 (Ethereum)",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.me/coti",
-  "explorer": "https://etherscan.io/token/0xddb3422497e61e13543bea06989c0789117555c5",
-  "fetched": "2026-12-03T16:21:02.412319+00:00",
-  "genesis": null,
-  "github": "https://github.com/coti-io/confidentiality-contracts",
-  "homepage": "https://coti.io/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/cotinetwork",
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": "https://t.me/COTInetwork",
-  "telegram_users": null,
-  "twitter": "https://x.com/COTInetwork",
-  "twitter_followers": null,
-  "watchers": 97619
- },
  "crepe-2": {
   "categories": [
    "BNB Chain Ecosystem",
@@ -2152,7 +2131,7 @@
   ],
   "discord": "https://discord.gg/dusk-official",
   "explorer": "https://apps.dusk.network/explorer/",
-  "fetched": "2026-12-04T19:16:33.489717+00:00",
+  "fetched": "2026-12-07T00:05:03.461840+00:00",
   "genesis": null,
   "github": "https://github.com/dusk-network/dusk-blockchain",
   "homepage": "https://dusk.network/",
@@ -2161,13 +2140,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/DuskNetwork/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/DuskNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/DuskFoundation",
   "twitter_followers": null,
-  "watchers": 32073
+  "watchers": 32072
  },
  "eigenlayer": {
   "categories": [
@@ -2242,7 +2221,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x04c46e830bb56ce22735d5d8fc9cb90309317d0f",
-  "fetched": "2026-12-06T00:00:37.110279+00:00",
+  "fetched": "2026-12-07T00:08:35.809835+00:00",
   "genesis": null,
   "github": "https://github.com/EkuboProtocol",
   "homepage": "https://app.ekubo.org/",
@@ -2251,63 +2230,13 @@
    "starknet"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/Ekubo_Protocol",
   "telegram_users": null,
   "twitter": "https://x.com/EkuboProtocol",
   "twitter_followers": null,
-  "watchers": 1890
- },
- "evaa-protocol": {
-  "categories": [
-   "Decentralized Finance (DeFi)",
-   "BNB Chain Ecosystem",
-   "Lending/Borrowing Protocols",
-   "Animoca Brands Portfolio",
-   "TON Ecosystem",
-   "Binance Alpha Spotlight"
-  ],
-  "cex": [
-   "Aster",
-   "Bitget",
-   "DeDust CPMM V2",
-   "Gate",
-   "KCEX",
-   "Kraken",
-   "Metric (BSC)",
-   "Ourbit",
-   "STON.fi (V2)",
-   "Toobit"
-  ],
-  "cex_count": 10,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "PancakeSwap (v2)",
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V3 (BSC)",
-   "Uniswap V4 (BSC)"
-  ],
-  "discord": null,
-  "explorer": "https://tonscan.org/address/EQBKMfjX_a_dsOLm-juxyVZytFP7_KKnzGv6J01kGc72gVBp",
-  "fetched": "2026-12-03T16:18:26.307373+00:00",
-  "genesis": null,
-  "github": "https://github.com/evaafi",
-  "homepage": "https://app.evaa.finance/",
-  "platforms": [
-   "binance-smart-chain",
-   "the-open-network"
-  ],
-  "reddit": null,
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": "https://t.me/evaaprotocol",
-  "telegram_users": null,
-  "twitter": "https://x.com/evaaprotocol",
-  "twitter_followers": null,
-  "watchers": 5535
+  "watchers": 1936
  },
  "everipedia": {
   "categories": [
@@ -2851,7 +2780,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/BjcRmwm8e25RgjkyaFE56fc7bxRgGPw96JUkXRJFEroT",
-  "fetched": "2026-12-05T00:42:26.699846+00:00",
+  "fetched": "2026-12-07T00:08:39.017451+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://idlemine.io/",
@@ -2859,7 +2788,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/stringidlemine",
   "telegram_users": null,
@@ -3496,7 +3425,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
-  "fetched": "2026-12-06T00:00:42.782305+00:00",
+  "fetched": "2026-12-07T00:04:58.849958+00:00",
   "genesis": null,
   "github": "https://github.com/moonwell-fi/mamo-contracts",
   "homepage": "https://mamo.bot",
@@ -3737,7 +3666,7 @@
   ],
   "discord": "https://discord.gg/memeland",
   "explorer": "https://etherscan.io/token/0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74",
-  "fetched": "2026-12-05T23:55:41.440139+00:00",
+  "fetched": "2026-12-07T00:04:49.261289+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.memecoin.org/",
@@ -3751,7 +3680,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/memecoin",
   "twitter_followers": null,
-  "watchers": 158002
+  "watchers": 158007
  },
  "merlin-chain": {
   "categories": [
@@ -3789,7 +3718,7 @@
   ],
   "discord": "https://discord.com/invite/JYqDYMu76e",
   "explorer": "https://etherscan.io/token/0x0f3a12b78fee11ee088e454a0547bdbc5a253a6d",
-  "fetched": "2026-12-05T23:57:04.283328+00:00",
+  "fetched": "2026-12-07T00:07:22.923309+00:00",
   "genesis": null,
   "github": "https://github.com/MerlinLayer2",
   "homepage": "https://merlinchain.io/",
@@ -3799,13 +3728,13 @@
    "merlin-chain"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/merlin_chain",
   "telegram_users": null,
   "twitter": "https://x.com/MerlinLayer2",
   "twitter_followers": null,
-  "watchers": 9685
+  "watchers": 9686
  },
  "meta-2-2": {
   "categories": [
@@ -4211,55 +4140,6 @@
   "twitter_followers": null,
   "watchers": 271
  },
- "nillion": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Infrastructure",
-   "Binance Launchpool",
-   "Ethereum Ecosystem",
-   "CoinList Launchpad",
-   "Privacy Infrastructure",
-   "Privacy"
-  ],
-  "cex": [
-   "Binance",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bitvavo",
-   "Coinone",
-   "DigiFinex",
-   "Gate",
-   "HTX",
-   "KCEX",
-   "Kraken",
-   "KuCoin"
-  ],
-  "cex_count": 18,
-  "chat": "https://medium.com/@Nillion_Network",
-  "commits_4w": null,
-  "description": "Nillion is a decentralized network for Encrypted Markets. Instead of broadcasting an instruction before it executes, a user seals it to a condition and posts it onchain, where it stays unreadable, to other traders, to agents, and to the network itself, until that condition is met. At that moment a threshold of independent nodes unlocks it and it executes automatically. Covenants is the primitive that makes this possible, bringing privacy to the parts of a market that have always run in the open: the order, the strategy, and the logic behind them.\n\n$NIL is the native utility token of the network that is used for:\n\n* Protocol fees for creating and resolving Covenants\n* Staking to operate a node and secure the network\n* Rewards paid to nodes that monitor conditions and settle results\n\n\nCovenants is the protocol powering Encrypted Markets:\n\n* Condition-gated instructions sealed onchain, revealed and executed only when live data feeds meet the condition\n\n\n$NIL also enables access to Nillion's established privacy infrastructure:\n\n* nilDB: an encrypted database with data split across multiple nodes, where calculations can still be performed on data while in encrypted form\n* nilAI: AI-focused privacy technologies including AI Virtual Machine (AIVM), nada-AI, and nilTEE",
-  "dex": [
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.gg/nillionnetwork",
-  "explorer": "https://etherscan.io/token/0x7cf9a80db3b29ee8efe3710aadb7b95270572d47",
-  "fetched": "2026-12-03T16:20:55.866278+00:00",
-  "genesis": null,
-  "github": "https://github.com/NillionNetwork",
-  "homepage": "https://nillion.com/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/nillionnetwork",
-  "telegram_users": null,
-  "twitter": "https://x.com/nillion",
-  "twitter_followers": null,
-  "watchers": 8367
- },
  "nosana": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -4302,53 +4182,6 @@
   "twitter": "https://x.com/nosana_ai",
   "twitter_followers": null,
   "watchers": 26423
- },
- "notcoin": {
-  "categories": [
-   "Gaming (GameFi)",
-   "Binance Launchpool",
-   "Meme",
-   "Play To Earn",
-   "TON Ecosystem",
-   "TON Meme",
-   "Tap to Earn"
-  ],
-  "cex": [
-   "Aivora Exchange",
-   "Azbit",
-   "BTCC",
-   "BVOX",
-   "Biconomy.com",
-   "Binance",
-   "BingX",
-   "Bit2Me",
-   "BitKan",
-   "Bitget",
-   "Bitlo",
-   "Bitrue"
-  ],
-  "cex_count": 50,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Notcoin ($NOT) is as a community-driven token aimed at onboarding users into the Web3 ecosystem through a tap-to-earn game.",
-  "dex": [],
-  "discord": null,
-  "explorer": "https://tonscan.org/address/EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT",
-  "fetched": "2026-12-03T16:20:45.938522+00:00",
-  "genesis": null,
-  "github": "https://github.com/OpenBuilders",
-  "homepage": "https://t.me/notcoin_bot",
-  "platforms": [
-   "the-open-network"
-  ],
-  "reddit": null,
-  "sentiment_up": 0.0,
-  "stars": null,
-  "telegram": "https://t.me/notcoin",
-  "telegram_users": null,
-  "twitter": "https://x.com/thenotcoin",
-  "twitter_followers": null,
-  "watchers": 117543
  },
  "official-trump": {
   "categories": [
@@ -4522,10 +4355,9 @@
    "Bilaxy",
    "Gate",
    "KuCoin",
-   "MEXC",
-   "MachineX"
+   "MEXC"
   ],
-  "cex_count": 5,
+  "cex_count": 4,
   "chat": "https://www.instagram.com/over.metaverse/",
   "commits_4w": null,
   "description": "OVER: Decentralized Physical AI &amp; World's Largest 3D Map\n\nOVER is a leading Physical AI platform building the world's largest 3D map. Leveraging a Decentralized Physical Infrastructure Network (DePIN) framework, OVER incentivizes a global community of mappers with OVR Tokens to scan high-traffic locations using common smartphones and 360-degree cameras.\nWith over 150,000 locations mapped and 60 million+ images, OVER possesses the most extensive 3D Map dataset globally. This proprietary data powers diverse Physical AI applications: from training cutting-edge Vision Foundation Models to enabling precise Visual Positioning Systems and fostering AI-powered Extended Reality (XR) publishing and browsing.\n\nVision Foundation Models Training: OVER utilizes its vast 3D Map data to train Vision Foundation Models crucial for robotics machine perception, coherent 3D reconstruction, and generation from monocular views. OVER both directly trains these models and licenses its data to leading AI companies and research centers.\n\nVisual Positioning System (VPS): OVER offers an API-based, state-of-the-art Visual Positioning System (VPS) service across all its mapped locations. This technology allows devices and robots to determine their position and bearing in space with centimeter-level precision. This is critical for the future of robotics, augmented reality, and fleet management. Thanks to its patent-pending TEE-powered VPS, OVER ensures end-to-end privacy for re-localization tasks.\n\nXR P",
@@ -4539,7 +4371,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-05T23:59:23.706846+00:00",
+  "fetched": "2026-12-07T00:04:55.681022+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -4556,7 +4388,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114902
+  "watchers": 114901
  },
  "peaq-2": {
   "categories": [
@@ -4956,7 +4788,7 @@
   ],
   "discord": "https://discord.com/invite/pEHCdjEJQc",
   "explorer": "https://etherscan.io/token/0xaaa9214f675316182eaa21c85f0ca99160cc3aaa",
-  "fetched": "2026-12-05T15:52:03.968032+00:00",
+  "fetched": "2026-12-07T00:08:32.607926+00:00",
   "genesis": null,
   "github": "https://github.com/qanplatform/qanx-token",
   "homepage": "https://www.qanplatform.com/",
@@ -4965,13 +4797,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/QANplatform/",
-  "sentiment_up": 83.33,
+  "sentiment_up": 88.0,
   "stars": null,
   "telegram": "https://t.me/QANplatform",
   "telegram_users": null,
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
-  "watchers": 21168
+  "watchers": 21217
  },
  "railgun": {
   "categories": [
@@ -5015,57 +4847,6 @@
   "twitter": "https://x.com/railgun_project",
   "twitter_followers": null,
   "watchers": 19640
- },
- "redstone-oracles": {
-  "categories": [
-   "Infrastructure",
-   "Oracle",
-   "Binance Launchpool",
-   "Ethereum Ecosystem",
-   "Real World Assets (RWA)",
-   "Base Ecosystem",
-   "Base Native"
-  ],
-  "cex": [
-   "Aero Slipstream (Base)",
-   "Binance",
-   "BitKan",
-   "Bitget",
-   "Bitrue",
-   "Bitunix",
-   "Bitvavo",
-   "BloFin",
-   "BtcTurk | Kripto",
-   "Bybit",
-   "CEX.IO",
-   "CoinUp.io"
-  ],
-  "cex_count": 34,
-  "chat": null,
-  "commits_4w": null,
-  "description": "RedStone Is The Fastest Growing oracle, specialising in yield-bearing collateral for lending markets and securing $10bn+ . Blue chip DeFi protocols are our clients including Spark, Morpho, Compound, Pendle, Venus, Lido, EtherFi, Ethena, Puffer, Balancer, Lombard, Enzyme, Frax, Agora, M^0 and 80+ other Clients. RedStone provides a wide variety of in-demand assets such as LSTs, LRTs, Bitcoin LSTs and many others.",
-  "dex": [
-   "PancakeSwap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.gg/redstonedefi",
-  "explorer": "https://etherscan.io/token/0xc43C6bfeDA065fE2c4c11765Bf838789bd0BB5dE",
-  "fetched": "2026-12-03T16:22:12.162904+00:00",
-  "genesis": null,
-  "github": "https://github.com/redstone-finance",
-  "homepage": "https://www.redstone.finance/",
-  "platforms": [
-   "base",
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/redstonefinance",
-  "telegram_users": null,
-  "twitter": "https://x.com/redstone_defi",
-  "twitter_followers": null,
-  "watchers": 7026
  },
  "renzo": {
   "categories": [
@@ -5218,41 +4999,6 @@
   "twitter_followers": null,
   "watchers": 90701
  },
- "resistance-dog": {
-  "categories": [
-   "Meme",
-   "Dog-Themed",
-   "TON Ecosystem",
-   "TON Meme"
-  ],
-  "cex": [
-   "DeDust",
-   "MEXC",
-   "STON.fi"
-  ],
-  "cex_count": 3,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Resistance Dog ($REDO), is a symbolic representation of the fight against censorship and freedom through digital resistance. The token pays homage to the creation of Pavel Durov, founder of TON - The Open Network and Telegram.\n\n$REDO intends to create, and has begun creating a robust decentralized community that is at the forefront of the battle for digital resistance, with TON - The Open Network, Telegram and the millions of individuals fighting for the same cause.",
-  "dex": [],
-  "discord": null,
-  "explorer": "https://tonviewer.com/EQBZ_cafPyDr5KUTs0aNxh0ZTDhkpEZONmLJA2SNGlLm4Cko",
-  "fetched": "2026-12-03T16:19:42.631242+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://redoton.com",
-  "platforms": [
-   "the-open-network"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/redotoken",
-  "telegram_users": null,
-  "twitter": "https://x.com/redotoken",
-  "twitter_followers": null,
-  "watchers": 12902
- },
  "rocket-pool": {
   "categories": [
    "Infrastructure",
@@ -5283,7 +5029,7 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 41,
+  "cex_count": 38,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -5295,7 +5041,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-05T23:57:00.986837+00:00",
+  "fetched": "2026-12-07T00:06:10.095308+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5305,13 +5051,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25866
+  "watchers": 25864
  },
  "safepal": {
   "categories": [
@@ -5433,7 +5179,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xd7ccd29b6Fd1464Edb425F24B01115556e737777",
-  "fetched": "2026-12-05T15:50:47.144620+00:00",
+  "fetched": "2026-12-07T00:04:46.067665+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://flap.sh/bnb/0xd7ccd29b6fd1464edb425f24b01115556e737777",
@@ -5653,7 +5399,7 @@
   ],
   "discord": null,
   "explorer": "https://orbmarkets.io/token/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-  "fetched": "2026-12-05T23:58:10.929625+00:00",
+  "fetched": "2026-12-07T00:06:19.716545+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://backpack.exchange/stocks/SPCX",
@@ -5667,7 +5413,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 668
+  "watchers": 665
  },
  "spacex-robinhood-tokenized-stock": {
   "categories": [
@@ -6055,6 +5801,46 @@
   "twitter_followers": null,
   "watchers": 3155
  },
+ "the-innovation-game": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Smart Contract Platform",
+   "Base Ecosystem",
+   "Decentralized Science (DeSci)",
+   "Proof of Work (PoW)",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "LBank",
+   "Ourbit"
+  ],
+  "cex_count": 3,
+  "chat": "https://medium.com/@tigfoundation",
+  "commits_4w": null,
+  "description": "The Innovation Game (TIG) is the network for algorithmic breakthroughs. It redefines the frontier of computational research by transforming proof-of-work into a global engine for open, autonomous innovation.\n\nTIG creates an open, collaborative ecosystem for algorithmic research by leveraging a decentralized network of highly skilled contributors. This approach seeks to overcome limitations of centralized research models and accelerate progress in complex scientific and technological domains.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": "https://discord.com/invite/tigfoundation",
+  "explorer": "https://basescan.org/token/0x0C03Ce270B4826Ec62e7DD007f0B716068639F7B",
+  "fetched": "2026-12-07T00:03:33.083006+00:00",
+  "genesis": null,
+  "github": "https://github.com/tig-foundation",
+  "homepage": "https://www.tig.foundation/",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/tigfoundation",
+  "twitter_followers": null,
+  "watchers": 3781
+ },
  "tokenised-gbp": {
   "categories": [
    "Stablecoins",
@@ -6087,7 +5873,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x27f6c8289550fCE67f6B50BeD1F519966aFE5287",
-  "fetched": "2026-12-04T22:06:25.276344+00:00",
+  "fetched": "2026-12-07T00:07:26.119344+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.tokenisedgbp.com",
@@ -6221,7 +6007,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-05T23:56:54.472555+00:00",
+  "fetched": "2026-12-07T00:04:52.484971+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -6231,13 +6017,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 23501
+  "watchers": 23500
  },
  "utya": {
   "categories": [
@@ -6602,66 +6388,6 @@
   "twitter_followers": null,
   "watchers": 18136
  },
- "wormhole": {
-  "categories": [
-   "Solana Ecosystem",
-   "Arbitrum Ecosystem",
-   "Ethereum Ecosystem",
-   "Interoperability",
-   "Base Ecosystem",
-   "Multicoin Capital Portfolio",
-   "Cross-chain Communication",
-   "Made in USA",
-   "Governance",
-   "Base Native"
-  ],
-  "cex": [
-   "Aero Slipstream (Base)",
-   "BTSE",
-   "BVOX",
-   "BYDFi",
-   "Backpack Exchange ",
-   "Biconomy.com",
-   "Binance",
-   "BingX",
-   "Bit2Me",
-   "BitKan",
-   "Bitget",
-   "Bitkub"
-  ],
-  "cex_count": 58,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Wormhole is a cross-chain messaging protocol that enables secure transfers of data or tokens across different blockchain networks. It supports a variety of applications, including DeFi, NFTs, and governance, by allowing data to be moved between blockchains efficiently and securely. Wormhole employs multiple verification methods to ensure the integrity and validity of the data transmitted through its network. ",
-  "dex": [
-   "Aerodrome (Base)",
-   "Orca",
-   "PumpSwap",
-   "Raydium",
-   "Uniswap V3 (Arbitrum One)",
-   "Uniswap V3 (Base)"
-  ],
-  "discord": "https://discord.com/invite/wormholecrypto",
-  "explorer": "https://solscan.io/token/85VBFQZC9TZkfaptBWjvUw7YbZjy52A6mjtPGjstQAmQ",
-  "fetched": "2026-12-03T16:22:15.479272+00:00",
-  "genesis": null,
-  "github": "https://github.com/wormhole-foundation/wormhole",
-  "homepage": "https://wormhole.com/",
-  "platforms": [
-   "arbitrum-one",
-   "base",
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/wormholecrypto",
-  "telegram_users": null,
-  "twitter": "https://x.com/wormhole",
-  "twitter_followers": null,
-  "watchers": 43531
- },
  "xpin-network": {
   "categories": [
    "Communication",
@@ -6905,7 +6631,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9ac9468e7e3e1d194080827226b45d0b892c77fd",
-  "fetched": "2026-12-05T23:55:34.989841+00:00",
+  "fetched": "2026-12-07T00:03:39.487840+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://yeetoken.vip/",
@@ -6919,7 +6645,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/YeeErc20",
   "twitter_followers": null,
-  "watchers": 661
+  "watchers": 662
  },
  "yield-basis": {
   "categories": [
@@ -6954,7 +6680,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x01791F726B4103694969820be083196cC7c045fF",
-  "fetched": "2026-12-05T23:58:14.117447+00:00",
+  "fetched": "2026-12-07T00:07:29.367026+00:00",
   "genesis": null,
   "github": "https://github.com/yield-basis",
   "homepage": "https://yieldbasis.com/",
@@ -6969,7 +6695,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/yieldbasis",
   "twitter_followers": null,
-  "watchers": 2404
+  "watchers": 2407
  },
  "zebec-network": {
   "categories": [
