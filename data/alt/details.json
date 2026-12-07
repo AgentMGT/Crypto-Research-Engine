@@ -103,7 +103,7 @@
   ],
   "discord": "https://discord.across.to/",
   "explorer": "https://etherscan.io/token/0x44108f0223a3c3028f5fe7aec7f9bb2e66bef82f",
-  "fetched": "2026-12-06T03:22:06.437924+00:00",
+  "fetched": "2026-12-07T07:37:00.743597+00:00",
   "genesis": null,
   "github": "https://github.com/across-protocol",
   "homepage": "https://across.to/",
@@ -114,7 +114,7 @@
    "optimistic-ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -767,7 +767,7 @@
   ],
   "discord": "https://discord.gg/veranta",
   "explorer": "https://basescan.org/token/0x696F9436B67233384889472Cd7cD58A6fB5DF4f1",
-  "fetched": "2026-12-05T15:52:00.046702+00:00",
+  "fetched": "2026-12-07T07:36:34.124475+00:00",
   "genesis": null,
   "github": "https://github.com/Avantis-Labs/avantis_trader_sdk",
   "homepage": "https://www.veranta.xyz",
@@ -775,13 +775,65 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 33.33,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/verantaxyz",
   "twitter_followers": null,
-  "watchers": 16775
+  "watchers": 16770
+ },
+ "aztec": {
+  "categories": [
+   "Smart Contract Platform",
+   "Ethereum Ecosystem",
+   "Layer 2 (L2)",
+   "Hyperliquid Ecosystem",
+   "Privacy Blockchain",
+   "HyperEVM Ecosystem",
+   "CoinList Launchpad"
+  ],
+  "cex": [
+   "Bitkub",
+   "Bitunix",
+   "Bitvavo",
+   "BloFin",
+   "Bybit",
+   "CEX.IO",
+   "Coinbase Exchange",
+   "Coinstore",
+   "Ekubo V3 (Ethereum)",
+   "Gate",
+   "GroveX",
+   "HTX"
+  ],
+  "cex_count": 24,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Aztec is the leading privacy-first Layer 2 on Ethereum, empowering developers to build applications that protect user privacy. Backed by a $100M Series B led by a16z, Aztec is led by a team of world-class cryptographers who invented the standard for trustless client-side proving\u2014making privacy-preserving apps possible.\n\nIn a landscape where speed and novelty rarely translate into durable moats, Aztec\u2019s sustained traction, deep institutional adoption, and growing ecosystem around privacy-preserving cryptography validate that its work has broken through the \u201cflock,\u201d proving privacy isn\u2019t a feature race but a foundational technology trusted to underpin real, long-term financial infrastructure. \n\n1. Pioneers of Privacy in Web3\nAztec's team developed PLONK in 2019, a SNARK-based proving system that is computationally inexpensive and only requires one universal trusted setup. PLONK was a big breakthrough, not just for Aztec, but for the wider blockchain community. Today, PLONK has been implemented and extended by teams like zkSync, Polygon, Mina, and more. There is even an entire category of proving systems called PLONKish that all derive from the original 2019 paper. The foundational cryptography behind modern privacy infrastructure was built by the Aztec team.\n\n2. Noir: The Universal ZK Programming Language\nThe Aztec Labs team developed Noir, a Rust-like programming language for writing zero-knowledge circuits that make privacy technology accessible to mainstream developers. With",
+  "dex": [
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xA27EC0006e59f245217Ff08CD52A7E8b169E62D2",
+  "fetched": "2026-12-07T07:32:10.895345+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://aztec.network/",
+  "platforms": [
+   "ethereum",
+   "hyperevm",
+   "hyperliquid"
+  ],
+  "reddit": null,
+  "sentiment_up": 66.67,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/aztecnetwork",
+  "twitter_followers": null,
+  "watchers": 4041
  },
  "barking-puppy": {
   "categories": [
@@ -3142,6 +3194,52 @@
   "twitter_followers": null,
   "watchers": 248
  },
+ "jpycoin": {
+  "categories": [
+   "Stablecoins",
+   "Avalanche Ecosystem",
+   "Polygon Ecosystem",
+   "Ethereum Ecosystem",
+   "Kaia Ecosystem",
+   "JPY Stablecoin",
+   "Fiat-backed Stablecoin"
+  ],
+  "cex": [
+   "Poloniex",
+   "Upbit"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "DragonSwap V3 (Kaia)",
+   "Uniswap V3 (Polygon)",
+   "Uniswap V4 (Avalanche)",
+   "Uniswap V4 (Ethereum)",
+   "Uniswap V4 (Polygon)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xE7C3D8C9a439feDe00D2600032D5dB0Be71C3c29",
+  "fetched": "2026-12-07T07:38:07.500848+00:00",
+  "genesis": null,
+  "github": "https://github.com/jcam1/sdks",
+  "homepage": "https://jpyc.co.jp/",
+  "platforms": [
+   "avalanche",
+   "ethereum",
+   "klay-token",
+   "polygon-pos"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/jpyc_official",
+  "twitter_followers": null,
+  "watchers": 710
+ },
  "kaio": {
   "categories": [
    "Ethereum Ecosystem",
@@ -3273,6 +3371,60 @@
   "twitter_followers": null,
   "watchers": 6175
  },
+ "kgen": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Decentralized Identifier (DID)",
+   "Aptos Ecosystem",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "Robotics"
+  ],
+  "cex": [
+   "Bitget",
+   "Bithumb",
+   "Gate",
+   "Hyperion",
+   "KCEX",
+   "Kraken",
+   "KuCoin",
+   "LBank",
+   "MEXC",
+   "Ourbit",
+   "Toobit",
+   "XT.COM"
+  ],
+  "cex_count": 12,
+  "chat": "https://www.youtube.com/@KGEN_IO",
+  "commits_4w": null,
+  "description": "About KGeN\n\nKGeN is building the largest verified human data layer for Physical AI and Robotics. Its data is source-first: 80M+ verified contributors across 60+ countries capture multimodal data (sight, sound, motion and touch) firsthand, in the diverse, real environments robots have to work in. It isn't scraped, synthetic or resold. $KGEN links its growing revenue to automatic, verifiable on-chain supply reduction.\n\nBacked by Accel, Prosus Ventures, Jump Capital, Aptos Foundation, and Polygon.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Pancakeswap Infinity CLMM (BSC)",
+   "Uniswap V3 (BSC)",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0xF3d5b4c34Ed623478cc5141861776E6cf7AE3A1E",
+  "fetched": "2026-12-07T07:36:37.344391+00:00",
+  "genesis": null,
+  "github": "https://github.com/kgen-protocol",
+  "homepage": "https://kgen.io/",
+  "platforms": [
+   "aptos",
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": "https://t.me/KGeN_Ann",
+  "telegram_users": null,
+  "twitter": "https://x.com/KGeN_IO",
+  "twitter_followers": null,
+  "watchers": 2623
+ },
  "kled-ai": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -3385,7 +3537,7 @@
   ],
   "discord": "https://discord.gg/e92uH2xNyx",
   "explorer": "https://arbiscan.io/token/0x11e969e9b3f89cb16d686a03cd8508c9fc0361af",
-  "fetched": "2026-12-05T00:41:20.281269+00:00",
+  "fetched": "2026-12-07T07:35:27.453337+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.lavanet.xyz/",
@@ -3401,7 +3553,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/lavanetxyz",
   "twitter_followers": null,
-  "watchers": 3594
+  "watchers": 3591
  },
  "lisk": {
   "categories": [
@@ -3638,7 +3790,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
-  "fetched": "2026-12-05T00:38:36.490592+00:00",
+  "fetched": "2026-12-07T07:34:20.815123+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://manyushiba.com/",
@@ -3652,7 +3804,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/RealManyu",
   "twitter_followers": null,
-  "watchers": 6851
+  "watchers": 6850
  },
  "marlin": {
   "categories": [
@@ -4673,12 +4825,12 @@
    "Bitrue",
    "Bitvavo",
    "CoinW",
-   "Coinone",
    "Crypto.com Exchange",
    "Gate",
    "KCEX",
    "Kraken",
-   "KuCoin"
+   "KuCoin",
+   "MEXC"
   ],
   "cex_count": 15,
   "chat": "https://www.peaq.xyz/community/blog",
@@ -4694,7 +4846,7 @@
   ],
   "discord": null,
   "explorer": "https://peaq.subscan.io/system_token_detail?unique_id=PEAQ",
-  "fetched": "2026-12-06T03:20:46.988201+00:00",
+  "fetched": "2026-12-07T07:35:30.682786+00:00",
   "genesis": null,
   "github": "https://github.com/peaqnetwork",
   "homepage": "https://www.peaq.xyz/",
@@ -4705,13 +4857,13 @@
    "peaq"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 66.67,
   "stars": null,
   "telegram": "https://t.me/peaqcommunity",
   "telegram_users": null,
   "twitter": "https://x.com/peaq",
   "twitter_followers": null,
-  "watchers": 25642
+  "watchers": 25648
  },
  "pha": {
   "categories": [
@@ -4972,7 +5124,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL",
-  "fetched": "2026-12-06T03:18:18.318474+00:00",
+  "fetched": "2026-12-07T07:34:24.029053+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://purpe.xyz",
@@ -4980,7 +5132,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/Purpe_SOL",
   "telegram_users": null,
@@ -5093,7 +5245,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xe76c6c83af64e4c60245d8c7de953df673a7a33d",
-  "fetched": "2026-12-04T08:48:44.720293+00:00",
+  "fetched": "2026-12-07T07:32:07.642340+00:00",
   "genesis": null,
   "github": "https://github.com/Railgun-Privacy/",
   "homepage": "https://railgun.org",
@@ -5107,7 +5259,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/railgun_project",
   "twitter_followers": null,
-  "watchers": 19640
+  "watchers": 19649
  },
  "renzo": {
   "categories": [
@@ -5259,6 +5411,41 @@
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
   "watchers": 90703
+ },
+ "resistance-dog": {
+  "categories": [
+   "Meme",
+   "Dog-Themed",
+   "TON Ecosystem",
+   "TON Meme"
+  ],
+  "cex": [
+   "DeDust",
+   "MEXC",
+   "STON.fi"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Resistance Dog ($REDO), is a symbolic representation of the fight against censorship and freedom through digital resistance. The token pays homage to the creation of Pavel Durov, founder of TON - The Open Network and Telegram.\n\n$REDO intends to create, and has begun creating a robust decentralized community that is at the forefront of the battle for digital resistance, with TON - The Open Network, Telegram and the millions of individuals fighting for the same cause.",
+  "dex": [],
+  "discord": null,
+  "explorer": "https://tonviewer.com/EQBZ_cafPyDr5KUTs0aNxh0ZTDhkpEZONmLJA2SNGlLm4Cko",
+  "fetched": "2026-12-07T07:33:17.405029+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://redoton.com",
+  "platforms": [
+   "the-open-network"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/redotoken",
+  "telegram_users": null,
+  "twitter": "https://x.com/redotoken",
+  "twitter_followers": null,
+  "watchers": 12902
  },
  "rocket-pool": {
   "categories": [
@@ -5874,6 +6061,51 @@
   "twitter": "https://x.com/ston_fi",
   "twitter_followers": null,
   "watchers": 3741
+ },
+ "strategy-inc-robinhood-tokenized-stock": {
+  "categories": [
+   "Tokenized Assets",
+   "Tokenized Stocks",
+   "Real World Assets (RWA)",
+   "Robinhood Chain Stocks Ecosystem",
+   "Robinhood Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Robinhood)",
+   "Arcus",
+   "GIGA V3",
+   "Long.xyz",
+   "Metric (Robinhood)",
+   "Ramses V3 (Robinhood)",
+   "Rialto",
+   "Up V3"
+  ],
+  "cex_count": 8,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Pons V2 Dex",
+   "Uniswap V3 (Robinhood)",
+   "Uniswap V4 (Robinhood)"
+  ],
+  "discord": null,
+  "explorer": "https://robinhoodchain.blockscout.com/token/0xec262a75e413fAfD0dF80480274532C79D42da09",
+  "fetched": "2026-12-07T07:33:14.169736+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://robinhood.com/us/en/",
+  "platforms": [
+   "robinhood"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/RobinhoodApp",
+  "twitter_followers": null,
+  "watchers": 162
  },
  "super-inu-2": {
   "categories": [
@@ -6660,7 +6892,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xD955c9bA56Fb1AB30e34766e252A97ccCE3D31A6",
-  "fetched": "2026-12-05T00:41:23.488400+00:00",
+  "fetched": "2026-12-07T07:37:04.028550+00:00",
   "genesis": null,
   "github": "https://github.com/x-pin/dorahacks",
   "homepage": "https://www.xpin.network/",
@@ -6674,7 +6906,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/XPINNetwork",
   "twitter_followers": null,
-  "watchers": 3907
+  "watchers": 3909
  },
  "xsgd": {
   "categories": [
