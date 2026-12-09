@@ -478,7 +478,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xaeeaa594e7dc112d67b8547fe9767a02c15b5597",
-  "fetched": "2026-12-08T03:11:18.508379+00:00",
+  "fetched": "2026-12-09T21:50:35.911589+00:00",
   "genesis": null,
   "github": "https://github.com/AcronymFoundation",
   "homepage": "https://www.anvil.xyz",
@@ -486,13 +486,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/anvil_xyz",
   "twitter_followers": null,
-  "watchers": 1184
+  "watchers": 1186
  },
  "arcblock": {
   "categories": [
@@ -2030,6 +2030,53 @@
   "twitter_followers": null,
   "watchers": 489
  },
+ "doublezero": {
+  "categories": [
+   "Infrastructure",
+   "Solana Ecosystem",
+   "Binance Alpha Spotlight",
+   "CoinList Launchpad"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitlo",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "BtcTurk | Kripto",
+   "Bybit"
+  ],
+  "cex_count": 33,
+  "chat": "https://doublezero.xyz/journal",
+  "commits_4w": null,
+  "description": "DoubleZero is a protocol that enables a global fiber network for high-performance data distribution. Powered by independent fiber contributors and coordinated onchain, it delivers low-latency networking and real-time market data for blockchains, prediction markets and other systems where milliseconds matter. Validators route traffic over a private fiber overlay with automatic fallback to the public internet, and DoubleZero Edge delivers real-time market data by multicast over dedicated fiber. 2Z is the network\u2019s native utility token, connecting the people who use the network with the people who build it.",
+  "dex": [
+   "Meteora DAMM V2",
+   "Raydium (CLMM)"
+  ],
+  "discord": "https://discord.com/invite/doublezerotech",
+  "explorer": "https://solscan.io/token/J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+  "fetched": "2026-12-09T21:48:13.268576+00:00",
+  "genesis": null,
+  "github": "http://github.com/doublezerofoundation",
+  "homepage": "https://doublezero.xyz/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/doublezero",
+  "twitter_followers": null,
+  "watchers": 3198
+ },
  "dowge": {
   "categories": [
    "Solana Ecosystem",
@@ -2325,6 +2372,68 @@
   "twitter_followers": null,
   "watchers": 14921
  },
+ "fetch-ai": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "NFT",
+   "BNB Chain Ecosystem",
+   "Cardano Ecosystem",
+   "Ethereum Ecosystem",
+   "Binance Launchpad",
+   "DWF Labs Portfolio",
+   "Osmosis Ecosystem",
+   "AI Agents",
+   "GMCI DePIN Index",
+   "GMCI Index",
+   "Outlier Ventures Portfolio",
+   "AI Agent Launchpad",
+   "Governance"
+  ],
+  "cex": [
+   "Aivora Exchange",
+   "BTCC",
+   "BTSE",
+   "BYDFi",
+   "Biconomy.com",
+   "Binance",
+   "Binance US",
+   "BingX",
+   "BitDelta",
+   "BitKan",
+   "Bitazza",
+   "Bitbaby"
+  ],
+  "cex_count": 63,
+  "chat": null,
+  "commits_4w": null,
+  "description": "|The Artificial Superintelligence (ASI) Alliance is the world\u2019s largest open-source initiative dedicated to decentralized Artificial General Intelligence (AGI). Formed in April 2024, the ASI Alliance unites SingularityNET, Fetch.ai, and Ocean Protocol, with CUDOS joining as a network member shortly after. The ASI Alliance was established through a community-approved tokenomic merger\u2014combining $AGIX, $FET, and $OCEAN into a single token: $FET. This unified token underpins a collaborative framework designed to scale open-source AI and stand as the largest open-sourced, independent entity in AI research and development. The Alliance is committed to accelerating the advancement of decentralized Artificial General Intelligence (AGI) and, ultimately, Artificial Superintelligence (ASI). It provides a robust, open-source innovation stack, empowering developers, enterprises, and researchers globally to build ethical, scalable, and groundbreaking AI solutions. This ensures that advanced intelligence remains a shared, accessible resource, fostering innovation beyond centralized systems and promoting a future where AI benefits all.",
+  "dex": [
+   "Pancakeswap Infinity CLMM (BSC)",
+   "Uniswap V3 (BSC)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://explore.fetch.ai/",
+  "fetched": "2026-12-09T21:47:09.995476+00:00",
+  "genesis": "2019-02-25",
+  "github": "https://github.com/fetchai/fetchd",
+  "homepage": "https://www.superintelligence.io/",
+  "platforms": [
+   "binance-smart-chain",
+   "cardano",
+   "ethereum",
+   "osmosis"
+  ],
+  "reddit": "https://www.reddit.com/r/FetchAI_Community/",
+  "sentiment_up": 81.25,
+  "stars": null,
+  "telegram": "https://t.me/ASI_Alliance",
+  "telegram_users": null,
+  "twitter": "https://x.com/ASI_Alliance",
+  "twitter_followers": null,
+  "watchers": 249512
+ },
  "forta": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -2418,6 +2527,57 @@
   "twitter": "https://x.com/genesysgo",
   "twitter_followers": null,
   "watchers": 17263
+ },
+ "geodnet": {
+  "categories": [
+   "Gaming (GameFi)",
+   "Solana Ecosystem",
+   "Polygon Ecosystem",
+   "Play To Earn",
+   "DePIN",
+   "Pantera Capital Portfolio",
+   "Robotics"
+  ],
+  "cex": [
+   "Backpack Exchange ",
+   "Bithumb",
+   "Coinbase Exchange",
+   "Crypto.com Exchange",
+   "Gate",
+   "KCEX",
+   "MEXC",
+   "Upbit"
+  ],
+  "cex_count": 8,
+  "chat": "https://www.youtube.com/@GEODNET",
+  "commits_4w": null,
+  "description": "The Global Earth Observation Decentralized Network (GEODNET) is a decentralized network of Space Weather mining stations that report the real-time influence of the Sun\u2019s solar winds on the Global Navigation Satellite System (GNSS) signals.  This data is commonly used to accurately correct GNSS (GPS and other navigation satellite) signals to provide centimeter level positioning accuracy and improve absolute time accuracy to nano-second level. ",
+  "dex": [
+   "Meteora",
+   "Orca",
+   "Quickswap (v3)",
+   "Raydium (CLMM)",
+   "Uniswap V3 (Polygon)",
+   "Uniswap V4 (Polygon)"
+  ],
+  "discord": "https://discord.gg/geodnet",
+  "explorer": "https://polygonscan.com/token/0xac0f66379a6d7801d7726d5a943356a172549adb",
+  "fetched": "2026-12-09T21:47:06.800274+00:00",
+  "genesis": null,
+  "github": "https://github.com/geodnet",
+  "homepage": "https://geodnet.com/",
+  "platforms": [
+   "polygon-pos",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 33.33,
+  "stars": null,
+  "telegram": "https://t.me/geodnet",
+  "telegram_users": null,
+  "twitter": "https://x.com/GEODNET",
+  "twitter_followers": null,
+  "watchers": 9979
  },
  "georgeplaysclashroyale": {
   "categories": [
@@ -2875,6 +3035,46 @@
   "twitter": "https://x.com/iotex_io",
   "twitter_followers": null,
   "watchers": 61420
+ },
+ "ishares-msci-south-korea-etf-bstocks-tokenized-stock": {
+  "categories": [
+   "Tokenized Assets",
+   "BNB Chain Ecosystem",
+   "Real World Assets (RWA)",
+   "Tokenized Exchange-Traded Funds (ETFs)",
+   "Tokenized Exchange-Traded Product (ETPs)",
+   "bStocks Ecosystem"
+  ],
+  "cex": [
+   "Binance",
+   "KCEX",
+   "LBank",
+   "Poloniex"
+  ],
+  "cex_count": 4,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "PancakeSwap V3 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0xbe82f76637dba2c114c41df856c2c51e522e2cb8",
+  "fetched": "2026-12-09T21:47:00.474428+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": null,
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": null,
+  "twitter_followers": null,
+  "watchers": 25
  },
  "jpycoin": {
   "categories": [
@@ -3726,6 +3926,7 @@
   "cex": [
    "BingX",
    "Bitget",
+   "Bithumb",
    "Bitkub",
    "Bitunix",
    "BloFin",
@@ -3734,10 +3935,9 @@
    "Gate",
    "HTX",
    "KCEX",
-   "Kraken",
-   "LBank"
+   "Kraken"
   ],
-  "cex_count": 16,
+  "cex_count": 17,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -3748,7 +3948,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xd55C9fB62E176a8Eb6968f32958FeFDD0962727E",
-  "fetched": "2026-12-08T16:03:52.811702+00:00",
+  "fetched": "2026-12-09T21:51:52.210866+00:00",
   "genesis": null,
   "github": "https://github.com/mind-network",
   "homepage": "https://www.mindnetwork.xyz/",
@@ -3763,7 +3963,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/mindnetwork_xyz",
   "twitter_followers": null,
-  "watchers": 3897
+  "watchers": 3905
  },
  "mira-3": {
   "categories": [
@@ -3887,11 +4087,11 @@
    "BingX",
    "BitKan",
    "Bitget",
-   "Bitkub",
    "Bitrue",
    "Bitunix",
    "BloFin",
    "CEX.IO",
+   "Coinone",
    "Gate",
    "GroveX"
   ],
@@ -3904,7 +4104,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xf2c88757f8d03634671208935974B60a2a28Bdb3",
-  "fetched": "2026-12-08T16:05:24.694874+00:00",
+  "fetched": "2026-12-09T21:50:39.160379+00:00",
   "genesis": null,
   "github": "https://github.com/myshell-ai",
   "homepage": "https://myshell.ai/",
@@ -3919,7 +4119,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/myshell_ai",
   "twitter_followers": null,
-  "watchers": 3924
+  "watchers": 3922
  },
  "mysterium": {
   "categories": [
@@ -3989,7 +4189,7 @@
   ],
   "discord": "https://discord.com/invite/natix-network-811964821000028160",
   "explorer": "https://solscan.io/token/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
-  "fetched": "2026-12-08T16:07:44.850123+00:00",
+  "fetched": "2026-12-09T21:49:29.495295+00:00",
   "genesis": null,
   "github": "https://github.com/natixnetwork",
   "homepage": "https://www.natix.network/",
@@ -3997,13 +4197,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/NATIXNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/NATIXNetwork",
   "twitter_followers": null,
-  "watchers": 7996
+  "watchers": 8000
  },
  "newton-project": {
   "categories": [
@@ -4161,7 +4361,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x70bef3bb2f001da2fddb207dae696cd9faff3f5d",
-  "fetched": "2026-12-07T03:30:11.878964+00:00",
+  "fetched": "2026-12-09T21:49:26.268564+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://ninjatraders.io/",
@@ -4281,18 +4481,19 @@
    "BloFin",
    "Coinone"
   ],
-  "cex_count": 21,
+  "cex_count": 22,
   "chat": null,
   "commits_4w": null,
   "description": "OpenEden offers 24/7, on-chain access to tokenized US Treasury securities for Web3 CFOs, DAO treasury managers, and buy-side institutional investors seeking low-risk, highly liquid crypto cash management solutions.\n\nWe are the first tokenized real-world asset (RWA) issuer to receive a Moody's \"A-bf\" bond fund rating. Since launching in early 2023, OpenEden has already become the largest issuer of tokenied US Treasuries in Asia and Europe.\n\nAs part of our end-to-end tokenization stack, OpenEden is directly involved through its licensed investment management entity which manages its BVI-registered professional fund, which issues the $TBILL tokens and custodises the underlying assets with licensed third party custodians.  ",
   "dex": [
    "Pancakeswap Infinity CLMM (BSC)",
    "Uniswap V3 (BSC)",
+   "Uniswap V4 (BSC)",
    "Uniswap V4 (Ethereum)"
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x235B6fe22B4642aDa16D311855c49Ce7DE260841",
-  "fetched": "2026-12-08T16:03:57.950946+00:00",
+  "fetched": "2026-12-09T21:48:16.506046+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://openeden.com/",
@@ -4301,13 +4502,73 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 44.44,
+  "sentiment_up": 29.41,
   "stars": null,
   "telegram": "https://t.me/openeden",
   "telegram_users": null,
   "twitter": "https://x.com/OpenEden_X",
   "twitter_followers": null,
-  "watchers": 2290
+  "watchers": 2452
+ },
+ "orbs": {
+  "categories": [
+   "Infrastructure",
+   "Smart Contract Platform",
+   "Decentralized Finance (DeFi)",
+   "BNB Chain Ecosystem",
+   "Avalanche Ecosystem",
+   "Polygon Ecosystem",
+   "Fantom Ecosystem",
+   "Harmony Ecosystem",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem",
+   "DWF Labs Portfolio",
+   "Layer 3 (L3)",
+   "Outlier Ventures Portfolio"
+  ],
+  "cex": [
+   "BVOX",
+   "Bilaxy",
+   "BitKan",
+   "Coinone",
+   "Gate",
+   "Indodax",
+   "KoinBX",
+   "KuCoin",
+   "LBank",
+   "OKX",
+   "OrangeX",
+   "Ourbit"
+  ],
+  "cex_count": 14,
+  "chat": "https://www.linkedin.com/company/27118944/",
+  "commits_4w": null,
+  "description": "Orbs was built to bridge the unoccupied gap between the functionality of a public blockchain with the ironclad security of a private one.\n\nIn a time where people are trusting major companies less than ever before, those enterprises can, at best, ask users to trust them. By empowering those enterprises with the option of operating on a public blockchain safely, Orbs grants them a major competitive edge in the form of digital guarantees to users: No need to trust when users can simply verify.",
+  "dex": [
+   "KyberSwap Classic (Ethereum)",
+   "Quickswap",
+   "Uniswap V2 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xff56cc6b1e6ded347aa0b7676c85ab0b3d08b0fa",
+  "fetched": "2026-12-09T21:50:42.383437+00:00",
+  "genesis": null,
+  "github": "https://github.com/orbs-network/orbs-spec",
+  "homepage": "https://www.orbs.com/",
+  "platforms": [
+   "arbitrum-one",
+   "avalanche",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/ORBS_Network/",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/OrbsNetwork",
+  "telegram_users": null,
+  "twitter": "https://x.com/orbs_network",
+  "twitter_followers": null,
+  "watchers": 9056
  },
  "ore": {
   "categories": [
@@ -4546,7 +4807,7 @@
    "BloFin",
    "CEX.IO"
   ],
-  "cex_count": 35,
+  "cex_count": 36,
   "chat": "https://www.youtube.com/@PhalaNetwork",
   "commits_4w": null,
   "description": "What Is Phala Network (PHA)?\n\nPhala Network (https://phala.network/) is the Execution Layer for Web3 AI, enabling AI to interact with blockchains and unlocking Web3 for the first billion users.\n\nPhala\u2019s multi-proof system solves the AI execution problem, allowing you to build tamper-proof and unstoppable AI Agents that integrate with smart contracts through the AI-Agent Contract.\n\n1. Agentize Smart Contracts: Develop AI Agents for smart contracts using natural and programming languages.\n2. Connect to Multi-Agents: Make your agents accessible to other cross-chain AI Agents.\n3. Launch AI Agents and Earn: Own your agents and build a profitable token economy.\n\nPHALA as the AI Execution Layer:\n\nPhala leverages AI Agents to interface with blockchain technology, ensuring behavior aligns with intentions and preventing fraud. Using Phala's Blockchain-TEE hybrid system, AI Agents can act like smart contracts with decentralized hosting, governance by smart contracts, protected prompts, and low latency with no gas fees.\n\nPhala Network\u2019s AI Ecosystem:\n\nPhala leads Web3 and AI integration with:\n\n1. AI Agent Contract (https://docs.phala.network/ai-agent-contract/getting-started): For building decentralized AI applications.\n2. Agent Wars (https://agentwars.phala.network/home): A platform to create, interact with, and monetize AI agents.\n3. Redpill (https://red-pill.ai/join): An AI aggregator optimizing multiple AI models, increasing network usage and computation power.\n\nHow Many PHA Coins Ar",
@@ -4556,7 +4817,7 @@
   ],
   "discord": "https://discord.com/invite/phala-network",
   "explorer": "https://etherscan.io/token/0x6c5ba91642f10282b576d91922ae6448c9d52f4e",
-  "fetched": "2026-12-08T03:14:38.537319+00:00",
+  "fetched": "2026-12-09T21:50:45.637100+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://phala.network/",
@@ -4565,13 +4826,13 @@
    "sora"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/PhalaNetwork",
   "twitter_followers": null,
-  "watchers": 56875
+  "watchers": 56876
  },
  "pinlink": {
   "categories": [
@@ -4699,6 +4960,69 @@
   "twitter_followers": null,
   "watchers": 23051
  },
+ "pudgy-penguins": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Solana Ecosystem",
+   "Meme",
+   "Ethereum Ecosystem",
+   "Solana Meme",
+   "Hyperliquid Ecosystem",
+   "Binance HODLer Airdrops",
+   "Airdropped Tokens by NFT Projects",
+   "Abstract Ecosystem",
+   "Made in USA",
+   "HyperEVM Ecosystem",
+   "IP Meme",
+   "Robinhood Ecosystem"
+  ],
+  "cex": [
+   "Aivora Exchange",
+   "BTCC",
+   "BTSE",
+   "BVOX",
+   "BYDFi",
+   "Biconomy.com",
+   "BigONE",
+   "Binance",
+   "Binance US",
+   "BingX",
+   "Bit2Me",
+   "BitDelta"
+  ],
+  "cex_count": 70,
+  "chat": "https://www.youtube.com/@pudgypenguinsofficial",
+  "commits_4w": null,
+  "description": "PENGU is the official coin of Pudgy Penguins.\n\nPudgy Penguins has become the face of crypto with one of the most influential communities in the industry. From large companies wearing the Penguin, to being featured in ETF commercials, to garnering millions of followers and over 100 billion views, the Pengu has become a cultural icon making PENGU the world\u2019s social currency.\n\nPENGU allows for the ever-expanding Pudgy Penguin fanbase and the hundreds of millions of people outside of crypto that see and share the Pudgy Penguin everyday, to join The Huddle. PENGU is a symbol for community, memes, and good vibes.\n\nBelieve in Pengu. Believe in the Prophecy.",
+  "dex": [
+   "Meteora",
+   "Orca",
+   "PumpSwap",
+   "Raydium (CLMM)",
+   "SakuraSwap V3 (Abstract)",
+   "Uniswap V4 (Robinhood)"
+  ],
+  "discord": "https://discord.com/invite/pudgypenguins",
+  "explorer": "https://solscan.io/token/2zMMhcVQEXDtdE6vsFS7S7D5oUodfJHE8vd1gnBouauv",
+  "fetched": "2026-12-09T21:48:19.753703+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://pengu.pudgypenguins.com/",
+  "platforms": [
+   "abstract",
+   "binance-smart-chain",
+   "ethereum",
+   "hyperevm"
+  ],
+  "reddit": null,
+  "sentiment_up": 93.06,
+  "stars": null,
+  "telegram": "https://t.me/pengutg",
+  "telegram_users": null,
+  "twitter": "https://x.com/pudgypenguins",
+  "twitter_followers": null,
+  "watchers": 156300
+ },
  "purple-pepe": {
   "categories": [
    "Solana Ecosystem",
@@ -4815,6 +5139,42 @@
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
   "watchers": 21256
+ },
+ "rage-guy": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Solana Meme",
+   "Pump.fun Ecosystem",
+   "4chan-Themed"
+  ],
+  "cex": [
+   "KCEX"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Rageguy refers to the main character of a series of crudely-drawn comics typically consisting of four panes, portraying situations that can bring rage and exasperation, with the main character screaming with anger as a result. Due to its simplicity and exploitability, Rageguy has been proven popular thus being evolved into a comic series now known as Rage Comics.\n\nThe first instance of Rageguy came in 2008 on the 4chan /b/ imageboard. The image consisted of a 4-pane comic made in MS Paint, portraying the \"toilet splashback\" experience. The first three panes described the incidence, and in the fourth pane, a drawing of Rageguy screaming appeared with a caption saying \"FFFFFFUUUUUUUUUU-\" on the right of the face in red letters.",
+  "dex": [
+   "PumpSwap"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/GvV7sFu6FHJsSVXfpG7xqFnWar3c7YkcC74rqe7Bpump",
+  "fetched": "2026-12-09T21:49:22.989172+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://rageguy.meme/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/RAGEGUYFU",
+  "twitter_followers": null,
+  "watchers": 305
  },
  "railgun": {
   "categories": [
@@ -5832,6 +6192,61 @@
   "twitter_followers": null,
   "watchers": 387
  },
+ "syrup": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Yield Farming",
+   "Lending/Borrowing Protocols",
+   "Ethereum Ecosystem",
+   "Real World Assets (RWA)",
+   "Base Ecosystem",
+   "RWA Protocol",
+   "Binance Alpha Spotlight",
+   "Base Native"
+  ],
+  "cex": [
+   "BTCC",
+   "Binance",
+   "BingX",
+   "Bit2Me",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bitstamp by Robinhood",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo"
+  ],
+  "cex_count": 36,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Maple is an onchain asset manager that activates capital through lending and trading. Lenders provide capital to underwritten strategies for yield opportunities, and institutional borrowers access capital from those strategies to fund and grow their businesses. The yield lenders receive comes from the interest those borrowers repay. Partners embed the same yield into their own products.\n\nThrough full market cycles since 2019, Maple has originated more than $25B in loans, manages $4.8B in assets, and has distributed more than $100M in yield back to lenders, with every position and transaction verifiable onchain.\n\nDiscover more at maple.finance. Onchain Capital. Activated.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x643C4E15d7d62Ad0aBeC4a9BD4b001aA3Ef52d66",
+  "fetched": "2026-12-09T21:47:03.701477+00:00",
+  "genesis": null,
+  "github": "https://github.com/maple-labs",
+  "homepage": "https://maple.finance/",
+  "platforms": [
+   "base",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 50.0,
+  "stars": null,
+  "telegram": "https://t.me/maplefinance",
+  "telegram_users": null,
+  "twitter": "https://x.com/maplefinance",
+  "twitter_followers": null,
+  "watchers": 19418
+ },
  "tacit-token": {
   "categories": [
    "Decentralized Finance (DeFi)",
@@ -6011,8 +6426,10 @@
    "Privacy Infrastructure",
    "Privacy"
   ],
-  "cex": [],
-  "cex_count": 0,
+  "cex": [
+   "HTX"
+  ],
+  "cex_count": 1,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -6025,7 +6442,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x77777feddddffc19ff86db637967013e6c6a116c",
-  "fetched": "2026-12-08T16:05:18.227678+00:00",
+  "fetched": "2026-12-09T21:50:48.891153+00:00",
   "genesis": null,
   "github": "https://github.com/tornadocash",
   "homepage": "https://tornadocash.eth.limo",
@@ -6034,13 +6451,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/TornadoCashOfficialDAO",
   "telegram_users": null,
   "twitter": "https://x.com/TornadoCash",
   "twitter_followers": null,
-  "watchers": 19392
+  "watchers": 19391
  },
  "unit-00-rei": {
   "categories": [
@@ -6205,7 +6622,7 @@
   ],
   "discord": null,
   "explorer": "https://stellar.expert/explorer/public/asset/velo-gdm4rquqquvskqa7s6em7xbzp3fcgh4q7cl6tabq7b2bej5erarm2m5m-1",
-  "fetched": "2026-12-08T16:07:48.311609+00:00",
+  "fetched": "2026-12-09T21:49:32.675361+00:00",
   "genesis": null,
   "github": "https://github.com/velo-protocol",
   "homepage": "https://velo.org/",
@@ -6220,7 +6637,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/veloprotocol",
   "twitter_followers": null,
-  "watchers": 33897
+  "watchers": 33898
  },
  "velvet": {
   "categories": [
