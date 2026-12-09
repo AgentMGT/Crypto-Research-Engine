@@ -1,45 +1,47 @@
 {
  "coins": [
   {
-   "fdv_ratio": 4.016064227279674,
-   "float_pct": 24.9,
-   "id": "mind-network",
+   "fdv_ratio": 4.8996688422705414,
+   "float_pct": 20.4095424,
+   "id": "momentum-3",
    "kinds": [
     "squeeze"
    ],
    "listed": [
-    "Bybit",
-    "Kraken"
+    "Binance",
+    "Upbit",
+    "OKX",
+    "Bybit"
    ],
-   "mcap": 5130032,
-   "name": "Mind Network",
+   "mcap": 21215872,
+   "name": "Momentum",
    "pool": {
-    "chain": "bsc",
-    "pair": "0xe4Af4797AFbf733591B6e0C4EA3566Ad3979CA94",
-    "total_liq": 721530.2400000001,
-    "url": "https://dexscreener.com/bsc/0xe4af4797afbf733591b6e0c4ea3566ad3979ca94",
-    "vol24": 237299.52
+    "chain": "sui",
+    "pair": "0xc7993ebf7a1e629a942f69e9b3a8dccc3a96db0df3991812578815a0dda08a91",
+    "total_liq": 87889.14,
+    "url": "https://dexscreener.com/sui/0xc7993ebf7a1e629a942f69e9b3a8dccc3a96db0df3991812578815a0dda08a91",
+    "vol24": 39798.02
    },
-   "price": 0.02060254,
-   "rs7": 44.7021,
-   "symbol": "FHE",
-   "volume": 7165892
+   "price": 0.103951,
+   "rs7": 10.388099999999998,
+   "symbol": "MMT",
+   "volume": 9369696
   },
   {
-   "fdv_ratio": 0.999969202151254,
+   "fdv_ratio": 1.0,
    "float_pct": null,
    "id": "nvidia-robinhood-tokenized-stock",
    "kinds": [
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 18540256,
+   "mcap": 18582987,
    "name": "NVIDIA \u2022 Robinhood Token",
    "pool": null,
-   "price": 128.79,
-   "rs7": 4.194200000000002,
+   "price": 129.0,
+   "rs7": 2.5772999999999975,
    "symbol": "NVDA",
-   "volume": 16837901
+   "volume": 17559420
   },
   {
    "fdv_ratio": 1.0,
@@ -49,13 +51,13 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 14180630,
+   "mcap": 14162916,
    "name": "SpaceX \u2022 Robinhood Token",
    "pool": null,
-   "price": 133.08,
-   "rs7": 18.8747,
+   "price": 132.23,
+   "rs7": 16.158099999999997,
    "symbol": "SPCX",
-   "volume": 10268063
+   "volume": 11229472
   },
   {
    "fdv_ratio": 1.0,
@@ -65,36 +67,13 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 7839531,
+   "mcap": 7863102,
    "name": "Alphabet Class A \u2022 Robinhood Token",
    "pool": null,
-   "price": 282.18,
-   "rs7": 16.340000000000003,
+   "price": 283.04,
+   "rs7": 13.883799999999997,
    "symbol": "GOOGL",
-   "volume": 2729102
-  },
-  {
-   "fdv_ratio": 1.059323141780112,
-   "float_pct": 83.08836975017549,
-   "id": "dot",
-   "kinds": [
-    "near_squeeze",
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 2225961,
-   "name": "Dot",
-   "pool": {
-    "chain": "base",
-    "pair": "0x5f547579519beaa158cddd3543604029165f66e86a00c373d0ee90c38784921b",
-    "total_liq": 207601.97,
-    "url": "https://dexscreener.com/base/0x5f547579519beaa158cddd3543604029165f66e86a00c373d0ee90c38784921b",
-    "vol24": 84210.44
-   },
-   "price": 0.00267903,
-   "rs7": -11.950099999999999,
-   "symbol": "DOT",
-   "volume": 77983
+   "volume": 2756700
   },
   {
    "fdv_ratio": 1.0,
@@ -104,13 +83,35 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 8823386,
+   "mcap": 8886561,
    "name": "Invesco QQQ \u2022 Robinhood Token",
    "pool": null,
-   "price": 643.08,
-   "rs7": 17.4129,
+   "price": 643.71,
+   "rs7": 15.490999999999998,
    "symbol": "QQQ",
-   "volume": 2267050
+   "volume": 2391593
+  },
+  {
+   "fdv_ratio": 1.0593233859603548,
+   "float_pct": 83.08836975017549,
+   "id": "dot",
+   "kinds": [
+    "near_squeeze"
+   ],
+   "listed": [],
+   "mcap": 2394334,
+   "name": "Dot",
+   "pool": {
+    "chain": "base",
+    "pair": "0x5f547579519beaa158cddd3543604029165f66e86a00c373d0ee90c38784921b",
+    "total_liq": 218408.92,
+    "url": "https://dexscreener.com/base/0x5f547579519beaa158cddd3543604029165f66e86a00c373d0ee90c38784921b",
+    "vol24": 68516.14
+   },
+   "price": 0.00288167,
+   "rs7": -5.835500000000003,
+   "symbol": "DOT",
+   "volume": 70726
   },
   {
    "fdv_ratio": 1.0,
@@ -120,13 +121,13 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 7842364,
+   "mcap": 8081387,
    "name": "Circle Internet Group \u2022 Robinhood Token",
    "pool": null,
-   "price": 46.21,
-   "rs7": 15.177900000000001,
+   "price": 47.63,
+   "rs7": 16.7821,
    "symbol": "CRCL",
-   "volume": 1183925
+   "volume": 1180386
   },
   {
    "fdv_ratio": 1.0,
@@ -136,19 +137,19 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 2472651,
+   "mcap": 2473176,
    "name": "8-Bit Coin",
    "pool": {
     "chain": "solana",
     "pair": "FSCVpp5fgMHXa3to8WvWWREDVvM8NcgKJuSRdQmouXQP",
-    "total_liq": 14464.39,
+    "total_liq": 14466.16,
     "url": "https://dexscreener.com/solana/fscvpp5fgmhxa3to8wvwwredvvm8ncgkjusrdqmouxqp",
-    "vol24": 314.25
+    "vol24": 423.94
    },
    "price": 2.473e-05,
-   "rs7": 20.689500000000002,
+   "rs7": 18.5387,
    "symbol": "COIN",
-   "volume": 62476
+   "volume": 50436
   },
   {
    "fdv_ratio": 1.0,
@@ -158,13 +159,13 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 18737112,
+   "mcap": 18776140,
    "name": "SPDR S&P 500 ETF Trust \u2022 Robinhood Token",
    "pool": null,
-   "price": 720.37,
-   "rs7": 18.428,
+   "price": 720.8,
+   "rs7": 16.1783,
    "symbol": "SPY",
-   "volume": 16492930
+   "volume": 16894542
   },
   {
    "fdv_ratio": 1.0,
@@ -174,44 +175,44 @@
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 123655197,
+   "mcap": 125404426,
    "name": "Binance-Peg Dogecoin",
    "pool": {
     "chain": "bsc",
     "pair": "0x353d328eFbEf48b79a570cBc2fdE20F40e9f2063",
-    "total_liq": 164212.8,
+    "total_liq": 167478.6,
     "url": "https://dexscreener.com/bsc/0x353d328efbef48b79a570cbc2fde20f40e9f2063",
-    "vol24": 256031.74
+    "vol24": 246270.44
    },
-   "price": 0.04822746,
-   "rs7": 2.809100000000001,
+   "price": 0.04890968,
+   "rs7": 1.1490999999999971,
    "symbol": "DOGE",
-   "volume": 367915
+   "volume": 356121
   },
   {
-   "fdv_ratio": 4.784689335633054,
+   "fdv_ratio": 4.784689313789217,
    "float_pct": null,
    "id": "everlyn",
    "kinds": [
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 4230659,
+   "mcap": 4175306,
    "name": "Everlyn",
    "pool": {
     "chain": "bsc",
     "pair": "0x302642976506D247c7017B85DdC89E3956F96bA1",
-    "total_liq": 34402.58,
+    "total_liq": 40503.64,
     "url": "https://dexscreener.com/bsc/0x302642976506d247c7017b85ddc89e3956f96ba1",
-    "vol24": 271080.22
+    "vol24": 201630.35
    },
-   "price": 0.02024239,
-   "rs7": 14.9539,
+   "price": 0.01997754,
+   "rs7": 11.9561,
    "symbol": "LYN",
-   "volume": 1077488
+   "volume": 840779
   },
   {
-   "fdv_ratio": 8.747962857374539,
+   "fdv_ratio": 8.747962949106078,
    "float_pct": 11.4312328,
    "id": "grvt",
    "kinds": [
@@ -224,22 +225,22 @@
     "OKX",
     "Bybit"
    ],
-   "mcap": 14071057,
+   "mcap": 14072427,
    "name": "GRVT Token",
    "pool": {
     "chain": "bsc",
     "pair": "0x7f835B82F788c1830df1D9Fde43B8Ff724720344",
-    "total_liq": 35801.66,
+    "total_liq": 36369.29,
     "url": "https://dexscreener.com/bsc/0x7f835b82f788c1830df1d9fde43b8ff724720344",
-    "vol24": 75790.39
+    "vol24": 65697.56
    },
-   "price": 0.123093,
-   "rs7": 32.8237,
+   "price": 0.123105,
+   "rs7": 29.5356,
    "symbol": "GRVT",
-   "volume": 8416291
+   "volume": 4684847
   },
   {
-   "fdv_ratio": 4.386686362078277,
+   "fdv_ratio": 4.386686465392381,
    "float_pct": 22.79625,
    "id": "akedo",
    "kinds": [
@@ -248,22 +249,22 @@
    "listed": [
     "Kraken"
    ],
-   "mcap": 12165270,
+   "mcap": 12540201,
    "name": "Akedo",
    "pool": {
     "chain": "bsc",
     "pair": "0x4D3bF29Ba30f8Bfe4624e7678709afA195689c5D",
-    "total_liq": 243909.68,
+    "total_liq": 251618.93,
     "url": "https://dexscreener.com/bsc/0x4d3bf29ba30f8bfe4624e7678709afa195689c5d",
-    "vol24": 713811.81
+    "vol24": 657343.44
    },
-   "price": 0.00053365,
-   "rs7": -19.4007,
+   "price": 0.0005501,
+   "rs7": -18.0798,
    "symbol": "AKE",
-   "volume": 10813259
+   "volume": 10641337
   },
   {
-   "fdv_ratio": 4.184100347890976,
+   "fdv_ratio": 4.184100570135168,
    "float_pct": 23.9,
    "id": "unifai-network",
    "kinds": [
@@ -272,22 +273,22 @@
    "listed": [
     "Kraken"
    ],
-   "mcap": 6882616,
+   "mcap": 6976942,
    "name": "UnifAI Network",
    "pool": {
     "chain": "bsc",
     "pair": "0x82ED13117144344B39e5ec74d614D54465897a24",
-    "total_liq": 1781.66,
+    "total_liq": 1800.98,
     "url": "https://dexscreener.com/bsc/0x82ed13117144344b39e5ec74d614d54465897a24",
-    "vol24": 483.38
+    "vol24": 452.8
    },
-   "price": 0.02879756,
-   "rs7": 18.6426,
+   "price": 0.02919223,
+   "rs7": 19.807699999999997,
    "symbol": "UAI",
-   "volume": 1868371
+   "volume": 1610228
   },
   {
-   "fdv_ratio": 4.878048812271728,
+   "fdv_ratio": 4.8780487495190705,
    "float_pct": 20.5,
    "id": "fight-2",
    "kinds": [
@@ -299,49 +300,22 @@
     "Bybit",
     "Kraken"
    ],
-   "mcap": 51414243,
+   "mcap": 51980041,
    "name": "FIGHT",
    "pool": {
     "chain": "solana",
     "pair": "6XAex22fAkvjenHg89jHzrcMKZdCU1nZJjdr25jsUaaa",
-    "total_liq": 129324.98000000001,
+    "total_liq": 129455.36,
     "url": "https://dexscreener.com/solana/6xaex22fakvjenhg89jhzrcmkzdcu1nzjjdr25jsuaaa",
-    "vol24": 306453.97000000003
+    "vol24": 342908.33999999997
    },
-   "price": 0.02508012,
-   "rs7": 21.901400000000002,
+   "price": 0.02535612,
+   "rs7": 13.534299999999998,
    "symbol": "FIGHT",
-   "volume": 27922845
+   "volume": 33717980
   },
   {
-   "fdv_ratio": 2.486348571539653,
-   "float_pct": 40.21962262752884,
-   "id": "openeden",
-   "kinds": [
-    "near_squeeze",
-    "gap",
-    "breakout"
-   ],
-   "listed": [
-    "Binance",
-    "Upbit"
-   ],
-   "mcap": 38581750,
-   "name": "OpenEden",
-   "pool": {
-    "chain": "bsc",
-    "pair": "0x64fa53217bde4179f54C9706dE431b73814e92db",
-    "total_liq": 80164.87,
-    "url": "https://dexscreener.com/bsc/0x64fa53217bde4179f54c9706de431b73814e92db",
-    "vol24": 320918.5
-   },
-   "price": 0.095928,
-   "rs7": 134.642,
-   "symbol": "EDEN",
-   "volume": 179561194
-  },
-  {
-   "fdv_ratio": 5.566446142713992,
+   "fdv_ratio": 5.566446192000146,
    "float_pct": null,
    "id": "intuition",
    "kinds": [
@@ -352,66 +326,97 @@
     "Upbit",
     "Kraken"
    ],
-   "mcap": 12726811,
+   "mcap": 13991479,
    "name": "Intuition",
    "pool": {
     "chain": "base",
     "pair": "0xcea7C6bF9D7fd0443896C9e09d37c8e5cff991fF",
-    "total_liq": 121874.35,
+    "total_liq": 128323.54,
     "url": "https://dexscreener.com/base/0xcea7c6bf9d7fd0443896c9e09d37c8e5cff991ff",
-    "vol24": 46270.28
+    "vol24": 69810.02
    },
-   "price": 0.070843,
-   "rs7": 48.1379,
+   "price": 0.077883,
+   "rs7": 65.60300000000001,
    "symbol": "TRUST",
-   "volume": 28450526
+   "volume": 39855859
   },
   {
-   "fdv_ratio": 5.4644808306616035,
+   "fdv_ratio": 2.4863056142744235,
+   "float_pct": 40.22031704783884,
+   "id": "openeden",
+   "kinds": [
+    "near_squeeze",
+    "breakout"
+   ],
+   "listed": [
+    "Binance",
+    "Upbit",
+    "Bithumb"
+   ],
+   "mcap": 55684827,
+   "name": "OpenEden",
+   "pool": {
+    "chain": "bsc",
+    "pair": "0x64fa53217bde4179f54C9706dE431b73814e92db",
+    "total_liq": 107498.31,
+    "url": "https://dexscreener.com/bsc/0x64fa53217bde4179f54c9706de431b73814e92db",
+    "vol24": 391108.23
+   },
+   "price": 0.138449,
+   "rs7": 222.6449,
+   "symbol": "EDEN",
+   "volume": 259622323
+  },
+  {
+   "fdv_ratio": 4.01606433690687,
+   "float_pct": 24.9,
+   "id": "mind-network",
+   "kinds": [
+    "near_squeeze"
+   ],
+   "listed": [
+    "Bithumb",
+    "Bybit",
+    "Kraken"
+   ],
+   "mcap": 4977423,
+   "name": "Mind Network",
+   "pool": {
+    "chain": "bsc",
+    "pair": "0xe4Af4797AFbf733591B6e0C4EA3566Ad3979CA94",
+    "total_liq": 715475.3300000001,
+    "url": "https://dexscreener.com/bsc/0xe4af4797afbf733591b6e0c4ea3566ad3979ca94",
+    "vol24": 134882.05
+   },
+   "price": 0.01998965,
+   "rs7": 36.0364,
+   "symbol": "FHE",
+   "volume": 4823258
+  },
+  {
+   "fdv_ratio": 5.464480915457855,
    "float_pct": 18.3,
    "id": "aria-ai",
    "kinds": [
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 38553365,
+   "mcap": 37456230,
    "name": "Aria.AI",
    "pool": {
     "chain": "bsc",
     "pair": "0xA5DbEaf16Fc031eae92175974F8d0A439bE4aD17",
-    "total_liq": 960986.26,
+    "total_liq": 951076.64,
     "url": "https://dexscreener.com/bsc/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-    "vol24": 3360723.89
+    "vol24": 2787687.9
    },
-   "price": 0.210674,
-   "rs7": 23.249000000000002,
+   "price": 0.204679,
+   "rs7": 4.950899999999999,
    "symbol": "ARIA",
-   "volume": 4915276
+   "volume": 3792533
   },
   {
-   "fdv_ratio": 1.0,
-   "float_pct": 60.59543368885533,
-   "id": "koma-inu",
-   "kinds": [
-    "near_squeeze"
-   ],
-   "listed": [],
-   "mcap": 5592232,
-   "name": "Koma Inu",
-   "pool": {
-    "chain": "bsc",
-    "pair": "0x0eC12dB33551AFBa853b691B4EDf49196eA0e99A",
-    "total_liq": 1399921.55,
-    "url": "https://dexscreener.com/bsc/0x0ec12db33551afba853b691b4edf49196ea0e99a",
-    "vol24": 149727.28
-   },
-   "price": 0.0092288,
-   "rs7": -5.4986999999999995,
-   "symbol": "KOMA",
-   "volume": 1356788
-  },
-  {
-   "fdv_ratio": 5.55555542796988,
+   "fdv_ratio": 5.55555544198472,
    "float_pct": 18.0,
    "id": "trusta-ai",
    "kinds": [
@@ -420,68 +425,44 @@
    "listed": [
     "Bybit"
    ],
-   "mcap": 15675741,
+   "mcap": 15653471,
    "name": "Trusta AI",
    "pool": {
     "chain": "bsc",
     "pair": "0xFA7421F1ed6AD1548316a847e8437af7219A8F18",
-    "total_liq": 296097.82,
+    "total_liq": 295855.27,
     "url": "https://dexscreener.com/bsc/0xfa7421f1ed6ad1548316a847e8437af7219a8f18",
-    "vol24": 253724.86
+    "vol24": 246697.55
    },
-   "price": 0.087087,
-   "rs7": 4.711300000000001,
+   "price": 0.086964,
+   "rs7": 1.8249999999999993,
    "symbol": "TA",
-   "volume": 726507
+   "volume": 730941
   },
   {
-   "fdv_ratio": 4.7619048273787605,
+   "fdv_ratio": 4.761904702541664,
    "float_pct": 21.0,
    "id": "power-protocol",
    "kinds": [
     "near_squeeze"
    ],
    "listed": [],
-   "mcap": 18909724,
+   "mcap": 17647648,
    "name": "Power Protocol",
    "pool": {
     "chain": "ethereum",
     "pair": "0x7418de766caaf03f971958d42d227509f1ffdbd0049f26bb697f209a31e6fe29",
-    "total_liq": 24765.030000000002,
+    "total_liq": 25405.199999999997,
     "url": "https://dexscreener.com/ethereum/0x7418de766caaf03f971958d42d227509f1ffdbd0049f26bb697f209a31e6fe29",
-    "vol24": 173679.22
+    "vol24": 143196.71
    },
-   "price": 0.090046,
-   "rs7": 72.8571,
+   "price": 0.084036,
+   "rs7": 54.3988,
    "symbol": "POWER",
-   "volume": 16411071
+   "volume": 12729737
   },
   {
-   "fdv_ratio": 8.143322072564384,
-   "float_pct": 12.280000000000001,
-   "id": "bluwhale",
-   "kinds": [
-    "near_squeeze"
-   ],
-   "listed": [
-    "Kraken"
-   ],
-   "mcap": 6999522,
-   "name": "Bluwhale",
-   "pool": {
-    "chain": "bsc",
-    "pair": "0xBA20Fe9506a904A30EBB8B7C348f4969F5A5Ea07",
-    "total_liq": 368150.03,
-    "url": "https://dexscreener.com/bsc/0xba20fe9506a904a30ebb8b7c348f4969f5a5ea07",
-    "vol24": 597462.61
-   },
-   "price": 0.00569994,
-   "rs7": 4.456500000000002,
-   "symbol": "BLUAI",
-   "volume": 2472250
-  },
-  {
-   "fdv_ratio": 5.429842367508534,
+   "fdv_ratio": 5.4298423569004255,
    "float_pct": 18.41666667,
    "id": "bless-2",
    "kinds": [
@@ -492,22 +473,22 @@
     "Bithumb",
     "Kraken"
    ],
-   "mcap": 27721125,
+   "mcap": 31490817,
    "name": "Bless",
    "pool": {
     "chain": "bsc",
     "pair": "0x49986efbeEdEa3Ab962CA95caF86919860ECc9DB",
-    "total_liq": 251934.41999999998,
+    "total_liq": 268642.35,
     "url": "https://dexscreener.com/bsc/0x49986efbeedea3ab962ca95caf86919860ecc9db",
-    "vol24": 2551322.63
+    "vol24": 1912706.2899999998
    },
-   "price": 0.01505219,
-   "rs7": 20.104200000000002,
+   "price": 0.01709909,
+   "rs7": 14.993899999999998,
    "symbol": "BLESS",
-   "volume": 6891776
+   "volume": 6336967
   },
   {
-   "fdv_ratio": 3.8226300322760993,
+   "fdv_ratio": 3.8226299417930627,
    "float_pct": 26.16,
    "id": "bitlayer-bitvm",
    "kinds": [
@@ -516,50 +497,23 @@
    "listed": [
     "Kraken"
    ],
-   "mcap": 11919656,
+   "mcap": 12287367,
    "name": "Bitlayer",
    "pool": {
     "chain": "bsc",
     "pair": "0x787ABD73593Bed588852163402d191C302c7f8b6",
-    "total_liq": 539766.41,
+    "total_liq": 547438.9700000001,
     "url": "https://dexscreener.com/bsc/0x787abd73593bed588852163402d191c302c7f8b6",
-    "vol24": 688224.27
+    "vol24": 571171.18
    },
-   "price": 0.04556443,
-   "rs7": 20.863000000000003,
+   "price": 0.04697006,
+   "rs7": 23.1866,
    "symbol": "BTR",
-   "volume": 1446675
+   "volume": 1153483
   },
   {
-   "fdv_ratio": 4.899668822997659,
-   "float_pct": 20.4095424,
-   "id": "momentum-3",
-   "kinds": [
-    "near_squeeze"
-   ],
-   "listed": [
-    "Binance",
-    "Upbit",
-    "OKX",
-    "Bybit"
-   ],
-   "mcap": 21242719,
-   "name": "Momentum",
-   "pool": {
-    "chain": "sui",
-    "pair": "0xc7993ebf7a1e629a942f69e9b3a8dccc3a96db0df3991812578815a0dda08a91",
-    "total_liq": 85291.12999999999,
-    "url": "https://dexscreener.com/sui/0xc7993ebf7a1e629a942f69e9b3a8dccc3a96db0df3991812578815a0dda08a91",
-    "vol24": 34255.439999999995
-   },
-   "price": 0.104082,
-   "rs7": 8.150000000000002,
-   "symbol": "MMT",
-   "volume": 9411126
-  },
-  {
-   "fdv_ratio": 4.528234106017163,
-   "float_pct": 22.0836638762497,
+   "fdv_ratio": 4.528008579700298,
+   "float_pct": 22.0847638925315,
    "id": "initia",
    "kinds": [
     "near_squeeze"
@@ -570,17 +524,69 @@
     "Bybit",
     "Kraken"
    ],
-   "mcap": 32060073,
+   "mcap": 33603971,
    "name": "Initia",
    "pool": null,
-   "price": 0.145176,
-   "rs7": 68.2937,
+   "price": 0.152159,
+   "rs7": 69.881,
    "symbol": "INIT",
-   "volume": 63793121
+   "volume": 61629227
+  },
+  {
+   "fdv_ratio": 2.4224479791831737,
+   "float_pct": 41.280556000000004,
+   "id": "river",
+   "kinds": [
+    "near_squeeze",
+    "gap"
+   ],
+   "listed": [
+    "Kraken"
+   ],
+   "mcap": 26942051,
+   "name": "River",
+   "pool": {
+    "chain": "ethereum",
+    "pair": "0x1ef948fde266e737e6ED3B371C70ecd9ba9a59AC",
+    "total_liq": 29733.15,
+    "url": "https://dexscreener.com/ethereum/0x1ef948fde266e737e6ed3b371c70ecd9ba9a59ac",
+    "vol24": 52191.72
+   },
+   "price": 0.652657,
+   "rs7": 13.702899999999998,
+   "symbol": "RIVER",
+   "volume": 18079901
+  },
+  {
+   "fdv_ratio": 3.801732906060427,
+   "float_pct": 26.303793047853624,
+   "id": "sapien-2",
+   "kinds": [
+    "near_squeeze"
+   ],
+   "listed": [
+    "Binance",
+    "Coinbase",
+    "Upbit",
+    "Kraken"
+   ],
+   "mcap": 7883174,
+   "name": "Sapien",
+   "pool": {
+    "chain": "base",
+    "pair": "0x80Cc08712Aa61cE9dc7604F9cE7560A25094B862",
+    "total_liq": 585213.28,
+    "url": "https://dexscreener.com/base/0x80cc08712aa61ce9dc7604f9ce7560a25094b862",
+    "vol24": 610425.26
+   },
+   "price": 0.02996972,
+   "rs7": 4.322099999999999,
+   "symbol": "SAPIEN",
+   "volume": 13348355
   },
   {
    "fdv_ratio": 1.0,
-   "float_pct": 99.9913453676112,
+   "float_pct": 99.9913453395037,
    "id": "fartcoin",
    "kinds": [
     "gap"
@@ -589,23 +595,23 @@
     "Coinbase",
     "Kraken"
    ],
-   "mcap": 57212009,
+   "mcap": 56852530,
    "name": "Fartcoin",
    "pool": {
     "chain": "solana",
     "pair": "Bzc9NZfMqkXR6fz1DBph7BDf9BroyEf6pnzESP7v5iiw",
-    "total_liq": 3606351.28,
+    "total_liq": 3656136.34,
     "url": "https://dexscreener.com/solana/bzc9nzfmqkxr6fz1dbph7bdf9broyef6pnzesp7v5iiw",
-    "vol24": 499543.1
+    "vol24": 343097.06
    },
-   "price": 0.057217,
-   "rs7": -10.866499999999998,
+   "price": 0.056857,
+   "rs7": -14.096600000000002,
    "symbol": "FARTCOIN",
-   "volume": 8335977
+   "volume": 8458119
   },
   {
-   "fdv_ratio": 1.000000022828368,
-   "float_pct": 99.9995006733021,
+   "fdv_ratio": 1.0000000231218744,
+   "float_pct": 99.9995006732913,
    "id": "melania-meme",
    "kinds": [
     "gap"
@@ -613,22 +619,22 @@
    "listed": [
     "Kraken"
    ],
-   "mcap": 43805146,
+   "mcap": 43249089,
    "name": "Melania Meme",
    "pool": {
     "chain": "solana",
     "pair": "9DiruRpjnAnzhn6ts5HGLouHtJrT1JGsPbXNYCrFz2ad",
-    "total_liq": 6685510.55,
+    "total_liq": 6590742.23,
     "url": "https://dexscreener.com/solana/9dirurpjnanzhn6ts5hglouhtjrt1jgspbxnycrfz2ad",
-    "vol24": 3212.21
+    "vol24": 3170.44
    },
-   "price": 0.04380537,
-   "rs7": 7.6948000000000025,
+   "price": 0.04324931,
+   "rs7": 6.243099999999998,
    "symbol": "MELANIA",
-   "volume": 4294155
+   "volume": 4401271
   },
   {
-   "fdv_ratio": 3.640850413546938,
+   "fdv_ratio": 3.640850339523752,
    "float_pct": 27.466110999999998,
    "id": "ravedao",
    "kinds": [
@@ -637,22 +643,22 @@
    "listed": [
     "Coinbase"
    ],
-   "mcap": 21273885,
+   "mcap": 21886834,
    "name": "RaveDAO",
    "pool": {
     "chain": "ethereum",
     "pair": "0xca47e80bd01a1f5bcc8cf709d48a5399d533447e03d56f488498dc83c35b5831",
-    "total_liq": 68376.55,
+    "total_liq": 69768.83,
     "url": "https://dexscreener.com/ethereum/0xca47e80bd01a1f5bcc8cf709d48a5399d533447e03d56f488498dc83c35b5831",
-    "vol24": 7852.679999999999
+    "vol24": 7449.45
    },
-   "price": 0.077455,
-   "rs7": -13.0608,
+   "price": 0.079687,
+   "rs7": -15.1552,
    "symbol": "RAVE",
-   "volume": 1357540
+   "volume": 1313480
   },
   {
-   "fdv_ratio": 1.1979534961980913,
+   "fdv_ratio": 1.1979535011367066,
    "float_pct": 83.47569442857143,
    "id": "zetachain",
    "kinds": [
@@ -666,43 +672,72 @@
     "Bybit",
     "Kraken"
    ],
-   "mcap": 132010798,
+   "mcap": 66739739,
    "name": "ZetaChain",
    "pool": {
     "chain": "ethereum",
     "pair": "0x011a8d01db299bd16b64e2a26c295566259b61d613c4253f317ab2fad88e1b0a",
-    "total_liq": 27097.25,
+    "total_liq": 18894.24,
     "url": "https://dexscreener.com/ethereum/0x011a8d01db299bd16b64e2a26c295566259b61d613c4253f317ab2fad88e1b0a",
-    "vol24": 324398.35
+    "vol24": 322757.77
    },
-   "price": 0.075306,
-   "rs7": 187.773,
+   "price": 0.03807195,
+   "rs7": 63.578399999999995,
    "symbol": "ZETA",
-   "volume": 264180474
+   "volume": 100991816
   },
   {
-   "fdv_ratio": 2.4224480145831557,
-   "float_pct": 41.280556000000004,
-   "id": "river",
+   "fdv_ratio": 1.1742914532610162,
+   "float_pct": 85.15773444443836,
+   "id": "fetch-ai",
    "kinds": [
     "gap"
    ],
    "listed": [
+    "Binance",
+    "Coinbase",
+    "OKX",
+    "Bybit",
     "Kraken"
    ],
-   "mcap": 24692598,
-   "name": "River",
+   "mcap": 188595639,
+   "name": "Artificial Superintelligence Alliance",
    "pool": {
     "chain": "ethereum",
-    "pair": "0x1ef948fde266e737e6ED3B371C70ecd9ba9a59AC",
-    "total_liq": 27871.66,
-    "url": "https://dexscreener.com/ethereum/0x1ef948fde266e737e6ed3b371c70ecd9ba9a59ac",
-    "vol24": 59127.310000000005
+    "pair": "0x3d8ae8c4fc122cb1d9c905b859680075100839e1853ff13d6351e4d9f5bf9528",
+    "total_liq": 755902.87,
+    "url": "https://dexscreener.com/ethereum/0x3d8ae8c4fc122cb1d9c905b859680075100839e1853ff13d6351e4d9f5bf9528",
+    "vol24": 150060.62
    },
-   "price": 0.598165,
-   "rs7": 1.5106000000000002,
-   "symbol": "RIVER",
-   "volume": 20133757
+   "price": 0.08159,
+   "rs7": -13.571400000000004,
+   "symbol": "FET",
+   "volume": 94782714
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 94.4136855,
+   "id": "iotex",
+   "kinds": [
+    "gap"
+   ],
+   "listed": [
+    "Binance",
+    "Upbit"
+   ],
+   "mcap": 42179695,
+   "name": "IoTeX",
+   "pool": {
+    "chain": "ethereum",
+    "pair": "0x489cEbE6Cd5DC5dcB7047A1F0D4F358a5d2fB295",
+    "total_liq": 16537.66,
+    "url": "https://dexscreener.com/ethereum/0x489cebe6cd5dc5dcb7047a1f0d4f358a5d2fb295",
+    "vol24": 29828.78
+   },
+   "price": 0.00446754,
+   "rs7": 110.6625,
+   "symbol": "IOTX",
+   "volume": 26689393
   },
   {
    "fdv_ratio": 1.0,
@@ -714,22 +749,22 @@
    "listed": [
     "Bybit"
    ],
-   "mcap": 49473687,
+   "mcap": 53145973,
    "name": "Comedian",
    "pool": {
     "chain": "solana",
     "pair": "DmAsjXoceoL5vTKZbYpTpXPo7MKm16FMfNMm3PJFiUha",
-    "total_liq": 1889729.04,
+    "total_liq": 1988811.99,
     "url": "https://dexscreener.com/solana/dmasjxoceol5vtkzbyptpxpo7mkm16fmfnmm3pjfiuha",
-    "vol24": 2549019.43
+    "vol24": 2882694.42
    },
-   "price": 0.04947557,
-   "rs7": 15.3168,
+   "price": 0.053148,
+   "rs7": 17.478299999999997,
    "symbol": "BAN",
-   "volume": 10578256
+   "volume": 12443990
   },
   {
-   "fdv_ratio": 1.9520447733874757,
+   "fdv_ratio": 1.9520447823508211,
    "float_pct": 51.228333197,
    "id": "quack-ai",
    "kinds": [
@@ -738,22 +773,22 @@
    "listed": [
     "Kraken"
    ],
-   "mcap": 131971788,
+   "mcap": 129608024,
    "name": "Quack AI",
    "pool": {
     "chain": "bsc",
     "pair": "0x8Bafe0bdD3eB9ae0539f5B32e771C1a72A189b7f",
-    "total_liq": 1055992.74,
+    "total_liq": 1050301.96,
     "url": "https://dexscreener.com/bsc/0x8bafe0bdd3eb9ae0539f5b32e771c1a72a189b7f",
-    "vol24": 3184718.0
+    "vol24": 3561691.1500000004
    },
-   "price": 0.02576148,
-   "rs7": 27.435000000000002,
+   "price": 0.02530007,
+   "rs7": 26.6211,
    "symbol": "Q",
-   "volume": 6880996
+   "volume": 7410289
   },
   {
-   "fdv_ratio": 1.0543348948319022,
+   "fdv_ratio": 1.0543349334964807,
    "float_pct": 93.08834529676359,
    "id": "renzo",
    "kinds": [
@@ -765,19 +800,19 @@
     "Coinbase",
     "Kraken"
    ],
-   "mcap": 23138243,
+   "mcap": 23314706,
    "name": "Renzo",
    "pool": {
     "chain": "ethereum",
     "pair": "0xe7e64a776c0c57da08b21758e556a6704857c0a6f566f60f583ffe261b13baef",
-    "total_liq": 121087.43,
+    "total_liq": 122457.37,
     "url": "https://dexscreener.com/ethereum/0xe7e64a776c0c57da08b21758e556a6704857c0a6f566f60f583ffe261b13baef",
-    "vol24": 11754.619999999999
+    "vol24": 10553.640000000001
    },
-   "price": 0.00248562,
-   "rs7": 10.978500000000002,
+   "price": 0.00250458,
+   "rs7": 11.879499999999998,
    "symbol": "REZ",
-   "volume": 6352286
+   "volume": 5670637
   },
   {
    "fdv_ratio": 1.0,
@@ -790,19 +825,19 @@
     "Bybit",
     "Kraken"
    ],
-   "mcap": 23087837,
+   "mcap": 23032022,
    "name": "Zerebro",
    "pool": {
     "chain": "solana",
     "pair": "3sjNoCnkkhWPVXYGDtem8rCciHSGc9jSFZuUAzKbvRVp",
-    "total_liq": 2060336.4,
+    "total_liq": 2090624.4,
     "url": "https://dexscreener.com/solana/3sjnocnkkhwpvxygdtem8rccihsgc9jsfzuuazkbvrvp",
-    "vol24": 246368.96
+    "vol24": 192021.59
    },
-   "price": 0.0230891,
-   "rs7": 30.8033,
+   "price": 0.02303328,
+   "rs7": 28.444599999999998,
    "symbol": "ZEREBRO",
-   "volume": 4984291
+   "volume": 5132061
   },
   {
    "fdv_ratio": 1.0,
@@ -816,90 +851,22 @@
     "Bybit",
     "Kraken"
    ],
-   "mcap": 24473097,
+   "mcap": 24260683,
    "name": "Popcat",
    "pool": {
     "chain": "solana",
     "pair": "FRhB8L7Y9Qq41qZXYLtC2nw8An1RJfLLxRF2x9RwLLMo",
-    "total_liq": 2006532.89,
+    "total_liq": 2021289.09,
     "url": "https://dexscreener.com/solana/frhb8l7y9qq41qzxyltc2nw8an1rjfllxrf2x9rwllmo",
-    "vol24": 190916.11
+    "vol24": 176236.5
    },
-   "price": 0.02497309,
-   "rs7": 10.476300000000002,
+   "price": 0.02475634,
+   "rs7": 7.188599999999997,
    "symbol": "POPCAT",
-   "volume": 4714377
+   "volume": 4517572
   },
   {
-   "fdv_ratio": 1.0,
-   "float_pct": 98.73632421437645,
-   "id": "cash-cat",
-   "kinds": [
-    "gap"
-   ],
-   "listed": [
-    "Upbit",
-    "Bithumb"
-   ],
-   "mcap": 44235413,
-   "name": "Cash Cat",
-   "pool": null,
-   "price": 0.04480156,
-   "rs7": 3.895000000000003,
-   "symbol": "CASHCAT",
-   "volume": 4493818
-  },
-  {
-   "fdv_ratio": 3.3707865083810784,
-   "float_pct": 29.666666600000003,
-   "id": "bedrock-token",
-   "kinds": [
-    "gap"
-   ],
-   "listed": [
-    "Bybit"
-   ],
-   "mcap": 79566730,
-   "name": "Bedrock",
-   "pool": {
-    "chain": "bsc",
-    "pair": "0xF95F84e2baD9C234f93dd66614b82F9A854b452e",
-    "total_liq": 4782.79,
-    "url": "https://dexscreener.com/bsc/0xf95f84e2bad9c234f93dd66614b82f9a854b452e",
-    "vol24": 4475.639999999999
-   },
-   "price": 0.268202,
-   "rs7": -4.243099999999998,
-   "symbol": "BR",
-   "volume": 3329205
-  },
-  {
-   "fdv_ratio": 3.0753897593555037,
-   "float_pct": 32.51620342677957,
-   "id": "spacecoin-2",
-   "kinds": [
-    "gap"
-   ],
-   "listed": [
-    "OKX",
-    "Kraken"
-   ],
-   "mcap": 36039802,
-   "name": "Spacecoin",
-   "pool": {
-    "chain": "ethereum",
-    "pair": "0xbc2507bdd4f95361217220d1789325676bc342af2642d17180c9a660b5eb7a88",
-    "total_liq": 23057.5,
-    "url": "https://dexscreener.com/ethereum/0xbc2507bdd4f95361217220d1789325676bc342af2642d17180c9a660b5eb7a88",
-    "vol24": 3177.17
-   },
-   "price": 0.00527793,
-   "rs7": 8.939000000000002,
-   "symbol": "SPACE",
-   "volume": 3003760
-  },
-  {
-   "fdv_ratio": 1.1107035567082848,
+   "fdv_ratio": 1.110703539936675,
    "float_pct": 89.78119310318023,
    "id": "amp-token",
    "kinds": [
@@ -909,92 +876,92 @@
     "Binance",
     "Coinbase"
    ],
-   "mcap": 41726672,
+   "mcap": 42314627,
    "name": "Amp",
    "pool": {
     "chain": "ethereum",
     "pair": "0x08650bb9dc722C9c8C62E79C2BAfA2d3fc5B3293",
-    "total_liq": 37496.52,
+    "total_liq": 37988.68,
     "url": "https://dexscreener.com/ethereum/0x08650bb9dc722c9c8c62e79c2bafa2d3fc5b3293",
-    "vol24": 1363.86
+    "vol24": 1598.47
    },
-   "price": 0.00046476,
-   "rs7": 22.249200000000002,
+   "price": 0.00047131,
+   "rs7": 21.976499999999998,
    "symbol": "AMP",
-   "volume": 2443246
+   "volume": 2779530
   },
   {
-   "fdv_ratio": 1.0,
-   "float_pct": 99.9981708738241,
-   "id": "ai-rig-complex",
+   "fdv_ratio": 2.1103446425447205,
+   "float_pct": 47.38562474718938,
+   "id": "velvet",
    "kinds": [
     "gap"
    ],
    "listed": [
     "Kraken"
    ],
-   "mcap": 29062496,
-   "name": "AI Rig Complex",
+   "mcap": 35145893,
+   "name": "Velvet",
    "pool": {
-    "chain": "solana",
-    "pair": "J3b6dvheS2Y1cbMtVz5TCWXNegSjJDbUKxdUVDPoqmS7",
-    "total_liq": 2348873.01,
-    "url": "https://dexscreener.com/solana/j3b6dvhes2y1cbmtvz5tcwxnegsjjdbukxduvdpoqms7",
-    "vol24": 431856.36
+    "chain": "base",
+    "pair": "0x6b0F53cbD9272D8117e9535FE25371dedF39a1bE",
+    "total_liq": 1609687.49,
+    "url": "https://dexscreener.com/base/0x6b0f53cbd9272d8117e9535fe25371dedf39a1be",
+    "vol24": 425997.1
    },
-   "price": 0.02906303,
-   "rs7": 29.819100000000002,
-   "symbol": "ARC",
-   "volume": 2035704
+   "price": 0.07417,
+   "rs7": -1.7902000000000022,
+   "symbol": "VELVET",
+   "volume": 2760749
   },
   {
-   "fdv_ratio": 2.2046586765430347,
-   "float_pct": null,
-   "id": "acurast",
+   "fdv_ratio": 3.0753898319295616,
+   "float_pct": 32.51620342677957,
+   "id": "spacecoin-2",
    "kinds": [
     "gap"
    ],
    "listed": [
-    "Bithumb",
+    "OKX",
     "Kraken"
    ],
-   "mcap": 43693525,
-   "name": "Acurast",
+   "mcap": 37498147,
+   "name": "Spacecoin",
+   "pool": {
+    "chain": "ethereum",
+    "pair": "0xbc2507bdd4f95361217220d1789325676bc342af2642d17180c9a660b5eb7a88",
+    "total_liq": 23295.089999999997,
+    "url": "https://dexscreener.com/ethereum/0xbc2507bdd4f95361217220d1789325676bc342af2642d17180c9a660b5eb7a88",
+    "vol24": 3263.67
+   },
+   "price": 0.0054915,
+   "rs7": 8.073999999999998,
+   "symbol": "SPACE",
+   "volume": 2645474
+  },
+  {
+   "fdv_ratio": 3.370786515978502,
+   "float_pct": 29.666666600000003,
+   "id": "bedrock-token",
+   "kinds": [
+    "gap"
+   ],
+   "listed": [
+    "Bybit"
+   ],
+   "mcap": 77008658,
+   "name": "Bedrock",
    "pool": {
     "chain": "bsc",
-    "pair": "0xa10269161ea620b15a10a614ec955b398bc0232d73f06b9b5b03ab7ed16b0b07",
-    "total_liq": 32784.43,
-    "url": "https://dexscreener.com/bsc/0xa10269161ea620b15a10a614ec955b398bc0232d73f06b9b5b03ab7ed16b0b07",
-    "vol24": 11090.73
+    "pair": "0xF95F84e2baD9C234f93dd66614b82F9A854b452e",
+    "total_liq": 4692.25,
+    "url": "https://dexscreener.com/bsc/0xf95f84e2bad9c234f93dd66614b82f9a854b452e",
+    "vol24": 1284.68
    },
-   "price": 0.092761,
-   "rs7": 4.000400000000003,
-   "symbol": "ACU",
-   "volume": 1904082
-  },
-  {
-   "fdv_ratio": 5.263157893513641,
-   "float_pct": 19.0,
-   "id": "magma-finance",
-   "kinds": [
-    "gap"
-   ],
-   "listed": [
-    "Bithumb"
-   ],
-   "mcap": 43027746,
-   "name": "Magma Finance",
-   "pool": {
-    "chain": "sui",
-    "pair": "0xe672f3fe0c6c0bee46db41d2fd00916596a2d2384e001d4e1d4a89f98799d94a",
-    "total_liq": 1485813.06,
-    "url": "https://dexscreener.com/sui/0xe672f3fe0c6c0bee46db41d2fd00916596a2d2384e001d4e1d4a89f98799d94a",
-    "vol24": 1612200.45
-   },
-   "price": 0.226462,
-   "rs7": 11.091200000000002,
-   "symbol": "MAGMA",
-   "volume": 1887204
+   "price": 0.25958,
+   "rs7": -8.8961,
+   "symbol": "BR",
+   "volume": 2630301
   },
   {
    "fdv_ratio": 1.0,
@@ -1007,101 +974,97 @@
     "Upbit",
     "Bybit"
    ],
-   "mcap": 27546748,
+   "mcap": 27153518,
    "name": "Brett",
    "pool": {
     "chain": "base",
     "pair": "0x4e829F8A5213c42535AB84AA40BD4aDCCE9cBa02",
-    "total_liq": 683638.99,
+    "total_liq": 685500.95,
     "url": "https://dexscreener.com/base/0x4e829f8a5213c42535ab84aa40bd4adcce9cba02",
-    "vol24": 52900.009999999995
+    "vol24": 64811.79000000001
    },
-   "price": 0.00277982,
-   "rs7": 6.742600000000001,
+   "price": 0.00274014,
+   "rs7": 2.980999999999998,
    "symbol": "BRETT",
-   "volume": 1833240
+   "volume": 2080188
   },
   {
-   "fdv_ratio": 2.110344642646354,
-   "float_pct": 47.38562474718938,
-   "id": "velvet",
-   "kinds": [
-    "gap"
-   ],
-   "listed": [
-    "Kraken"
-   ],
-   "mcap": 35911023,
-   "name": "Velvet",
-   "pool": {
-    "chain": "base",
-    "pair": "0x6b0F53cbD9272D8117e9535FE25371dedF39a1bE",
-    "total_liq": 1623707.98,
-    "url": "https://dexscreener.com/base/0x6b0f53cbd9272d8117e9535fe25371dedf39a1be",
-    "vol24": 458337.68
-   },
-   "price": 0.075785,
-   "rs7": -3.5834999999999972,
-   "symbol": "VELVET",
-   "volume": 1198436
-  },
-  {
-   "fdv_ratio": 1.0000000217751517,
+   "fdv_ratio": 2.2032308520206305,
    "float_pct": null,
-   "id": "wink",
+   "id": "acurast",
    "kinds": [
     "gap"
    ],
    "listed": [
-    "Binance",
+    "Bithumb",
     "Kraken"
    ],
-   "mcap": 45923905,
-   "name": "WINkLink",
+   "mcap": 43957445,
+   "name": "Acurast",
    "pool": {
-    "chain": "tron",
-    "pair": "TC1GhhC5iGFLuuUthriuUu183P8YWPmQsK",
-    "total_liq": 2200844.47,
-    "url": "https://dexscreener.com/tron/tc1ghhc5igfluuuthriuuu183p8ywpmqsk",
-    "vol24": 2236068.02
+    "chain": "bsc",
+    "pair": "0xa10269161ea620b15a10a614ec955b398bc0232d73f06b9b5b03ab7ed16b0b07",
+    "total_liq": 32766.43,
+    "url": "https://dexscreener.com/bsc/0xa10269161ea620b15a10a614ec955b398bc0232d73f06b9b5b03ab7ed16b0b07",
+    "vol24": 11179.79
    },
-   "price": 4.958e-05,
-   "rs7": 12.840500000000002,
-   "symbol": "WIN",
-   "volume": 89336356
+   "price": 0.093258,
+   "rs7": 0.46289999999999765,
+   "symbol": "ACU",
+   "volume": 2044562
   },
   {
-   "fdv_ratio": 1.1742914566587521,
-   "float_pct": 85.15773444443836,
-   "id": "fetch-ai",
+   "fdv_ratio": 1.0,
+   "float_pct": 99.9981708738241,
+   "id": "ai-rig-complex",
    "kinds": [
     "gap"
    ],
    "listed": [
-    "Binance",
-    "Coinbase",
-    "OKX",
-    "Bybit",
     "Kraken"
    ],
-   "mcap": 185447971,
-   "name": "Artificial Superintelligence Alliance",
+   "mcap": 28578047,
+   "name": "AI Rig Complex",
    "pool": {
-    "chain": "ethereum",
-    "pair": "0x744159757caC173A7A3eCf5e97ADB10d1a725377",
-    "total_liq": 118000.12,
-    "url": "https://dexscreener.com/ethereum/0x744159757cac173a7a3ecf5e97adb10d1a725377",
-    "vol24": 149214.85
+    "chain": "solana",
+    "pair": "J3b6dvheS2Y1cbMtVz5TCWXNegSjJDbUKxdUVDPoqmS7",
+    "total_liq": 2361947.74,
+    "url": "https://dexscreener.com/solana/j3b6dvhes2y1cbmtvz5tcwxnegsjjdbukxduvdpoqms7",
+    "vol24": 332843.7
    },
-   "price": 0.080228,
-   "rs7": -12.410899999999998,
-   "symbol": "FET",
-   "volume": 68602768
+   "price": 0.02857857,
+   "rs7": 26.3388,
+   "symbol": "ARC",
+   "volume": 1949417
   },
   {
-   "fdv_ratio": 1.2205263200132155,
-   "float_pct": 70.71794560195718,
-   "id": "pudgy-penguins",
+   "fdv_ratio": 5.263157888511889,
+   "float_pct": 19.0,
+   "id": "magma-finance",
+   "kinds": [
+    "gap"
+   ],
+   "listed": [
+    "Bithumb"
+   ],
+   "mcap": 42274678,
+   "name": "Magma Finance",
+   "pool": {
+    "chain": "sui",
+    "pair": "0xe672f3fe0c6c0bee46db41d2fd00916596a2d2384e001d4e1d4a89f98799d94a",
+    "total_liq": 1475111.65,
+    "url": "https://dexscreener.com/sui/0xe672f3fe0c6c0bee46db41d2fd00916596a2d2384e001d4e1d4a89f98799d94a",
+    "vol24": 1443837.79
+   },
+   "price": 0.222498,
+   "rs7": 5.870499999999998,
+   "symbol": "MAGMA",
+   "volume": 1630205
+  },
+  {
+   "fdv_ratio": 3.2909022438173685,
+   "float_pct": 30.3868035671502,
+   "id": "official-trump",
    "kinds": [
     "gap"
    ],
@@ -1113,22 +1076,47 @@
     "Bybit",
     "Kraken"
    ],
-   "mcap": 209965985,
-   "name": "Pudgy Penguins",
+   "mcap": 223025014,
+   "name": "Official Trump",
    "pool": {
     "chain": "solana",
-    "pair": "9qKxzRejsV6Bp2zkefXWCbGvg61c3hHei7ShXJ4FythA",
-    "total_liq": 729850.7000000001,
-    "url": "https://dexscreener.com/solana/9qkxzrejsv6bp2zkefxwcbgvg61c3hhei7shxj4fytha",
-    "vol24": 29311.55
+    "pair": "Ckp1kwZqosaLU1h3zWtuaMBubyWM7LX3cxYezRVin7p2",
+    "total_liq": 98840.71,
+    "url": "https://dexscreener.com/solana/ckp1kwzqosalu1h3zwtuambubywm7lx3cxyezrvin7p2",
+    "vol24": 204138.2
    },
-   "price": 0.0033402,
-   "rs7": -3.644599999999997,
-   "symbol": "PENGU",
-   "volume": 48934167
+   "price": 0.733954,
+   "rs7": 11.022499999999997,
+   "symbol": "TRUMP",
+   "volume": 61352019
   },
   {
-   "fdv_ratio": 1.0000039980984028,
+   "fdv_ratio": 1.0,
+   "float_pct": null,
+   "id": "wink",
+   "kinds": [
+    "gap"
+   ],
+   "listed": [
+    "Binance",
+    "Kraken"
+   ],
+   "mcap": 46789802,
+   "name": "WINkLink",
+   "pool": {
+    "chain": "tron",
+    "pair": "TC1GhhC5iGFLuuUthriuUu183P8YWPmQsK",
+    "total_liq": 2224677.85,
+    "url": "https://dexscreener.com/tron/tc1ghhc5igfluuuthriuuu183p8ywpmqsk",
+    "vol24": 1520344.72
+   },
+   "price": 5.051e-05,
+   "rs7": 15.500499999999999,
+   "symbol": "WIN",
+   "volume": 51546502
+  },
+  {
+   "fdv_ratio": 1.0,
    "float_pct": null,
    "id": "semicon-bull-3x-etf-bstocks-tokenized-stock",
    "kinds": [
@@ -1137,327 +1125,180 @@
    "listed": [
     "Binance"
    ],
-   "mcap": 74785553,
+   "mcap": 75002835,
    "name": "Semicon Bull 3X ETF (bStocks Tokenized ETF)",
    "pool": {
     "chain": "bsc",
     "pair": "0x3d7D950377eca7b4Af7233716Ff17dEF00ab2045",
-    "total_liq": 210628.07,
+    "total_liq": 169565.79,
     "url": "https://dexscreener.com/bsc/0x3d7d950377eca7b4af7233716ff17def00ab2045",
-    "vol24": 451515.61
+    "vol24": 424909.13
    },
-   "price": 30.99,
-   "rs7": -5.596599999999999,
+   "price": 31.07,
+   "rs7": -6.530600000000003,
    "symbol": "SOXLB",
-   "volume": 39481025
+   "volume": 41446563
+  },
+  {
+   "fdv_ratio": 3.260691098355224,
+   "float_pct": 30.668345631999998,
+   "id": "elsa",
+   "kinds": [
+    "gap"
+   ],
+   "listed": [
+    "Coinbase",
+    "Upbit",
+    "Bybit"
+   ],
+   "mcap": 32388183,
+   "name": "HeyElsa",
+   "pool": {
+    "chain": "base",
+    "pair": "0x83f3ACa29Bc79B048B99C56013475570acc97ccF",
+    "total_liq": 636267.29,
+    "url": "https://dexscreener.com/base/0x83f3aca29bc79b048b99c56013475570acc97ccf",
+    "vol24": 2581706.32
+   },
+   "price": 0.105608,
+   "rs7": 19.658199999999997,
+   "symbol": "ELSA",
+   "volume": 28304784
   },
   {
    "fdv_ratio": 1.0,
-   "float_pct": 99.50966178442985,
-   "id": "deapcoin",
+   "float_pct": 99.9798155,
+   "id": "harrypotterobamasonic10in",
+   "kinds": [
+    "breakout"
+   ],
+   "listed": [
+    "Kraken"
+   ],
+   "mcap": 8130202,
+   "name": "HarryPotterObamaSonic10Inu (ETH)",
+   "pool": {
+    "chain": "ethereum",
+    "pair": "0x25392D7129040710f152174Af5019004a6F9b18d",
+    "total_liq": 630979.0599999999,
+    "url": "https://dexscreener.com/ethereum/0x25392d7129040710f152174af5019004a6f9b18d",
+    "vol24": 47654.86
+   },
+   "price": 0.00813184,
+   "rs7": 0.6454999999999984,
+   "symbol": "BITCOIN",
+   "volume": 291685
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 17.603322911716734,
+   "id": "ore",
+   "kinds": [
+    "breakout",
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 41413605,
+   "name": "ORE",
+   "pool": {
+    "chain": "solana",
+    "pair": "3Mt1bpU3fnSXyPEm66HKKXyQTpLWrwYziPLqwTqK4ZT7",
+    "total_liq": 210378.18,
+    "url": "https://dexscreener.com/solana/3mt1bpu3fnsxypem66hkkxyqtplwrwyziplqwtqk4zt7",
+    "vol24": 303333.7
+   },
+   "price": 78.42,
+   "rs7": 20.9335,
+   "symbol": "ORE",
+   "volume": 544989
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 100.0,
+   "id": "milady-meme-coin",
    "kinds": [
     "prelisting"
    ],
    "listed": [],
-   "mcap": 27880566,
-   "name": "DEAPCOIN",
+   "mcap": 3661505,
+   "name": "Milady Meme Coin",
    "pool": {
     "chain": "ethereum",
-    "pair": "0xa5c75832790748e996FC139917F6Dc4B9F23C31E",
-    "total_liq": 218121.16,
-    "url": "https://dexscreener.com/ethereum/0xa5c75832790748e996fc139917f6dc4b9f23c31e",
-    "vol24": 13870.83
+    "pair": "0xcBE856765eeEc3fDC505dDEbF9dC612Da995e593",
+    "total_liq": 494898.21,
+    "url": "https://dexscreener.com/ethereum/0xcbe856765eeec3fdc505ddebf9dc612da995e593",
+    "vol24": 12139.93
    },
-   "price": 0.00093393,
-   "rs7": 16.55,
-   "symbol": "DEP",
-   "volume": 182112
+   "price": 4.123e-09,
+   "rs7": 21.9991,
+   "symbol": "LADYS",
+   "volume": 112606
   },
   {
-   "fdv_ratio": 0.9996557305260529,
-   "float_pct": 48.64758497081614,
+   "fdv_ratio": 1.0,
+   "float_pct": 48.559100542970086,
    "id": "burn-lucky-sheep",
    "kinds": [
     "prelisting"
    ],
    "listed": [],
-   "mcap": 3267789,
+   "mcap": 3792317,
    "name": "Burn Lucky Sheep",
    "pool": {
     "chain": "bsc",
     "pair": "0xA1980bB0413FfbCcfc0ac74c512F2CEf5C1c570a",
-    "total_liq": 200734.96,
+    "total_liq": 218238.36,
     "url": "https://dexscreener.com/bsc/0xa1980bb0413ffbccfc0ac74c512f2cef5c1c570a",
-    "vol24": 128284.84
+    "vol24": 224115.55
    },
-   "price": 0.00671727,
-   "rs7": 72.01230000000001,
+   "price": 0.00780969,
+   "rs7": 85.37989999999999,
    "symbol": "\u5e78\u8fd0\u7f8a",
-   "volume": 121441
+   "volume": 236030
   },
   {
-   "fdv_ratio": 1.0,
-   "float_pct": 100.0,
-   "id": "pinlink",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 3093600,
-   "name": "PinLink",
-   "pool": {
-    "chain": "ethereum",
-    "pair": "0x241fC1CdBF9f741933e5Fa515C5b884da93b81b6",
-    "total_liq": 296627.23,
-    "url": "https://dexscreener.com/ethereum/0x241fc1cdbf9f741933e5fa515c5b884da93b81b6",
-    "vol24": 2500.45
-   },
-   "price": 0.03094547,
-   "rs7": 34.2068,
-   "symbol": "PIN",
-   "volume": 60621
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 100.0,
-   "id": "purple-pepe",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 2938223,
-   "name": "PURPLE PEPE",
-   "pool": {
-    "chain": "solana",
-    "pair": "CpoYFgaNA6MJRuJSGeXu9mPdghmtwd5RvYesgej4Zofj",
-    "total_liq": 255781.12,
-    "url": "https://dexscreener.com/solana/cpoyfgana6mjrujsgexu9mpdghmtwd5rvyesgej4zofj",
-    "vol24": 6824.03
-   },
-   "price": 6.98e-06,
-   "rs7": 6.196800000000001,
-   "symbol": "PURPE",
-   "volume": 51084
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 68.1999999,
-   "id": "snowmoon-2",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 2321345,
-   "name": "SNOWMOON",
-   "pool": {
-    "chain": "ethereum",
-    "pair": "0xFfd41513dFF8f09Edf8Dec08790a1f41C1e6e8ee",
-    "total_liq": 151842.61,
-    "url": "https://dexscreener.com/ethereum/0xffd41513dff8f09edf8dec08790a1f41c1e6e8ee",
-    "vol24": 98664.28
-   },
-   "price": 0.00340373,
-   "rs7": 8.291000000000002,
-   "symbol": "SNOWMOON",
-   "volume": 95499
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 94.07931220271749,
-   "id": "ni-hao-cat-2",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 2828527,
-   "name": "ni hao cat",
-   "pool": {
-    "chain": "solana",
-    "pair": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
-    "total_liq": 207405.66,
-    "url": "https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz",
-    "vol24": 302480.88
-   },
-   "price": 0.00300653,
-   "rs7": -17.850299999999997,
-   "symbol": "MIHAO",
-   "volume": 650715
-  },
-  {
-   "fdv_ratio": 2.106172098661555,
-   "float_pct": 47.479488037263465,
-   "id": "tornado-cash",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 12431590,
-   "name": "Tornado Cash",
-   "pool": {
-    "chain": "ethereum",
-    "pair": "0x97a5a0B2D7Ed3accb7FD6404A1f5CA29320905AF",
-    "total_liq": 177886.54,
-    "url": "https://dexscreener.com/ethereum/0x97a5a0b2d7ed3accb7fd6404a1f5ca29320905af",
-    "vol24": 63075.86
-   },
-   "price": 2.62,
-   "rs7": -12.139499999999998,
-   "symbol": "TORN",
-   "volume": 93790
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 94.2390497558809,
-   "id": "cartoon-money",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 2780877,
-   "name": "Cartoon Money",
-   "pool": {
-    "chain": "solana",
-    "pair": "B4Cp45PGifVM5FAXfh6AeV8QZ3eUNQnqGBw7KuC7MHnB",
-    "total_liq": 196942.22,
-    "url": "https://dexscreener.com/solana/b4cp45pgifvm5faxfh6aev8qz3eunqnqgbw7kuc7mhnb",
-    "vol24": 125303.47
-   },
-   "price": 0.00295088,
-   "rs7": -21.790799999999997,
-   "symbol": "CBUCKS",
-   "volume": 141377
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 100.0,
-   "id": "yee-token",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 4449475,
-   "name": "Yee Token",
-   "pool": {
-    "chain": "ethereum",
-    "pair": "0xbc7Ce7b6B5437d7D715fbb1Cc7b4eC12399C5516",
-    "total_liq": 389912.96,
-    "url": "https://dexscreener.com/ethereum/0xbc7ce7b6b5437d7d715fbb1cc7b4ec12399c5516",
-    "vol24": 42055.2
-   },
-   "price": 0.00444947,
-   "rs7": 32.1242,
-   "symbol": "YEE",
-   "volume": 431059
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 94.6211322691443,
-   "id": "claudia-2",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 13738573,
-   "name": "Claudia",
-   "pool": {
-    "chain": "solana",
-    "pair": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-    "total_liq": 555915.25,
-    "url": "https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr",
-    "vol24": 1568262.08
-   },
-   "price": 0.01451956,
-   "rs7": 14.539700000000002,
-   "symbol": "CLAUDIA",
-   "volume": 4057615
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 98.8097548873454,
-   "id": "knots",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 2287524,
-   "name": "KNOTS",
-   "pool": {
-    "chain": "solana",
-    "pair": "BUVzsLLLG7GWoyJVoU31pXiBveazA6GXTavZ9VD3CwS9",
-    "total_liq": 185548.34,
-    "url": "https://dexscreener.com/solana/buvzslllg7gwoyjvou31pxibveaza6gxtavz9vd3cws9",
-    "vol24": 49853.76
-   },
-   "price": 0.00231508,
-   "rs7": 88.80260000000001,
-   "symbol": "KNOTS",
-   "volume": 82886
-  },
-  {
-   "fdv_ratio": 1.0,
-   "float_pct": 100.0,
-   "id": "resistance-dog",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 3018625,
-   "name": "Resistance Dog",
-   "pool": {
-    "chain": "ton",
-    "pair": "EQBCwe_IObXA4Mt3RbcHil2s4-v4YQS3wUDt1-DvZOceeMGO",
-    "total_liq": 185115.75,
-    "url": "https://dexscreener.com/ton/eqbcwe_iobxa4mt3rbchil2s4-v4yqs3wudt1-dvzoceemgo",
-    "vol24": 7405.77
-   },
-   "price": 0.03018625,
-   "rs7": 4.349300000000003,
-   "symbol": "REDO",
-   "volume": 61106
-  },
-  {
-   "fdv_ratio": 1.5611500944043768,
-   "float_pct": 63.45830383501505,
-   "id": "natix-network",
-   "kinds": [
-    "prelisting"
-   ],
-   "listed": [],
-   "mcap": 8474713,
-   "name": "NATIX Network",
-   "pool": {
-    "chain": "solana",
-    "pair": "EE1i59YUAELZj4qe8sHgsYd7wYuwe2YRoJMmkCjJEiGt",
-    "total_liq": 200003.23,
-    "url": "https://dexscreener.com/solana/ee1i59yuaelzj4qe8shgsyd7wyuwe2yrojmmkcjjeigt",
-    "vol24": 14547.1
-   },
-   "price": 0.00013355,
-   "rs7": 10.761500000000002,
-   "symbol": "NATIX",
-   "volume": 116958
-  },
-  {
-   "fdv_ratio": 1.0239229340344769,
+   "fdv_ratio": 1.0239228927969408,
    "float_pct": 97.66359778225946,
    "id": "ovr",
    "kinds": [
     "prelisting"
    ],
    "listed": [],
-   "mcap": 2228740,
+   "mcap": 2443559,
    "name": "Ovr",
    "pool": {
     "chain": "ethereum",
     "pair": "0xc3f6B81FB9e6DB259272026601689e383f94c0B0",
-    "total_liq": 149357.86000000002,
+    "total_liq": 157201.07,
     "url": "https://dexscreener.com/ethereum/0xc3f6b81fb9e6db259272026601689e383f94c0b0",
-    "vol24": 19895.74
+    "vol24": 19628.88
    },
-   "price": 0.0253863,
-   "rs7": 38.2674,
+   "price": 0.02783303,
+   "rs7": 47.714,
    "symbol": "OVR",
-   "volume": 224594
+   "volume": 262896
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 100.0,
+   "id": "puss",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 2411781,
+   "name": "Puss",
+   "pool": {
+    "chain": "tron",
+    "pair": "TH95puFVCkTTYtg6dRLsYGhwAnx24FEEJB",
+    "total_liq": 353105.5,
+    "url": "https://dexscreener.com/tron/th95pufvckttytg6drlsyghwanx24feejb",
+    "vol24": 4.69
+   },
+   "price": 0.00241178,
+   "rs7": 9.725399999999999,
+   "symbol": "PUSS",
+   "volume": 213627
   },
   {
    "fdv_ratio": 1.0,
@@ -1467,41 +1308,41 @@
     "prelisting"
    ],
    "listed": [],
-   "mcap": 2129567,
+   "mcap": 2022052,
    "name": "aeon",
    "pool": {
     "chain": "base",
     "pair": "0x4a9b9e13975d26f4e3e17c655593bb82145dd4452aedafb826d856b817c9cfd4",
-    "total_liq": 347270.23,
+    "total_liq": 341423.63,
     "url": "https://dexscreener.com/base/0x4a9b9e13975d26f4e3e17c655593bb82145dd4452aedafb826d856b817c9cfd4",
-    "vol24": 22809.56
+    "vol24": 27572.55
    },
-   "price": 2.13e-05,
-   "rs7": 7.840000000000002,
+   "price": 2.022e-05,
+   "rs7": -0.5398000000000032,
    "symbol": "AEON",
-   "volume": 1011476
+   "volume": 966382
   },
   {
    "fdv_ratio": 1.0,
-   "float_pct": 97.39503368935651,
-   "id": "barking-puppy",
+   "float_pct": 68.1999999,
+   "id": "snowmoon-2",
    "kinds": [
     "prelisting"
    ],
    "listed": [],
-   "mcap": 2587098,
-   "name": "Barking Puppy",
+   "mcap": 2231405,
+   "name": "SNOWMOON",
    "pool": {
-    "chain": "solana",
-    "pair": "GYwaQP8Lb3vqG7q2c58ZGueVYfF8hYogg8BeSa1FNcpZ",
-    "total_liq": 252745.96,
-    "url": "https://dexscreener.com/solana/gywaqp8lb3vqg7q2c58zguevyff8hyogg8besa1fncpz",
-    "vol24": 31612.85
+    "chain": "ethereum",
+    "pair": "0xFfd41513dFF8f09Edf8Dec08790a1f41C1e6e8ee",
+    "total_liq": 154884.68,
+    "url": "https://dexscreener.com/ethereum/0xffd41513dff8f09edf8dec08790a1f41c1e6e8ee",
+    "vol24": 127719.63
    },
-   "price": 0.00265629,
-   "rs7": 2.471,
-   "symbol": "BP",
-   "volume": 57397
+   "price": 0.00327185,
+   "rs7": -2.8551,
+   "symbol": "SNOWMOON",
+   "volume": 116944
   },
   {
    "fdv_ratio": 1.0,
@@ -1511,19 +1352,195 @@
     "prelisting"
    ],
    "listed": [],
-   "mcap": 13097659,
+   "mcap": 13880906,
    "name": "Kled AI",
    "pool": {
     "chain": "solana",
     "pair": "4SBYWY5UuxybWuj8FwHdFXUN6mbtACrqbJwiZ9mXworP",
-    "total_liq": 420305.72,
+    "total_liq": 445597.62,
     "url": "https://dexscreener.com/solana/4sbywy5uuxybwuj8fwhdfxun6mbtacrqbjwiz9mxworp",
-    "vol24": 97236.02
+    "vol24": 96072.31
    },
-   "price": 0.01310042,
-   "rs7": 44.5658,
+   "price": 0.01388383,
+   "rs7": 48.4223,
    "symbol": "KLED",
-   "volume": 747639
+   "volume": 792102
+  },
+  {
+   "fdv_ratio": 0.9975003299114126,
+   "float_pct": 60.0,
+   "id": "conconai",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 2220293,
+   "name": "ConConAI",
+   "pool": {
+    "chain": "ethereum",
+    "pair": "0x4888d73ef157b632d5a0142359d54e0fc548c515cae011c34fc2b22e86eafb39",
+    "total_liq": 458772.9,
+    "url": "https://dexscreener.com/ethereum/0x4888d73ef157b632d5a0142359d54e0fc548c515cae011c34fc2b22e86eafb39",
+    "vol24": 33226.81
+   },
+   "price": 0.03700489,
+   "rs7": -13.303,
+   "symbol": "CON",
+   "volume": 67426
+  },
+  {
+   "fdv_ratio": 1.3286187661723323,
+   "float_pct": 29.24294453289693,
+   "id": "the-innovation-game",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 10244348,
+   "name": "The Innovation Game",
+   "pool": {
+    "chain": "base",
+    "pair": "0x5280d5E63b416277d0F81FAe54Bb1e0444cAbDAA",
+    "total_liq": 465277.42,
+    "url": "https://dexscreener.com/base/0x5280d5e63b416277d0f81fae54bb1e0444cabdaa",
+    "vol24": 15875.75
+   },
+   "price": 0.267337,
+   "rs7": 21.7307,
+   "symbol": "TIG",
+   "volume": 360866
+  },
+  {
+   "fdv_ratio": 1.1216304871222935,
+   "float_pct": null,
+   "id": "onyc",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 245951872,
+   "name": "OnRe Tokenized Reinsurance",
+   "pool": {
+    "chain": "solana",
+    "pair": "7jhhyxPUKpu42hPGSYwgMXbR2dtVJHKhs8DW3sAAgAvX",
+    "total_liq": 126031.86,
+    "url": "https://dexscreener.com/solana/7jhhyxpukpu42hpgsywgmxbr2dtvjhkhs8dw3saagavx",
+    "vol24": 1582836.7
+   },
+   "price": 1.17,
+   "rs7": 18.597199999999997,
+   "symbol": "ONYC",
+   "volume": 3544100
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 100.0,
+   "id": "saucecoin",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 3100933,
+   "name": "saucecoin",
+   "pool": {
+    "chain": "bsc",
+    "pair": "0x08c96D501C699fAb7Ffce8A730a431393045EfC1",
+    "total_liq": 178308.24,
+    "url": "https://dexscreener.com/bsc/0x08c96d501c699fab7ffce8a730a431393045efc1",
+    "vol24": 78879.02
+   },
+   "price": 0.00310093,
+   "rs7": 110.2539,
+   "symbol": "SAUCE",
+   "volume": 77895
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 100.0,
+   "id": "yee-token",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 4771359,
+   "name": "Yee Token",
+   "pool": {
+    "chain": "ethereum",
+    "pair": "0xbc7Ce7b6B5437d7D715fbb1Cc7b4eC12399C5516",
+    "total_liq": 407421.66,
+    "url": "https://dexscreener.com/ethereum/0xbc7ce7b6b5437d7d715fbb1cc7b4ec12399c5516",
+    "vol24": 32533.85
+   },
+   "price": 0.00477136,
+   "rs7": 30.1115,
+   "symbol": "YEE",
+   "volume": 441833
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 98.8097548873454,
+   "id": "knots",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 2920399,
+   "name": "KNOTS",
+   "pool": {
+    "chain": "solana",
+    "pair": "BUVzsLLLG7GWoyJVoU31pXiBveazA6GXTavZ9VD3CwS9",
+    "total_liq": 206379.01,
+    "url": "https://dexscreener.com/solana/buvzslllg7gwoyjvou31pxibveaza6gxtavz9vd3cws9",
+    "vol24": 46158.22
+   },
+   "price": 0.00295558,
+   "rs7": 71.1029,
+   "symbol": "KNOTS",
+   "volume": 112273
+  },
+  {
+   "fdv_ratio": 1.561150051726508,
+   "float_pct": 63.45830383501505,
+   "id": "natix-network",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 8605839,
+   "name": "NATIX Network",
+   "pool": {
+    "chain": "solana",
+    "pair": "EE1i59YUAELZj4qe8sHgsYd7wYuwe2YRoJMmkCjJEiGt",
+    "total_liq": 201110.54,
+    "url": "https://dexscreener.com/solana/ee1i59yuaelzj4qe8shgsyd7wyuwe2yrojmmkcjjeigt",
+    "vol24": 14003.52
+   },
+   "price": 0.00013561,
+   "rs7": 10.198299999999998,
+   "symbol": "NATIX",
+   "volume": 118212
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 94.0793078854365,
+   "id": "ni-hao-cat-2",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 2669081,
+   "name": "ni hao cat",
+   "pool": {
+    "chain": "solana",
+    "pair": "Ho1aSG6WGH1FfXdEHrK2f4Ggt1Hoxo9s5jcLMDqeyeBz",
+    "total_liq": 203993.59,
+    "url": "https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz",
+    "vol24": 328753.75
+   },
+   "price": 0.00283705,
+   "rs7": -26.449600000000004,
+   "symbol": "MIHAO",
+   "volume": 664741
   },
   {
    "fdv_ratio": 1.0,
@@ -1533,42 +1550,86 @@
     "prelisting"
    ],
    "listed": [],
-   "mcap": 2694454,
+   "mcap": 3140643,
    "name": "Daydreams",
    "pool": {
     "chain": "solana",
     "pair": "HMqJNKrVf24mUVgdWC4LjuLxWgMBrGU7HAWLji6hLaJQ",
-    "total_liq": 307512.36,
+    "total_liq": 337113.56,
     "url": "https://dexscreener.com/solana/hmqjnkrvf24muvgdwc4ljulxwgmbrgu7hawlji6hlajq",
-    "vol24": 33684.24
+    "vol24": 58476.579999999994
    },
-   "price": 0.00269511,
-   "rs7": 5.837300000000003,
+   "price": 0.00314141,
+   "rs7": 25.9925,
    "symbol": "DREAMS",
-   "volume": 60222
+   "volume": 95274
   },
   {
-   "fdv_ratio": 0.9975002072275961,
-   "float_pct": 60.0,
-   "id": "conconai",
+   "fdv_ratio": 1.0,
+   "float_pct": 97.39503368935651,
+   "id": "barking-puppy",
    "kinds": [
     "prelisting"
    ],
    "listed": [],
-   "mcap": 1990565,
-   "name": "ConConAI",
+   "mcap": 2602680,
+   "name": "Barking Puppy",
+   "pool": {
+    "chain": "solana",
+    "pair": "GYwaQP8Lb3vqG7q2c58ZGueVYfF8hYogg8BeSa1FNcpZ",
+    "total_liq": 254135.46,
+    "url": "https://dexscreener.com/solana/gywaqp8lb3vqg7q2c58zguevyff8hyogg8besa1fncpz",
+    "vol24": 30106.06
+   },
+   "price": 0.00267229,
+   "rs7": 1.2824999999999989,
+   "symbol": "BP",
+   "volume": 56066
+  },
+  {
+   "fdv_ratio": 2.1073688177435392,
+   "float_pct": 47.45252508324801,
+   "id": "tornado-cash",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 12540587,
+   "name": "Tornado Cash",
    "pool": {
     "chain": "ethereum",
-    "pair": "0x4888d73ef157b632d5a0142359d54e0fc548c515cae011c34fc2b22e86eafb39",
-    "total_liq": 429768.71,
-    "url": "https://dexscreener.com/ethereum/0x4888d73ef157b632d5a0142359d54e0fc548c515cae011c34fc2b22e86eafb39",
-    "vol24": 49480.4
+    "pair": "0x97a5a0B2D7Ed3accb7FD6404A1f5CA29320905AF",
+    "total_liq": 181827.14,
+    "url": "https://dexscreener.com/ethereum/0x97a5a0b2d7ed3accb7fd6404a1f5ca29320905af",
+    "vol24": 50898.19
    },
-   "price": 0.03317609,
-   "rs7": -16.168999999999997,
-   "symbol": "CON",
-   "volume": 89892
+   "price": 2.64,
+   "rs7": -8.112000000000002,
+   "symbol": "TORN",
+   "volume": 80250
+  },
+  {
+   "fdv_ratio": 1.0,
+   "float_pct": 100.0,
+   "id": "surplus-intelligence",
+   "kinds": [
+    "prelisting"
+   ],
+   "listed": [],
+   "mcap": 13844624,
+   "name": "Surplus intelligence",
+   "pool": {
+    "chain": "base",
+    "pair": "0xfc25fdd217e288d03a877f0b7d49e0bbe52b2288c88de929125062569fc7eb2a",
+    "total_liq": 931008.22,
+    "url": "https://dexscreener.com/base/0xfc25fdd217e288d03a877f0b7d49e0bbe52b2288c88de929125062569fc7eb2a",
+    "vol24": 70735.04
+   },
+   "price": 0.00013845,
+   "rs7": -3.4527,
+   "symbol": "SURPLUS",
+   "volume": 758783
   }
  ],
- "updated": "2026-12-09T05:08:28.772905+00:00"
+ "updated": "2026-12-09T12:41:51.529992+00:00"
 }
