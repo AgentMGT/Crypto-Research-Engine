@@ -138,16 +138,16 @@
    "Binance",
    "Bitrue",
    "Bittime",
-   "Bitvavo",
    "Gate",
    "Kraken",
    "KuCoin",
    "MEXC",
    "Mudrex",
    "Toobit",
-   "WEEX"
+   "WEEX",
+   "WhiteBIT"
   ],
-  "cex_count": 13,
+  "cex_count": 12,
   "chat": null,
   "commits_4w": null,
   "description": "heyAura is a personal AI agent, helping users optimize their portfolio by generating yield, identifying opportunities, and automatically claiming airdrops. It gathers real-time data by analyzing onchain activity, assessing risk tolerance, and considering current market conditions and trends to deliver the most suitable suggestions. heyAura can even execute strategies on smart accounts by taking into account the user risk tolerance level.",
@@ -159,7 +159,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xade00c28244d5ce17d72e40330b1c318cd12b7c3",
-  "fetched": "2026-12-10T11:18:04.149052+00:00",
+  "fetched": "2026-12-11T16:40:30.342097+00:00",
   "genesis": "2017-07-01",
   "github": "https://github.com/heyauradev",
   "homepage": "https://www.heyaura.com/",
@@ -201,7 +201,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xBf8E8f0e8866a7052F948C16508644347c57aba3",
-  "fetched": "2026-12-10T08:28:29.254141+00:00",
+  "fetched": "2026-12-11T16:38:13.983898+00:00",
   "genesis": null,
   "github": "https://github.com/aeonfun/aeon",
   "homepage": "https://www.aeon.fun/",
@@ -215,7 +215,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/aeonframework",
   "twitter_followers": null,
-  "watchers": 389
+  "watchers": 390
  },
  "aethir": {
   "categories": [
@@ -551,49 +551,6 @@
   "twitter_followers": null,
   "watchers": 90733
  },
- "anonymous-cat": {
-  "categories": [
-   "Solana Ecosystem",
-   "Meme",
-   "Solana Meme",
-   "Cat-Themed"
-  ],
-  "cex": [
-   "Gate",
-   "KCEX",
-   "LBank",
-   "MEXC",
-   "Manifest"
-  ],
-  "cex_count": 5,
-  "chat": null,
-  "commits_4w": null,
-  "description": "ZCAT is a Solana-based meme token launched through StonkFun with a built-in holder reward mechanism. The token has a permanent 3% transfer tax, which is collected from ZCAT trading and transfers. These fees are used to generate rewards in Zcash (ZEC), which are distributed proportionally to eligible ZCAT holders. Rewards are automatically airdropped directly to holder wallets, with no staking, claiming, or wallet connection required. The amount distributed varies based on token activity and is not a fixed or guaranteed yield.\n",
-  "dex": [
-   "Meteora",
-   "Meteora DLMM Pro",
-   "Orca",
-   "Raydium",
-   "Raydium (CLMM)"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
-  "fetched": "2026-12-08T16:04:04.766586+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.stonkfun.xyz/token/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": null,
-  "twitter_followers": null,
-  "watchers": 2197
- },
  "anvil": {
   "categories": [
    "Decentralized Finance (DeFi)",
@@ -865,7 +822,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-10T13:56:35.567323+00:00",
+  "fetched": "2026-12-11T16:42:56.379509+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -881,7 +838,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/auroraisnear",
   "twitter_followers": null,
-  "watchers": 23723
+  "watchers": 23721
  },
  "ava-ai": {
   "categories": [
@@ -1171,7 +1128,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x72eff1574f9042adaea5a9832a182735fcd97777#transactions",
-  "fetched": "2026-12-10T08:25:56.840293+00:00",
+  "fetched": "2026-12-11T16:38:04.357529+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://flap.sh/bnb/0x72EfF1574f9042ADaeA5A9832A182735fcD97777",
@@ -1179,7 +1136,7 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/LuckySheep2027",
   "telegram_users": null,
@@ -1522,56 +1479,6 @@
   "twitter": "https://x.com/xnyai_hq",
   "twitter_followers": null,
   "watchers": 1961
- },
- "concierge-io": {
-  "categories": [
-   "Tourism",
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Energi Ecosystem",
-   "YZi Labs (Prev. Binance Labs) Portfolio"
-  ],
-  "cex": [
-   "Binance",
-   "BingX",
-   "Bitget",
-   "Bithumb",
-   "Bitkub",
-   "Bitrue",
-   "Bitvavo",
-   "BloFin",
-   "Bybit",
-   "Gate",
-   "HTX",
-   "KCEX"
-  ],
-  "cex_count": 25,
-  "chat": "https://t.me/s/travala",
-  "commits_4w": null,
-  "description": "What is the project about? AVA plans to tokenise the concept of loyalty reward programs using blockchain technology. The AVA token functions as the key to accessing web3 loyalty programs and provides perks to end users, such as AVA payment discounts, AVA loyalty rewards, gated access benefits, and more. Launched in 2017, the AVA Foundation says their overarching mission is to create a decentralised and self-sufficient blockchain-based loyalty ecosystem with AVA at its core. What\u2019s next for your project? AVA is a web3 loyalty program token designed for projects across all industries. From discounts to loyalty rewards, AVA powers blockchain-based loyalty programs via a plug-and-play approach. What can your token be used for? Travel Bookings: AVA can be used to book more than 3 million travel products on Travala, including hotels, homes, flights, and activities in over 230 countries. Discounts &amp; Rewards: Travel bookings paid with AVA receive a discount of up to 3% on the total booking price, as well as a cashback of up to 2% in AVA. Loyalty Program: AVA unlocks further benefits via the Smart Loyalty Program, which provides users with discounts of up to 10% on travel bookings. Travel NFTs: AVA paired with Travel Tiger NFTs unlocks the Diamond membership, with exclusive benefits such as Travel Credits, Airport Lounges, VIP Concierge, and Travel Drops (unique travel experience giveaways). Open Passport: With AVA, users can access the Open Passport to collect digital NFT stamps ",
-  "dex": [
-   "Raydium",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0xa6c0c097741d55ecd9a3a7def3a8253fd022ceb9",
-  "fetched": "2026-12-08T16:07:58.100726+00:00",
-  "genesis": null,
-  "github": "https://github.com/AVA-Foundation",
-  "homepage": "https://www.travala.com",
-  "platforms": [
-   "energi",
-   "ethereum",
-   "solana"
-  ],
-  "reddit": "https://www.reddit.com/r/Travala",
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": "https://t.me/avafoundation",
-  "telegram_users": null,
-  "twitter": "https://x.com/AVAFoundation",
-  "twitter_followers": null,
-  "watchers": 27683
  },
  "conconai": {
   "categories": [
@@ -2475,7 +2382,7 @@
   ],
   "discord": "https://discord.com/invite/flyingtulip",
   "explorer": "https://etherscan.io/token/0x5DD1A7A369e8273371d2DBf9d83356057088082c",
-  "fetched": "2026-12-10T13:56:32.356996+00:00",
+  "fetched": "2026-12-11T16:41:43.372540+00:00",
   "genesis": null,
   "github": "https://github.com/flyingtulipdotcom",
   "homepage": "https://flyingtulip.com/",
@@ -2486,7 +2393,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/flyingtulipgroup",
   "telegram_users": null,
@@ -2650,6 +2557,42 @@
   "twitter": "https://x.com/frankencoinzchf",
   "twitter_followers": null,
   "watchers": 653
+ },
+ "genesysgo-shadow": {
+  "categories": [
+   "Storage",
+   "Solana Ecosystem",
+   "DePIN",
+   "Made in USA"
+  ],
+  "cex": [
+   "Coinbase Exchange"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "$SHDW is the utility token that powers the Shadow dePIN ecosystem providing decentralized storage, compute, and network orchestration to its users. Users utilize $SHDW to pay for decentralized data storage, compute, and other utilities. Compute, storage, and bandwidth are brought to the Shadow network by Shadow Operators who stake SHDW to secure their nodes and earn revenue based on their contributions to the network.\n\nPowering the Shadow ecosystem is DAGGER: a scalable and bandwidth-efficient L1/L2 hybrid powered by a custom consensus mechanism designed to orchestrate distributed systems, manage large amounts of data stored across decentralized networks, and more. \n\nDAGGER networks can be deployed as public permissionless Layer2 networks across any Layer1 protocol or be deployed as privately Layer1 protocols for private use. DAGGER's implicit voting design reduces communication overhead, resulting in faster data retrieval and cost reduction for users compared to other decentralized systems.\n\nExperience the future of decentralized data storage with Shadow Drive, the cornerstone product of the Shadow Ecosystem. Designed to seamlessly integrate with applications and systems on the Solana blockchain and beyond, Shadow Drive prioritizes data security and integrity through its hierarchical model. With robust auditing and repair procedures, it ensures system resilience, making it the ideal choice for Web3 builders creating hosting services, CDNs, social media apps, and more.\n\nJoin ",
+  "dex": [
+   "Orca",
+   "Raydium"
+  ],
+  "discord": "https://discord.com/invite/shdwdrive",
+  "explorer": "https://solscan.io/token/SHDWyBxihqiCj6YekG2GUr7wqKLeLAMK1gHZck9pL6y",
+  "fetched": "2026-12-11T16:41:40.114014+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.shdwdrive.com/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/shdwdrive",
+  "telegram_users": null,
+  "twitter": "https://x.com/genesysgo",
+  "twitter_followers": null,
+  "watchers": 17256
  },
  "geodnet": {
   "categories": [
@@ -2980,45 +2923,6 @@
   "twitter": "https://x.com/helium",
   "twitter_followers": null,
   "watchers": 129322
- },
- "hunt-token": {
-  "categories": [
-   "Gaming (GameFi)",
-   "NFT",
-   "Ethereum Ecosystem",
-   "Base Ecosystem",
-   "Governance",
-   "Base Native"
-  ],
-  "cex": [
-   "Upbit"
-  ],
-  "cex_count": 1,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Base)"
-  ],
-  "discord": "https://discord.gg/ZFnssyzvde",
-  "explorer": "https://etherscan.io/token/0x9aab071b4129b083b01cb5a0cb513ce7eca26fa5",
-  "fetched": "2026-12-08T16:08:04.751035+00:00",
-  "genesis": null,
-  "github": "https://github.com/Steemhunt",
-  "homepage": "https://hunt.town",
-  "platforms": [
-   "base",
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/steemhunt",
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/steemhunt",
-  "twitter_followers": null,
-  "watchers": 1552
  },
  "iexec-rlc": {
   "categories": [
@@ -3657,10 +3561,11 @@
    "Base Native"
   ],
   "cex": [
+   "Aero Slipstream (Base)",
    "Coinbase Exchange",
    "LBank"
   ],
-  "cex_count": 2,
+  "cex_count": 3,
   "chat": null,
   "commits_4w": null,
   "description": "Mamo turns what used to be complex into easy, human-first routines.\n\nIt works quietly in the background, finding smart opportunities for your money while you focus on what matters in your life. Think of Mamo as your knowledgeable friend who understands how to help your money grow and explain everything in plain language.\n\nBehind the scenes, Mamo applies proven strategies and real-time data to optimize your portfolio, reinvest earnings when conditions are right, and adapt to market shifts \u2014 all with your approval and full transparency.\n\nNo noise. No confusion. Just calm, steady growth.",
@@ -3671,7 +3576,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
-  "fetched": "2026-12-10T11:17:57.645858+00:00",
+  "fetched": "2026-12-11T16:40:33.651057+00:00",
   "genesis": null,
   "github": "https://github.com/moonwell-fi/mamo-contracts",
   "homepage": "https://mamo.bot",
@@ -3860,7 +3765,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2103E845C5E135493Bb6c2A4f0B8651956eA8682",
-  "fetched": "2026-12-10T10:28:32.834855+00:00",
+  "fetched": "2026-12-11T16:42:59.671194+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.matrixdock.com/xaum",
@@ -3877,7 +3782,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/matrixdock",
   "twitter_followers": null,
-  "watchers": 964
+  "watchers": 966
  },
  "memecoin-2": {
   "categories": [
@@ -4005,7 +3910,7 @@
   ],
   "discord": "https://discord.gg/6H5KGwGcKx",
   "explorer": "https://etherscan.io/token/0x12970e6868f88f6557b76120662c1b3e50a646bf",
-  "fetched": "2026-12-10T08:27:09.875043+00:00",
+  "fetched": "2026-12-11T16:38:10.798816+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://milady.gg",
@@ -4014,7 +3919,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/miladymemecoinchannel",
   "telegram_users": null,
@@ -4290,7 +4195,7 @@
   ],
   "discord": null,
   "explorer": "https://explorer.newtonproject.org/",
-  "fetched": "2026-12-09T21:15:20.138808+00:00",
+  "fetched": "2026-12-11T16:41:53.088548+00:00",
   "genesis": "2018-12-18",
   "github": "https://github.com/newtonproject",
   "homepage": "https://ab.org/",
@@ -4345,55 +4250,6 @@
   "twitter": "https://x.com/iamnihaocat",
   "twitter_followers": null,
   "watchers": 277
- },
- "nillion": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Infrastructure",
-   "Binance Launchpool",
-   "Ethereum Ecosystem",
-   "CoinList Launchpad",
-   "Privacy Infrastructure",
-   "Privacy"
-  ],
-  "cex": [
-   "Binance",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bitvavo",
-   "Coinone",
-   "DigiFinex",
-   "Gate",
-   "HTX",
-   "KCEX",
-   "Kraken",
-   "KuCoin"
-  ],
-  "cex_count": 18,
-  "chat": "https://medium.com/@Nillion_Network",
-  "commits_4w": null,
-  "description": "Nillion is a decentralized network for Encrypted Markets. Instead of broadcasting an instruction before it executes, a user seals it to a condition and posts it onchain, where it stays unreadable, to other traders, to agents, and to the network itself, until that condition is met. At that moment a threshold of independent nodes unlocks it and it executes automatically. Covenants is the primitive that makes this possible, bringing privacy to the parts of a market that have always run in the open: the order, the strategy, and the logic behind them.\n\n$NIL is the native utility token of the network that is used for:\n\n* Protocol fees for creating and resolving Covenants\n* Staking to operate a node and secure the network\n* Rewards paid to nodes that monitor conditions and settle results\n\n\nCovenants is the protocol powering Encrypted Markets:\n\n* Condition-gated instructions sealed onchain, revealed and executed only when live data feeds meet the condition\n\n\n$NIL also enables access to Nillion's established privacy infrastructure:\n\n* nilDB: an encrypted database with data split across multiple nodes, where calculations can still be performed on data while in encrypted form\n* nilAI: AI-focused privacy technologies including AI Virtual Machine (AIVM), nada-AI, and nilTEE",
-  "dex": [
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.gg/nillionnetwork",
-  "explorer": "https://etherscan.io/token/0x7cf9a80db3b29ee8efe3710aadb7b95270572d47",
-  "fetched": "2026-12-08T16:08:01.542565+00:00",
-  "genesis": null,
-  "github": "https://github.com/NillionNetwork",
-  "homepage": "https://nillion.com/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/nillionnetwork",
-  "telegram_users": null,
-  "twitter": "https://x.com/nillion",
-  "twitter_followers": null,
-  "watchers": 8366
  },
  "ninja-squad": {
   "categories": [
@@ -4478,44 +4334,6 @@
   "twitter": "https://x.com/nosana_ai",
   "twitter_followers": null,
   "watchers": 26440
- },
- "onyc": {
-  "categories": [
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Real World Assets (RWA)",
-   "Yield-Bearing Stablecoin"
-  ],
-  "cex": [
-   "Manifest"
-  ],
-  "cex_count": 1,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
-  "dex": [
-   "Meteora",
-   "Orca",
-   "Raydium (CLMM)"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-  "fetched": "2026-12-08T16:07:51.595668+00:00",
-  "genesis": null,
-  "github": "https://github.com/onre-finance",
-  "homepage": "https://onre.finance",
-  "platforms": [
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/onrefinance",
-  "twitter_followers": null,
-  "watchers": 425
  },
  "openeden": {
   "categories": [
@@ -4749,7 +4567,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-10T08:28:32.454288+00:00",
+  "fetched": "2026-12-11T16:41:46.642258+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -4760,13 +4578,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.comhttps://www.reddit.com/r/OVR_AR_Platform/",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/OVRtheReality",
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114901
+  "watchers": 114900
  },
  "paal-ai": {
   "categories": [
@@ -4907,7 +4725,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-12-10T08:30:59.000297+00:00",
+  "fetched": "2026-12-11T16:40:27.093822+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -4921,7 +4739,58 @@
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16903
+  "watchers": 16900
+ },
+ "ponke": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Base Ecosystem",
+   "Solana Meme",
+   "Base Meme",
+   "Made in USA",
+   "Base Native"
+  ],
+  "cex": [
+   "BTSE",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "Crypto.com Exchange",
+   "Gate",
+   "HTX",
+   "Kraken",
+   "KuCoin",
+   "MEXC",
+   "Ourbit"
+  ],
+  "cex_count": 11,
+  "chat": "https://www.youtube.com/@ponkehq",
+  "commits_4w": null,
+  "description": "PONKE is a character-based token on the Solana blockchain, described as a degenerate gambler with a unique personality. The project's website humorously portrays PONKE with a narrative of keeping all tokens to itself, highlighting a total supply of 555,555,555 tokens. PONKE is available for trading on several major exchanges, and the platform also offers a feature for users to join the \"PONKE army\" by using a digital \"helmet\" tool.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Orca",
+   "Raydium"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+  "fetched": "2026-12-11T16:36:54.361327+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.ponke.xyz/",
+  "platforms": [
+   "base",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 25.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/ponkehq",
+  "twitter_followers": null,
+  "watchers": 147705
  },
  "power-ledger": {
   "categories": [
@@ -5085,6 +4954,44 @@
   "twitter": "https://x.com/pudgypenguins",
   "twitter_followers": null,
   "watchers": 156300
+ },
+ "punch-2": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Pump.fun Ecosystem"
+  ],
+  "cex": [
+   "LBank",
+   "MEXC",
+   "Poloniex"
+  ],
+  "cex_count": 3,
+  "chat": "https://www.youtube.com/@punchthemonkey",
+  "commits_4w": null,
+  "description": "A baby Japanese macaque born just recently, who was abandoned right after birth and somehow survived thanks to six months of hand-rearing (artificial feeding) at a Japanese zoo. His name is Punch. The sight of him together with his stuffed monkey companion is now captivating so many people and going viral. Just like how he held on with the tiniest bit of hope and survived, may this become a meme that survives and thrives even in this brutal bear market.",
+  "dex": [
+   "Meteora",
+   "Meteora DLMM Pro",
+   "PumpSwap"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+  "fetched": "2026-12-11T16:38:01.111459+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://PunchOnSolana.live",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/punchverif",
+  "telegram_users": null,
+  "twitter": "https://x.com/punch_on_sol",
+  "twitter_followers": null,
+  "watchers": 1566
  },
  "purple-pepe": {
   "categories": [
@@ -5405,7 +5312,7 @@
    "Bitkub",
    "Bitlo"
   ],
-  "cex_count": 52,
+  "cex_count": 55,
   "chat": "https://www.youtube.com/@reserveprotocol",
   "commits_4w": null,
   "description": "What Is Reserve Rights (RSR)?\n\nReserve Rights (RSR) is an ERC-20 token that serves two main purposes for the Reserve protocol: overcollateralization of Reserve stablecoins (RTokens) through staking and governing them through proposing &amp; voting on changes to their configuration.\n\nThe Reserve Rights (RSR) token was launched in May 2019 following a successful initial exchange offering IEO on the Huobi Prime platform.\n\n\nWhat is Reserve Rights (RSR) used for?\n\nBesides being the governance token for Reserve stablecoins (RTokens), by which changes to RTokens can be proposed &amp; voted for with RSR, Reserve Rights exists as a backstop to make Reserve stablecoin (RToken) holders whole in the unlikely event of a collateral token default. In order for RSR holders to provide this overcollateralization, they can decide to stake on any one RToken, or divide their RSR tokens by staking on multiple RTokens. RSR holders can also decide not to stake their RSR at all.\n\nIn return for providing this first-loss capital, RSR stakers can expect to receive a portion of the revenue the RToken they stake on makes. As a general rule, RSR stakers can expect higher returns (APYs) the bigger the market cap of the RToken they stake on becomes.\n\nIn contrast with the \u201cstaking\u201d you see in a lot of other projects these days, RSR staking is built to last. In Reserve\u2019s model, late participants do not pay for early participants, nor is a trust in staking of other parties required.\n\nFor more detailed informati",
@@ -5419,7 +5326,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-12-10T13:59:07.989333+00:00",
+  "fetched": "2026-12-11T16:40:23.874882+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -5436,7 +5343,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90698
+  "watchers": 90694
  },
  "resistance-dog": {
   "categories": [
@@ -5473,63 +5380,6 @@
   "twitter_followers": null,
   "watchers": 12902
  },
- "river": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Ethereum Ecosystem",
-   "Base Ecosystem",
-   "Binance Alpha Spotlight",
-   "Chain Abstraction",
-   "Binance Wallet IDO",
-   "Binance Buildkey TGE",
-   "Base Native"
-  ],
-  "cex": [
-   "Biconomy.com",
-   "BingX",
-   "Bitget",
-   "Bitunix",
-   "Coinone",
-   "Hotcoin",
-   "KCEX",
-   "Kanga Global",
-   "Kraken",
-   "LBank",
-   "MEXC",
-   "Matcha (Base)"
-  ],
-  "cex_count": 15,
-  "chat": null,
-  "commits_4w": null,
-  "description": "River is building a chain-abstraction stablecoin system that enables cross-chain collateral, yield, and liquidity\u2014all without bridging. \n\nPowered by the omni-CDP stablecoin satUSD, users can earn, leverage, and scale across different ecosystems natively. \n\nRiver features the first omni-CDP module that allows users to collateralize assets on Chain A and mint stablecoin satUSD on Chain B\u2014without bridging the assets.",
-  "dex": [
-   "Aerodrome SlipStream",
-   "PancakeSwap V3 (BSC)",
-   "PancakeSwap V3 (Base)",
-   "Pancakeswap Infinity CLMM (BSC)",
-   "Uniswap V3 (BSC)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0xdA7AD9dea9397cffdDAE2F8a052B82f1484252B3",
-  "fetched": "2026-12-08T16:04:01.392785+00:00",
-  "genesis": null,
-  "github": "https://github.com/Satoshi-Protocol",
-  "homepage": "https://river.inc/",
-  "platforms": [
-   "base",
-   "binance-smart-chain",
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/river_inc",
-  "telegram_users": null,
-  "twitter": "https://x.com/RiverdotInc",
-  "twitter_followers": null,
-  "watchers": 10433
- },
  "rocket-pool": {
   "categories": [
    "Infrastructure",
@@ -5560,7 +5410,7 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 38,
+  "cex_count": 37,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -5572,7 +5422,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-10T08:28:22.848676+00:00",
+  "fetched": "2026-12-11T16:40:36.881619+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5588,7 +5438,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25864
+  "watchers": 25865
  },
  "saturn": {
   "categories": [
@@ -5781,7 +5631,7 @@
   ],
   "discord": "https://discord.com/invite/solidus-ai-tech-938725761865625600",
   "explorer": "https://etherscan.io/token/0x3e76dd57e649a263a532cc9bcc58b32a065fb2a4",
-  "fetched": "2026-12-09T00:01:19.991094+00:00",
+  "fetched": "2026-12-11T16:41:49.867856+00:00",
   "genesis": null,
   "github": "https://github.com/Solidus-Ai-Tech",
   "homepage": "https://aitech.io",
@@ -5791,13 +5641,13 @@
    "solana"
   ],
   "reddit": "https://www.reddit.com/r/AITECHtoken",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/solidusaitech",
   "telegram_users": null,
   "twitter": "https://x.com/AITECHio",
   "twitter_followers": null,
-  "watchers": 151594
+  "watchers": 151588
  },
  "spark-2": {
   "categories": [
@@ -5936,55 +5786,6 @@
   "twitter_followers": null,
   "watchers": 369
  },
- "status": {
-  "categories": [
-   "Infrastructure",
-   "Smart Contract Platform",
-   "SocialFi",
-   "Ethereum Ecosystem",
-   "Layer 2 (L2)",
-   "Privacy Infrastructure",
-   "Privacy"
-  ],
-  "cex": [
-   "Bitkub",
-   "Bitunix",
-   "Coinone",
-   "DigiFinex",
-   "Gate",
-   "HTX",
-   "Indodax",
-   "MEXC",
-   "OKX",
-   "Ourbit",
-   "Upbit"
-  ],
-  "cex_count": 11,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Status is a mobile operating system that will completely change the way the world interacts with the Ethereum network.  Designed as a decentralized browser and private messenger, Status allows you to connect to the entire Ethereum network right in the palm of your hand. Status provides you access to all of Ethereum\u2019s decentralized applications (dapps) through an app on your smartphone. It opens the door to mass adoption of Ethereum dapps by targeting the fastest growing computer segment in the world \u2013 smartphone users.\n\nThe creators behind Status are working towards bringing a decentralized world to life. Status essentially combines a messenger and a browser that allows everyday smartphone users to use decentralized applications, also known as dapps. Status is available on both Android and iOS. Status users can safely send, receive, and store Ether and other Ethereum crypto assets on their phone. They can also discover nearby Status users to exchange currency, services, and ideas locally.\n\nThe first time the world heard about the idea of Status was September 2016, at DevCon2, an annual conference for developers on the Ethereum blockchain. Co-founders Carl Bennetts and Jarrad Hope gave a presentation revealing the plans for their Ethereum light client.\n\nSNT is currently available for trade on many online exchanges, including Huobi, Binance, and Bittrex.",
-  "dex": [
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x744d70fdbe2ba4cf95131626614a1763df805b9e",
-  "fetched": "2026-12-08T16:06:31.694393+00:00",
-  "genesis": "2017-06-19",
-  "github": "https://github.com/status-im/status-react",
-  "homepage": "https://status.im/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/statusim/",
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/ethstatus",
-  "twitter_followers": null,
-  "watchers": 18262
- },
  "stonk-3": {
   "categories": [
    "Solana Ecosystem",
@@ -6029,6 +5830,48 @@
   "twitter": "https://x.com/LaunchOnSF",
   "twitter_followers": null,
   "watchers": 7250
+ },
+ "super-inu-2": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Dog-Themed",
+   "Solana Meme",
+   "StonkFun Ecosystem"
+  ],
+  "cex": [
+   "Gate",
+   "KCEX",
+   "LBank",
+   "Manifest"
+  ],
+  "cex_count": 4,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Meteora",
+   "Meteora DLMM Pro",
+   "Raydium",
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "fetched": "2026-12-11T16:38:07.571043+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.stonkfun.xyz/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": null,
+  "twitter_followers": null,
+  "watchers": 797
  },
  "surplus-intelligence": {
   "categories": [
@@ -6311,6 +6154,37 @@
   "twitter_followers": null,
   "watchers": 426
  },
+ "temo": {
+  "categories": [
+   "Meme",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Meet Temo, the blind mole who never saw his own key. Born in a TEE, digging through the crypto underground with no seed phrase and nobody to peek. Hidden beneath the surface, this little mole follows his own path, turning mystery into a movement. No vision, no worries, no looking back. Just dirt, darkness, and a community ready to dig deeper. The legend of the blind mole starts here. Live on Ethereum.",
+  "dex": [
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x4602E48a5B2e53f83b9Bacf36249ccd443B3A430",
+  "fetched": "2026-12-11T16:36:47.898470+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": null,
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 41.67,
+  "stars": null,
+  "telegram": "https://t.me/temotee_mole",
+  "telegram_users": null,
+  "twitter": "https://x.com/temotee_mole",
+  "twitter_followers": null,
+  "watchers": 48
+ },
  "test-3": {
   "categories": [
    "BNB Chain Ecosystem",
@@ -6343,7 +6217,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
-  "fetched": "2026-12-10T10:28:29.594125+00:00",
+  "fetched": "2026-12-11T16:36:57.611802+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://testtoken.vip/",
@@ -6357,7 +6231,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/TestonBSC",
   "twitter_followers": null,
-  "watchers": 3151
+  "watchers": 3148
  },
  "the-innovation-game": {
   "categories": [
@@ -6622,7 +6496,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-10T08:28:26.060509+00:00",
+  "fetched": "2026-12-11T16:39:20.557231+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -6632,7 +6506,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -6967,7 +6841,7 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 44,
+  "cex_count": 45,
   "chat": null,
   "commits_4w": null,
   "description": "WOO is the native token of WOOFi, the onchain liquidity layer for RWAs and major crypto assets. WOOFi runs a PropAMM for swaps and earn vaults for yield, live on Base, BNB Chain, Robinhood Chain, Arbitrum, Avalanche, Optimism, and other major EVM chains. WOO returns value to holders through WARP, an AI-driven buyback protocol that uses WOOFi revenue to buy WOO.\n\nWOO also incubated Starchild, an agentic AI platform that is used for both crypto and general purpose applications. ",
@@ -6981,7 +6855,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
-  "fetched": "2026-12-10T13:56:38.846100+00:00",
+  "fetched": "2026-12-11T16:36:51.146455+00:00",
   "genesis": null,
   "github": "https://github.com/woonetwork",
   "homepage": "https://woofi.com",
@@ -6992,13 +6866,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 40.0,
   "stars": null,
   "telegram": "https://t.me/woo_english",
   "telegram_users": null,
   "twitter": "https://x.com/_WOOFi",
   "twitter_followers": null,
-  "watchers": 62303
+  "watchers": 62325
  },
  "world-mobile-token": {
   "categories": [
@@ -7248,7 +7122,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x01791F726B4103694969820be083196cC7c045fF",
-  "fetched": "2026-12-10T08:29:42.161876+00:00",
+  "fetched": "2026-12-11T16:39:17.243519+00:00",
   "genesis": null,
   "github": "https://github.com/yield-basis",
   "homepage": "https://yieldbasis.com/",
