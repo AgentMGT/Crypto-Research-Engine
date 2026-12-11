@@ -697,6 +697,55 @@
   "twitter_followers": null,
   "watchers": 115974
  },
+ "apro": {
+  "categories": [
+   "Infrastructure",
+   "Oracle",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "Binance Alpha Spotlight"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BitKan",
+   "Bitunix",
+   "Coinstore",
+   "Gate",
+   "Hibt",
+   "KCEX",
+   "LBank",
+   "MEXC",
+   "Ourbit",
+   "Toobit"
+  ],
+  "cex_count": 13,
+  "chat": null,
+  "commits_4w": null,
+  "description": "APRO is building a secure platform by combining off-chain processing with on-chain verification, extending both data access and computational capabilities. This forms the foundation of APRO Data Service, improving data accuracy and efficiency while offering the flexibility to create custom solutions tailored to the specific needs of DApp businesses.\n\nAPRO Data Service supports two data models\u2014Data Push and Data Pull\u2014that deliver real-time Price Feeds and other essential data services, ensuring comprehensive support for all DApp business scenarios. Currently, we support 161 Price Feed services across 15 major blockchain networks",
+  "dex": [
+   "PancakeSwap V3 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x9be61A38725b265BC3eb7Bfdf17AfDFc9d26C130",
+  "fetched": "2026-12-11T07:12:19.265918+00:00",
+  "genesis": null,
+  "github": "https://github.com/APRO-Oracle",
+  "homepage": "https://www.apro.com/",
+  "platforms": [
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": "https://t.me/APRO_Oracle",
+  "telegram_users": null,
+  "twitter": "https://x.com/APRO_Oracle",
+  "twitter_followers": null,
+  "watchers": 1169
+ },
  "arcblock": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -1541,48 +1590,6 @@
   "twitter_followers": null,
   "watchers": 301
  },
- "cluster-protocol": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Base Ecosystem"
-  ],
-  "cex": [
-   "Bitget",
-   "Bithumb",
-   "BloFin",
-   "Coinbase Exchange",
-   "Gate",
-   "KCEX",
-   "MEXC",
-   "OKX",
-   "Toobit",
-   "Upbit"
-  ],
-  "cex_count": 10,
-  "chat": "https://medium.com/@clusterprotocol.io/",
-  "commits_4w": null,
-  "description": "Cluster Protocol is an orchestration layer for autonomous AI workflows. It gives developers and AI agents one place to run serverless inference across 500+ models, access tokenized datasets, provision GPU compute, and settle each of those steps programmatically through x402 payment rails. The aim is to make AI infrastructure composable and machine-payable, so an agent can select a model, pull a dataset, rent compute, and pay per call without a human in the loop or a subscription in the way.\n\n$CP is the native token of the network, deployed on Base with a fixed supply of 5,000,000,000. It is used for payment and settlement across the protocol's inference, compute, and dataset services, and for staking.\n\nCluster Protocol is developed by Open Protocol Labs Ltd, a British Virgin Islands company. The project announced a funding round in April 2026 led by DAO5, with Paper Ventures, JPEG Trading, and Mapleblock Capital participating.",
-  "dex": [
-   "Aerodrome Slipstream 3"
-  ],
-  "discord": null,
-  "explorer": "https://basescan.org/address/0x001AAd84c21A5CD4d696C56d44866e9703c43F77",
-  "fetched": "2026-12-08T03:05:13.994228+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.clusterprotocol.ai/",
-  "platforms": [
-   "base"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/clusterprotocolann",
-  "telegram_users": null,
-  "twitter": "https://x.com/OpenProtocolFND",
-  "twitter_followers": null,
-  "watchers": 796
- },
  "codatta": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -1698,7 +1705,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x7ad1A8Fc42Ac150B04dED5825D21a0C90b6d28D8",
-  "fetched": "2026-12-10T00:45:33.651137+00:00",
+  "fetched": "2026-12-11T07:14:58.080595+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.conconai.com",
@@ -1712,7 +1719,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/ConCon_AI",
   "twitter_followers": null,
-  "watchers": 312
+  "watchers": 321
  },
  "coq-inu": {
   "categories": [
@@ -1742,7 +1749,7 @@
   ],
   "discord": "https://discord.gg/5Nde2b9B3m",
   "explorer": "https://snowtrace.io/token/0x420fca0121dc28039145009570975747295f2329?chainid=43114",
-  "fetched": "2026-12-10T00:43:10.834813+00:00",
+  "fetched": "2026-12-11T07:13:32.214724+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.coqinu.com/",
@@ -1750,13 +1757,13 @@
    "avalanche"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/coqinuavax",
   "twitter_followers": null,
-  "watchers": 52874
+  "watchers": 52873
  },
  "cow-protocol": {
   "categories": [
@@ -1802,7 +1809,7 @@
   ],
   "discord": "https://discord.gg/cowprotocol",
   "explorer": "https://etherscan.io/token/0xdef1ca1fb7fbcdc777520aa7f396b4e015f497ab",
-  "fetched": "2026-12-10T00:44:30.366956+00:00",
+  "fetched": "2026-12-11T07:13:41.879397+00:00",
   "genesis": null,
   "github": "https://github.com/gnosis/cow-token/",
   "homepage": "https://cow.fi",
@@ -1819,7 +1826,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/CoWSwap",
   "twitter_followers": null,
-  "watchers": 10737
+  "watchers": 10736
  },
  "crepe-2": {
   "categories": [
@@ -2059,7 +2066,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
-  "fetched": "2026-12-10T00:43:17.260891+00:00",
+  "fetched": "2026-12-11T07:15:02.415126+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://venice.ai",
@@ -2067,13 +2074,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/AskVenice",
   "twitter_followers": null,
-  "watchers": 1493
+  "watchers": 1499
  },
  "dogwifjob": {
   "categories": [
@@ -2858,7 +2865,7 @@
   ],
   "discord": "https://discord.com/invite/goplus",
   "explorer": "https://basescan.org/address/0x0c1dc73159e30c4b06170f2593d3118968a0dca5",
-  "fetched": "2026-12-10T00:45:46.636110+00:00",
+  "fetched": "2026-12-11T07:16:08.969292+00:00",
   "genesis": null,
   "github": "https://github.com/GoPlusSecurity/GPS-AUDIT",
   "homepage": "https://gopluslabs.io/",
@@ -2873,7 +2880,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/GoPlusSecurity",
   "twitter_followers": null,
-  "watchers": 3019
+  "watchers": 3020
  },
  "harrypotterobamasonic10in": {
   "categories": [
@@ -3221,6 +3228,60 @@
   "twitter_followers": null,
   "watchers": 6179
  },
+ "kgen": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Decentralized Identifier (DID)",
+   "Aptos Ecosystem",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "Robotics"
+  ],
+  "cex": [
+   "Bitget",
+   "Bithumb",
+   "Gate",
+   "Hyperion",
+   "KCEX",
+   "Kraken",
+   "KuCoin",
+   "LBank",
+   "MEXC",
+   "Ourbit",
+   "Toobit",
+   "XT.COM"
+  ],
+  "cex_count": 12,
+  "chat": "https://www.youtube.com/@KGEN_IO",
+  "commits_4w": null,
+  "description": "About KGeN\n\nKGeN is building the largest verified human data layer for Physical AI and Robotics. Its data is source-first: 80M+ verified contributors across 60+ countries capture multimodal data (sight, sound, motion and touch) firsthand, in the diverse, real environments robots have to work in. It isn't scraped, synthetic or resold. $KGEN links its growing revenue to automatic, verifiable on-chain supply reduction.\n\nBacked by Accel, Prosus Ventures, Jump Capital, Aptos Foundation, and Polygon.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Pancakeswap Infinity CLMM (BSC)",
+   "Uniswap V3 (BSC)",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0xF3d5b4c34Ed623478cc5141861776E6cf7AE3A1E",
+  "fetched": "2026-12-11T07:16:12.212696+00:00",
+  "genesis": null,
+  "github": "https://github.com/kgen-protocol",
+  "homepage": "https://kgen.io/",
+  "platforms": [
+   "aptos",
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/KGeN_Ann",
+  "telegram_users": null,
+  "twitter": "https://x.com/KGeN_IO",
+  "twitter_followers": null,
+  "watchers": 2623
+ },
  "kled-ai": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -3241,7 +3302,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
-  "fetched": "2026-12-10T00:45:43.258889+00:00",
+  "fetched": "2026-12-11T07:16:05.713822+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.kled.ai/",
@@ -3249,13 +3310,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/useKled",
   "twitter_followers": null,
-  "watchers": 2000
+  "watchers": 2001
  },
  "knots": {
   "categories": [
@@ -3629,6 +3690,49 @@
   "twitter": "https://x.com/mamo",
   "twitter_followers": null,
   "watchers": 3769
+ },
+ "manyu-2": {
+  "categories": [
+   "Launchpad",
+   "Meme",
+   "Ethereum Ecosystem",
+   "Dog-Themed",
+   "TikTok Meme",
+   "IP Meme"
+  ],
+  "cex": [
+   "HTX",
+   "KCEX",
+   "KuCoin",
+   "LBank",
+   "MEXC",
+   "XT.COM"
+  ],
+  "cex_count": 6,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Uniswap V2 (Ethereum)",
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
+  "fetched": "2026-12-11T07:13:35.404238+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://manyushiba.com/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/ManyuShiba",
+  "telegram_users": null,
+  "twitter": "https://x.com/RealManyu",
+  "twitter_followers": null,
+  "watchers": 6850
  },
  "marlin": {
   "categories": [
@@ -4058,7 +4162,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://suiscan.xyz/mainnet/coin/0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT/txs",
-  "fetched": "2026-12-08T23:59:37.310797+00:00",
+  "fetched": "2026-12-11T07:12:25.718847+00:00",
   "genesis": null,
   "github": "https://github.com/mmt-finance/clmm-sdk",
   "homepage": "https://www.mmt.finance/",
@@ -4073,7 +4177,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/MMTFinance",
   "twitter_followers": null,
-  "watchers": 4328
+  "watchers": 4326
  },
  "morpheusai": {
   "categories": [
@@ -4547,7 +4651,7 @@
    "OrangeX",
    "Ourbit"
   ],
-  "cex_count": 14,
+  "cex_count": 15,
   "chat": "https://www.linkedin.com/company/27118944/",
   "commits_4w": null,
   "description": "Orbs was built to bridge the unoccupied gap between the functionality of a public blockchain with the ironclad security of a private one.\n\nIn a time where people are trusting major companies less than ever before, those enterprises can, at best, ask users to trust them. By empowering those enterprises with the option of operating on a public blockchain safely, Orbs grants them a major competitive edge in the form of digital guarantees to users: No need to trust when users can simply verify.",
@@ -4558,7 +4662,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xff56cc6b1e6ded347aa0b7676c85ab0b3d08b0fa",
-  "fetched": "2026-12-09T21:50:42.383437+00:00",
+  "fetched": "2026-12-11T07:14:51.662395+00:00",
   "genesis": null,
   "github": "https://github.com/orbs-network/orbs-spec",
   "homepage": "https://www.orbs.com/",
@@ -5213,7 +5317,7 @@
    "Bitunix",
    "Bitvavo"
   ],
-  "cex_count": 33,
+  "cex_count": 34,
   "chat": null,
   "commits_4w": null,
   "description": "Renzo Finance is a blockchain technology company building the tools and infrastructure needed to make professional-grade yield strategies accessible onchain.\n\nRenzo takes strategies that have traditionally required professional trading desks and complex infrastructure and makes them easier to access and automate. The strategies operate directly inside accounts users already own and control. Users keep control of their assets and positions, and Renzo never pools or takes custody of their funds.\n\nThe debut product is Renzo Basis, a delta-neutral strategy running on Hyperliquid. It buys spot and shorts an equal-sized perpetual on the same asset, so price moves on the two legs offset each other. Yield comes from the funding rate that leveraged longs pay shorts, settled hourly. BTC and HYPE are the first markets, with additional markets added over time.",
@@ -5224,7 +5328,7 @@
   ],
   "discord": "https://discord.gg/renzoprotocol",
   "explorer": "https://etherscan.io/token/0x3b50805453023a91a8bf641e279401a0b23fa6f9",
-  "fetched": "2026-12-10T00:43:14.065711+00:00",
+  "fetched": "2026-12-11T07:13:38.642624+00:00",
   "genesis": null,
   "github": "https://github.com/Renzo-Protocol",
   "homepage": "https://www.renzofinance.com/",
@@ -5234,13 +5338,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/RenzoFinance",
   "twitter_followers": null,
-  "watchers": 12549
+  "watchers": 12547
  },
  "reppo": {
   "categories": [
@@ -5749,47 +5853,53 @@
   "twitter_followers": null,
   "watchers": 151594
  },
- "spacex-backpack-securities": {
+ "spark-2": {
   "categories": [
-   "Tokenized Assets",
-   "Solana Ecosystem",
-   "Tokenized Stocks",
-   "Real World Assets (RWA)",
-   "Backpack Securities Ecosystem"
+   "Decentralized Finance (DeFi)",
+   "Lending/Borrowing Protocols",
+   "Ethereum Ecosystem",
+   "Stablecoin Issuer",
+   "Binance HODLer Airdrops",
+   "Governance"
   ],
   "cex": [
-   "Byreal",
-   "Manifest",
-   "ZeroFi"
+   "Biconomy.com",
+   "BigONE",
+   "Binance",
+   "BingX",
+   "BitDelta",
+   "BitKan",
+   "Bitget",
+   "Bitlo",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo"
   ],
-  "cex_count": 3,
-  "chat": null,
+  "cex_count": 39,
+  "chat": "https://paragraph.com/@spark-11",
   "commits_4w": null,
-  "description": "Unlike perps or synthetic derivatives that merely track price movements, the $SPCX token represents absolute, uncompromising tangible ownership. At the core of this project is a strict, fully collateralized framework. Every single $SPCX token in circulation is directly backed by one authentic, real-world share of SpaceX stock. Mint and redeemable on Backpack Securities, only on Solana via Sunrise.",
+  "description": "Spark is an onchain capital allocator, with $3.86B deployed across DeFi, CeFi, and RWA. It unlocks capital efficiency at scale, auto-balancing allocations based on market conditions while maintaining a conservative risk profile. Spark was created to solve DeFi\u2019s core inefficiencies: fragmented liquidity, unstable yields, and idle stablecoin capital. It acts as a two-sided capital allocator\u2014borrowing from Sky\u2019s $6.5B+ reserves and deploying across DeFi, CeFi, and RWAs to provide deep, consistent liquidity. This yield is packaged into products like sUSDS and sUSDC, offering users programmable, fee-free income. Rather than competing with protocols, Spark powers them as the liquidity and yield infrastructure for onchain finance.\n\nAccess to Deep, Scalable Liquidity: Spark taps into Sky\u2019s $6.5B+ stablecoin reserves, enabling large-scale capital deployment across DeFi, CeFi, and RWAs. User-Friendly Yield Products: Yield is delivered through stablecoins like sUSDS and sUSDC\u2014fully composable, fee-free, and available across chains.\n\nSparkLend: A stablecoin lending market. Unlike other lending protocols where rates fluctuate based on utilization or loan size, SparkLend offers governance-defined rates that do not vary based on those factors. This is made possible by Spark\u2019s Liquidity Layer (SLL), which supplies consistent stablecoin liquidity to the protocol.\n\nSpark Savings: A product for earning yield on stablecoins like USDC, and USDS (and soon, USDT) by converting them into yield-bear",
   "dex": [
-   "Meteora",
-   "Orca",
-   "Pancakeswap V3 (Solana)",
-   "PumpSwap",
-   "Raydium (CLMM)"
+   "Uniswap V4 (Ethereum)"
   ],
-  "discord": null,
-  "explorer": "https://orbmarkets.io/token/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-  "fetched": "2026-12-08T03:13:31.899287+00:00",
+  "discord": "https://discord.com/invite/sparkfinance",
+  "explorer": "https://etherscan.io/token/0xc20059e0317DE91738d13af027DfC4a50781b066",
+  "fetched": "2026-12-11T07:12:22.478084+00:00",
   "genesis": null,
   "github": null,
-  "homepage": "https://backpack.exchange/stocks/SPCX",
+  "homepage": "https://spark.finance/",
   "platforms": [
-   "solana"
+   "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
-  "twitter": null,
+  "twitter": "https://x.com/sparkfinance",
   "twitter_followers": null,
-  "watchers": 665
+  "watchers": 8666
  },
  "ssv-network": {
   "categories": [
@@ -6194,7 +6304,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xA1313eb9f3A445606D9583bcAc3ebeB56a858279",
-  "fetched": "2026-12-10T00:45:40.037739+00:00",
+  "fetched": "2026-12-11T07:14:54.889633+00:00",
   "genesis": null,
   "github": "https://github.com/src-company/tacit",
   "homepage": "https://tacit.finance",
@@ -6208,7 +6318,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tacitfi",
   "twitter_followers": null,
-  "watchers": 427
+  "watchers": 426
  },
  "test-3": {
   "categories": [
@@ -6444,6 +6554,45 @@
   "twitter": "https://x.com/UMAprotocol",
   "twitter_followers": null,
   "watchers": 34562
+ },
+ "unit-00-rei": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "AI Applications",
+   "AI Agent Launchpad",
+   "AI Framework",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "0xReisearch is a dynamic collective of AI and crypto enthusiasts committed to revolutionizing the intersection of artificial intelligence and blockchain. Our mission is to pioneer innovative methods for integrating neural architectures into blockchain ecosystems, with a primary focus on the Ethereum Virtual Machine (EVM). By addressing the challenges of merging AI's complexity with blockchain's deterministic nature, we aim to unlock new possibilities for scalable, efficient, and impactful applications. Through cutting-edge research and development, we are redefining how intelligence and decentralization converge, shaping the future of the AI x Blockchain landscape.",
+  "dex": [
+   "Aerodrome Slipstream 2",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": "https://discord.com/invite/reilabs",
+  "explorer": "https://basescan.org/token/0x6B2504A03ca4D43d0D73776F6aD46dAb2F2a4cFD",
+  "fetched": "2026-12-11T07:11:15.997753+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://reilabs.org/",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/reiportal",
+  "telegram_users": null,
+  "twitter": "https://x.com/rei_labs",
+  "twitter_followers": null,
+  "watchers": 5162
  },
  "usual": {
   "categories": [
@@ -6772,7 +6921,7 @@
   ],
   "discord": null,
   "explorer": "http://etherscan.io/token/0x1d71ffe68520ea660bf7ef453d02345dffd9775a",
-  "fetched": "2026-12-10T00:43:07.563188+00:00",
+  "fetched": "2026-12-11T07:12:28.968658+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.wojakcoin.lol/",
@@ -6780,13 +6929,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": 80.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/SecondWojak",
   "twitter_followers": null,
-  "watchers": 1360
+  "watchers": 1380
  },
  "woo-network": {
   "categories": [
@@ -7164,7 +7313,7 @@
   ],
   "discord": "https://discord.com/invite/fJM9cHuvvB",
   "explorer": "https://solscan.io/token/ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
-  "fetched": "2026-12-08T07:47:28.609324+00:00",
+  "fetched": "2026-12-11T07:14:48.379296+00:00",
   "genesis": null,
   "github": "https://github.com/Zebec-protocol",
   "homepage": "https://zebec.io/",
@@ -7172,13 +7321,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 25.0,
   "stars": null,
   "telegram": "https://t.me/zebecprotocol",
   "telegram_users": null,
   "twitter": "https://x.com/Zebec_HQ",
   "twitter_followers": null,
-  "watchers": 21588
+  "watchers": 21598
  },
  "zentry": {
   "categories": [
@@ -7220,7 +7369,7 @@
   ],
   "discord": "https://discord.gg/zentryofficial",
   "explorer": "https://etherscan.io/token/0xdbb7a34bf10169d6d2d0d02a6cbb436cf4381bfa",
-  "fetched": "2026-12-09T21:16:26.641377+00:00",
+  "fetched": "2026-12-11T07:14:45.194364+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://zentry.com",
