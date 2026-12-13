@@ -103,7 +103,7 @@
   ],
   "discord": "https://discord.across.to/",
   "explorer": "https://etherscan.io/token/0x44108f0223a3c3028f5fe7aec7f9bb2e66bef82f",
-  "fetched": "2026-12-12T01:00:34.131456+00:00",
+  "fetched": "2026-12-13T05:46:37.155270+00:00",
   "genesis": null,
   "github": "https://github.com/across-protocol",
   "homepage": "https://across.to/",
@@ -114,7 +114,7 @@
    "optimistic-ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -216,62 +216,6 @@
   "twitter": "https://x.com/aeonframework",
   "twitter_followers": null,
   "watchers": 392
- },
- "aethir": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Infrastructure",
-   "Solana Ecosystem",
-   "Arbitrum Ecosystem",
-   "Impossible Finance Launchpad",
-   "Ethereum Ecosystem",
-   "DePIN",
-   "Animoca Brands Portfolio",
-   "Binance Alpha Spotlight"
-  ],
-  "cex": [
-   "BTSE",
-   "BVOX",
-   "BYDFi",
-   "Biconomy.com",
-   "BigONE",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bithumb",
-   "Bitkub",
-   "Bitrue",
-   "Bitunix"
-  ],
-  "cex_count": 47,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Aethir is the only Enterprise-grade AI-focused GPU-as-a-service provider in the market. It\u2019s a decentralized cloud computing infrastructure allows GPU providers (containers) to meet Enterprise clients who need powerful H100\u2019s chips for professional AI/ML tasks. \n\nAethir also support cloud gaming clients with their virtual computing phones and GPU's with contracts with the world\u2019s largest telecommunication company. Everything within Aethir ecosystem will be decentralized and community-owned.",
-  "dex": [
-   "Meteora DAMM V2",
-   "Uniswap V3 (Arbitrum One)",
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Arbitrum)"
-  ],
-  "discord": "https://discord.com/invite/aethircloud",
-  "explorer": "https://etherscan.io/token/0xbe0ed4138121ecfc5c0e56b40517da27e6c5226b",
-  "fetched": "2026-12-10T00:46:49.897207+00:00",
-  "genesis": null,
-  "github": "https://github.com/AethirCloud",
-  "homepage": "https://www.aethir.com/",
-  "platforms": [
-   "arbitrum-one",
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/aethir_cloud",
-  "telegram_users": null,
-  "twitter": "https://x.com/AethirCloud",
-  "twitter_followers": null,
-  "watchers": 42655
  },
  "aevo-exchange": {
   "categories": [
@@ -404,7 +348,7 @@
   ],
   "discord": "https://discord.com/invite/anyoneprotocol",
   "explorer": "https://etherscan.io/token/0xfeac2eae96899709a43e252b6b92971d32f9c0f9",
-  "fetched": "2026-12-12T03:53:37.015698+00:00",
+  "fetched": "2026-12-13T05:44:11.256084+00:00",
   "genesis": null,
   "github": "https://github.com/anyone-protocol",
   "homepage": "https://anyone.io/",
@@ -414,13 +358,122 @@
    "peaq"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/anyoneprotocol",
   "telegram_users": null,
   "twitter": "https://x.com/AnyoneFDN",
   "twitter_followers": null,
-  "watchers": 36566
+  "watchers": 36565
+ },
+ "aixbt": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Solana Ecosystem",
+   "Meme",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "AI Meme",
+   "AI Agents",
+   "Virtuals Protocol Ecosystem",
+   "Binance Alpha Spotlight",
+   "DeFAI",
+   "Base Native"
+  ],
+  "cex": [
+   "BVOX",
+   "BYDFi",
+   "Biconomy.com",
+   "Binance",
+   "Binance US",
+   "BingX",
+   "Bit2Me",
+   "BitKan",
+   "Bitkub",
+   "Bitlo",
+   "Bitrue",
+   "Bittime"
+  ],
+  "cex_count": 38,
+  "chat": null,
+  "commits_4w": null,
+  "description": "AIXBT is an AI agent and driven crypto market intelligence platform designed to provide token holders with a strategic edge in the rapidly evolving crypto space. Leveraging advanced narrative detection and alpha-focused analysis, AIXBT automates the process of tracking and interpreting market trends, helping users gain actionable insights. This project emphasizes integrating various data sources and platforms for comprehensive analysis and decision-making.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "PancakeSwap V3 (Base)",
+   "Raydium",
+   "Uniswap V2 (Base)",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/token/0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
+  "fetched": "2026-12-13T05:42:47.691206+00:00",
+  "genesis": null,
+  "github": "https://github.com/aixbt",
+  "homepage": "https://aixbt.tech",
+  "platforms": [
+   "base",
+   "ethereum",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/aixbtportal",
+  "telegram_users": null,
+  "twitter": "https://x.com/aixbt_agent",
+  "twitter_followers": null,
+  "watchers": 38434
+ },
+ "altura": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Infrastructure",
+   "NFT",
+   "BNB Chain Ecosystem",
+   "NFT Marketplace",
+   "Base Ecosystem",
+   "Gaming Platform",
+   "Made in USA",
+   "Gaming Marketplace",
+   "Base Native"
+  ],
+  "cex": [
+   "BingX",
+   "Gate",
+   "HTX",
+   "KuCoin",
+   "LBank",
+   "MEXC"
+  ],
+  "cex_count": 6,
+  "chat": null,
+  "commits_4w": null,
+  "description": "What is Altura (ALU)?\n\nAltura is revolutionizing the gaming industry by making it easy to build, scale, and monetize Web3 and AI-powered games. By combining blockchain technology with cutting-edge artificial intelligence, Altura enables developers to create immersive gaming experiences with intelligent non-player characters (NPCs) and dynamic in-game assets.\n\nWhy use Altura?\n\nSimplify Web3 and AI Integration: Implementing blockchain and AI technologies can be complex and time-consuming. Altura's developer-friendly APIs and SDKs simplify this process, allowing you to deploy your Web3 stack and integrate AI features efficiently.\n\nSave Time and Resources: Altura's solutions help reduce development costs and streamline your process, so you can focus on building and enhancing your game.\n\nConnect with a Vibrant Community: Promote your game to a large audience of gamers, developers, and Web3 enthusiasts through Altura's marketplace and community tools. List and sell your NFTs where thousands of players buy, sell, and trade daily.\n\nBuild with Confidence: Altura's built-in authentication tools and support for multiple blockchains and NFT standards help you build a secure and trustworthy NFT economy for your game.",
+  "dex": [
+   "BabySwap",
+   "Biswap",
+   "PancakeSwap (v2)"
+  ],
+  "discord": "https://discord.gg/GgQWeK8jmS",
+  "explorer": "https://bscscan.com/token/0x8263cd1601fe73c066bf49cc09841f35348e3be0",
+  "fetched": "2026-12-13T05:46:33.904226+00:00",
+  "genesis": null,
+  "github": "https://github.com/alturanft",
+  "homepage": "https://www.altura.com/",
+  "platforms": [
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": "https://www.reddit.com/r/AlturaNFT/",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/AlturaGaming",
+  "telegram_users": null,
+  "twitter": "https://x.com/altura",
+  "twitter_followers": null,
+  "watchers": 113388
  },
  "anonymous-cat": {
   "categories": [
@@ -898,7 +951,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x72eff1574f9042adaea5a9832a182735fcd97777#transactions",
-  "fetched": "2026-12-11T16:38:04.357529+00:00",
+  "fetched": "2026-12-13T05:41:41.269047+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://flap.sh/bnb/0x72EfF1574f9042ADaeA5A9832A182735fcD97777",
@@ -906,7 +959,7 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/LuckySheep2027",
   "telegram_users": null,
@@ -1207,6 +1260,66 @@
   "twitter_followers": null,
   "watchers": 324
  },
+ "cookie": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Marketing",
+   "Analytics",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "Animoca Brands Portfolio",
+   "Base Ecosystem",
+   "AI Agents",
+   "Binance Alpha Spotlight",
+   "InfoFi",
+   "Governance",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "BTSE",
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "BloFin"
+  ],
+  "cex_count": 31,
+  "chat": "https://docs.cookie.community/cookie-dao",
+  "commits_4w": null,
+  "description": "Cookie DAO is the largest AI agents index and a data layer for AI and humans. It created crypto\u2019s first AI Agents index, [cookie.fun](http://cookie.fun/), giving investors and traders a top-level overview of the AI agents market. It eliminates the need to blindly invest in hundreds of new AI agents by providing data that allows for informed and targeted investments. Real-time analytics make powerful decision-making easier and safer for traders to laser-pick the most promising agents to invest in or spot market and sentiment shifts in real time.\n\nBased on 7TB of live data feeds, Cookie DAO is building the primary infrastructure for AI agents-driven reality. Cookie DAO is the first project on the market to aggregate and index live data of all AI agents, presenting it in human\u2014and AI-friendly formats\u2014index dashboards and agent APIs.\n\nCookie DAO is powered by the COOKIE token, which guarantees that Cookie DAO keeps gathering and indexing the growing amount of AI agent data. It is a utility token that that grants access to the token-gated sections of the [cookie.fun](http://cookie.fun) index and is required for AI agents that plug into the Cookie DAO APIs.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Aerodrome Slipstream 3",
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": "https://discord.com/invite/XKhHrHtSHK",
+  "explorer": "https://bscscan.com/token/0xc0041ef357b183448b235a8ea73ce4e4ec8c265f",
+  "fetched": "2026-12-13T05:42:57.353353+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.cookie.fun/",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/cookie_dao",
+  "telegram_users": null,
+  "twitter": "https://x.com/cookiedotfun",
+  "twitter_followers": null,
+  "watchers": 33258
+ },
  "coq-inu": {
   "categories": [
    "Smart Contract Platform",
@@ -1369,7 +1482,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump",
-  "fetched": "2026-12-10T13:55:19.535262+00:00",
+  "fetched": "2026-12-13T05:42:44.477598+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://daddysuniversity.com/",
@@ -1384,52 +1497,6 @@
   "twitter": null,
   "twitter_followers": null,
   "watchers": 10098
- },
- "daydreams": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Solana Ecosystem",
-   "Base Ecosystem",
-   "Starknet Ecosystem",
-   "AI Agents",
-   "Pump.fun Ecosystem",
-   "AI Applications",
-   "AI Framework",
-   "x402 Ecosystem",
-   "Base Native"
-  ],
-  "cex": [
-   "Ekubo (Starknet)",
-   "KCEX"
-  ],
-  "cex_count": 2,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Daydreams is a generative agent library for playing anything onchain. It is chain agnostic and can be used to perform onchain tasks - including play any onchain game - by simply injecting context. \n\nDaydreams is MIT Licensed, and built by developers with deep expertise in gaming and blockchain infrastructure. The library is chain agnostic, agent framework agnostic and game agnostic. You will be able to plug and play any game or agent framework into Daydreams.\n\nIt is designed to be as lite as possible. Keep it simple and powerful.",
-  "dex": [
-   "Aerodrome SlipStream",
-   "Meteora",
-   "Raydium"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump",
-  "fetched": "2026-12-10T00:43:20.497656+00:00",
-  "genesis": null,
-  "github": "https://github.com/daydreamsai/daydreams",
-  "homepage": "https://www.daydreams.systems",
-  "platforms": [
-   "base",
-   "solana",
-   "starknet"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/+kGzGMRvsQhY5Njg0",
-  "telegram_users": null,
-  "twitter": "https://x.com/daydreamsagents",
-  "twitter_followers": null,
-  "watchers": 1364
  },
  "deapcoin": {
   "categories": [
@@ -1629,7 +1696,7 @@
   ],
   "discord": "https://discord.gg/dusk-official",
   "explorer": "https://apps.dusk.network/explorer/",
-  "fetched": "2026-12-12T00:56:46.267950+00:00",
+  "fetched": "2026-12-13T05:47:40.446499+00:00",
   "genesis": null,
   "github": "https://github.com/dusk-network/dusk-blockchain",
   "homepage": "https://dusk.network/",
@@ -1638,66 +1705,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/DuskNetwork/",
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/DuskNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/DuskFoundation",
   "twitter_followers": null,
   "watchers": 32068
- },
- "eigenlayer": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Infrastructure",
-   "Ethereum Ecosystem",
-   "Base Ecosystem",
-   "Data Availability",
-   "Restaking",
-   "Polychain Capital Portfolio",
-   "AI Framework",
-   "Made in USA",
-   "x402 Ecosystem"
-  ],
-  "cex": [
-   "Aivora Exchange",
-   "BTCC",
-   "BTSE",
-   "BVOX",
-   "Biconomy.com",
-   "BigONE",
-   "Binance",
-   "Binance US",
-   "BingX",
-   "Bit2Me",
-   "BitKan",
-   "Bitazza"
-  ],
-  "cex_count": 63,
-  "chat": "https://www.youtube.com/@EigenLayer",
-  "commits_4w": null,
-  "description": "Renzo is a restaking protocol that abstracts and manages AVS strategies for Liquid Restaking Tokens (LRTs), making Ethereum and Solana restaking ezpz and accessible to everyone. The products $ezETH, $pzETH, and $ezSOL serve as interfaces to the EigenLayer, Symbiotic, and Jito Network ecosystems, respectively. Renzo's mission is to make restaking easy and accessible to everyone while abstracting the complexity away from the end user.",
-  "dex": [
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": "https://discord.gg/eigenlayer",
-  "explorer": "https://etherscan.io/token/0xec53bF9167f50cDEB3Ae105f56099aaaB9061F83",
-  "fetched": "2026-12-10T00:45:36.856711+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.eigencloud.xyz/",
-  "platforms": [
-   "base",
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/eigenlayer",
-  "twitter_followers": null,
-  "watchers": 29605
  },
  "espresso": {
   "categories": [
@@ -2697,7 +2711,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xbe82f76637dba2c114c41df856c2c51e522e2cb8",
-  "fetched": "2026-12-12T00:59:22.590504+00:00",
+  "fetched": "2026-12-13T05:46:27.496158+00:00",
   "genesis": null,
   "github": null,
   "homepage": null,
@@ -2711,7 +2725,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 26
+  "watchers": 27
  },
  "keyboard-cat-base": {
   "categories": [
@@ -2737,7 +2751,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x9a26f5433671751c3276a065f57e5a02d2817973",
-  "fetched": "2026-12-10T22:52:48.752306+00:00",
+  "fetched": "2026-12-13T05:42:50.901549+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://keyboardcat.fun",
@@ -2916,7 +2930,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
-  "fetched": "2026-12-12T00:56:36.377397+00:00",
+  "fetched": "2026-12-13T05:41:38.060490+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.knotsstonk.com/",
@@ -2930,7 +2944,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/KnotsOnStonk",
   "twitter_followers": null,
-  "watchers": 468
+  "watchers": 471
  },
  "kryll": {
   "categories": [
@@ -3051,7 +3065,7 @@
   ],
   "discord": "https://discord.gg/e92uH2xNyx",
   "explorer": "https://arbiscan.io/token/0x11e969e9b3f89cb16d686a03cd8508c9fc0361af",
-  "fetched": "2026-12-11T08:20:11.060462+00:00",
+  "fetched": "2026-12-13T05:44:00.785014+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.lavanet.xyz/",
@@ -3067,7 +3081,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/lavanetxyz",
   "twitter_followers": null,
-  "watchers": 3594
+  "watchers": 3593
  },
  "lisk": {
   "categories": [
@@ -3482,7 +3496,7 @@
   ],
   "discord": "https://discord.com/invite/JYqDYMu76e",
   "explorer": "https://etherscan.io/token/0x0f3a12b78fee11ee088e454a0547bdbc5a253a6d",
-  "fetched": "2026-12-12T00:57:52.954002+00:00",
+  "fetched": "2026-12-13T05:44:07.790927+00:00",
   "genesis": null,
   "github": "https://github.com/MerlinLayer2",
   "homepage": "https://merlinchain.io/",
@@ -3591,6 +3605,56 @@
   "twitter": "https://x.com/mindnetwork_xyz",
   "twitter_followers": null,
   "watchers": 3917
+ },
+ "mira-3": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "AI Framework",
+   "Base Native"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "BtcTurk | Kripto",
+   "Gate",
+   "Hibt",
+   "KCEX",
+   "Kraken",
+   "KuCoin",
+   "MEXC"
+  ],
+  "cex_count": 15,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Mira is the decentralized verification network that makes AI outputs trustworthy. By transforming AI-generated content into verifiable claims and using blockchain consensus across multiple AI models, Mira eliminates the need for human verification. This breakthrough enables AI to operate autonomously in high-stakes domains like healthcare, finance, and legal services. With over 1M users across ecosystem apps like Klok and Learnrite, Mira is building the essential trust layer for the AI revolution.",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": "https://discord.com/invite/mira-network",
+  "explorer": "https://basescan.org/token/0x7AaFD31a321d3627b30A8e2171264B56852187fe",
+  "fetched": "2026-12-13T05:45:17.831116+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://mira.network/",
+  "platforms": [
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/1",
+  "telegram_users": null,
+  "twitter": "https://x.com/miranetwork",
+  "twitter_followers": null,
+  "watchers": 2253
  },
  "momentum-3": {
   "categories": [
@@ -3764,7 +3828,7 @@
   ],
   "discord": "https://discord.com/invite/natix-network-811964821000028160",
   "explorer": "https://solscan.io/token/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
-  "fetched": "2026-12-12T00:59:15.983914+00:00",
+  "fetched": "2026-12-13T05:44:14.453186+00:00",
   "genesis": null,
   "github": "https://github.com/natixnetwork",
   "homepage": "https://www.natix.network/",
@@ -3772,7 +3836,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/NATIXNetwork",
   "telegram_users": null,
@@ -3912,10 +3976,8 @@
    "Real World Assets (RWA)",
    "Yield-Bearing Stablecoin"
   ],
-  "cex": [
-   "Manifest"
-  ],
-  "cex_count": 1,
+  "cex": [],
+  "cex_count": 0,
   "chat": null,
   "commits_4w": null,
   "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
@@ -3926,7 +3988,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-  "fetched": "2026-12-12T01:00:29.041448+00:00",
+  "fetched": "2026-12-13T05:46:30.693676+00:00",
   "genesis": null,
   "github": "https://github.com/onre-finance",
   "homepage": "https://onre.finance",
@@ -3935,13 +3997,62 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/onrefinance",
   "twitter_followers": null,
   "watchers": 426
+ },
+ "openeden": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "Real World Assets (RWA)",
+   "RWA Protocol"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "Bitunix",
+   "Bitvavo",
+   "BloFin",
+   "Coinone"
+  ],
+  "cex_count": 22,
+  "chat": null,
+  "commits_4w": null,
+  "description": "OpenEden offers 24/7, on-chain access to tokenized US Treasury securities for Web3 CFOs, DAO treasury managers, and buy-side institutional investors seeking low-risk, highly liquid crypto cash management solutions.\n\nWe are the first tokenized real-world asset (RWA) issuer to receive a Moody's \"A-bf\" bond fund rating. Since launching in early 2023, OpenEden has already become the largest issuer of tokenied US Treasuries in Asia and Europe.\n\nAs part of our end-to-end tokenization stack, OpenEden is directly involved through its licensed investment management entity which manages its BVI-registered professional fund, which issues the $TBILL tokens and custodises the underlying assets with licensed third party custodians.  ",
+  "dex": [
+   "Uniswap V3 (BSC)",
+   "Uniswap V4 (BSC)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x235B6fe22B4642aDa16D311855c49Ce7DE260841",
+  "fetched": "2026-12-13T05:41:34.826412+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://openeden.com/",
+  "platforms": [
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 60.0,
+  "stars": null,
+  "telegram": "https://t.me/openeden",
+  "telegram_users": null,
+  "twitter": "https://x.com/OpenEden_X",
+  "twitter_followers": null,
+  "watchers": 2533
  },
  "orbs": {
   "categories": [
@@ -4314,57 +4425,6 @@
   "twitter": "https://x.com/ponkehq",
   "twitter_followers": null,
   "watchers": 147705
- },
- "power-ledger": {
-  "categories": [
-   "Energy",
-   "Ethereum Ecosystem",
-   "DePIN",
-   "Alleged SEC Securities",
-   "Energi Ecosystem",
-   "GMCI DePIN Index",
-   "Blockchain Capital Portfolio",
-   "GMCI Index"
-  ],
-  "cex": [
-   "BTC Markets",
-   "BTCC",
-   "Biconomy.com",
-   "Binance",
-   "BitKan",
-   "Bitkub",
-   "Bitrue",
-   "Bittime",
-   "Bitvavo",
-   "BloFin",
-   "Coinbase Exchange",
-   "Crypto.com Exchange"
-  ],
-  "cex_count": 23,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Powerledger (POWR) is a technology company that builds software for distributed and decentralised energy markets for a sustainable future. It has developed a blockchain-based platform that enables the tracking and trading of energy, flexibility services and environmental commodities. Its goal is to provide the platform for a fully modernised, market-driven grid that offers consumers a choice in their energy while driving the democratisation of power.\nHeadquartered in Zug, Switzerland, Powerledger operates in more than 10 countries. Powerledger operates on two blockchain layers; the POWR token is issued on Ethereum as an ERC-20 token, and the Powerledger blockchain - a native Solana based blockchain to process energy transactions on a more scalable network. \n\n\nThe POWR token is an ERC-20 token that acts as a licence required for businesses such as; utilities, renewable energy operators, microgrids, companies committed to 100% renewable energy and property developers to access Powerledger\u2019s platform, and will be able to be used to pay for transactions on the Powerledger blockchain in future. In 2015, 30 countries had reached grid parity, meaning that the price of solar-generated energy was equal to or less than the cost of local retail electricity. Powerledger combines renewable energy and blockchain technology to offer energy solutions that are cheaper and more sustainable than traditional energy alternatives.\n\n\nPowerledger was founded in 2016 to solve a pressing problem: Ener",
-  "dex": [
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x595832f8fc6bf59c85c527fec3740a1b7a361269",
-  "fetched": "2026-12-10T00:46:56.359904+00:00",
-  "genesis": "2017-06-03",
-  "github": "https://github.com/PowerLedger",
-  "homepage": "https://powerledger.io/",
-  "platforms": [
-   "energi",
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/PowerLedger/",
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/powerledger",
-  "telegram_users": null,
-  "twitter": "https://x.com/PowerLedger_io",
-  "twitter_followers": null,
-  "watchers": 21644
  },
  "propy": {
   "categories": [
@@ -4837,7 +4897,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/address/0x72934CD27C70F69C55371EE5C744b27A758882E2",
-  "fetched": "2026-12-12T00:56:49.595804+00:00",
+  "fetched": "2026-12-13T05:42:54.135989+00:00",
   "genesis": null,
   "github": "https://github.com/saturn-organization",
   "homepage": "https://saturn.credit/",
@@ -4848,13 +4908,13 @@
    "x-layer"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": 62.5,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/saturn_credit",
   "twitter_followers": null,
-  "watchers": 310
+  "watchers": 353
  },
  "semicon-bull-3x-etf-bstocks-tokenized-stock": {
   "categories": [
@@ -5128,10 +5188,10 @@
    "BingX",
    "BitKan",
    "Bitget",
+   "Bitkub",
    "Bitlo",
    "Bitrue",
-   "Bittime",
-   "Bitunix"
+   "Bittime"
   ],
   "cex_count": 38,
   "chat": null,
@@ -5143,7 +5203,7 @@
   ],
   "discord": "https://discord.com/invite/eDXSP9R",
   "explorer": "https://etherscan.io/token/0x9d65ff81a3c488d585bbfb0bfe3c7707c7917f54",
-  "fetched": "2026-12-12T00:57:59.496927+00:00",
+  "fetched": "2026-12-13T05:45:21.010086+00:00",
   "genesis": null,
   "github": "https://github.com/ssvlabs",
   "homepage": "https://ssv.network/",
@@ -5151,53 +5211,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 75.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/ssv_network",
   "twitter_followers": null,
   "watchers": 10233
- },
- "starpower": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "DePIN",
-   "Binance Alpha Spotlight",
-   "Binance Wallet IDO"
-  ],
-  "cex": [
-   "Aster",
-   "KCEX",
-   "Metric (BSC)"
-  ],
-  "cex_count": 3,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V3 (BSC)"
-  ],
-  "discord": "https://discord.com/invite/starpowernetwork",
-  "explorer": "https://solscan.io/token/STARqri3xhy6Pyv1EpgdjkPDVcs9FncKcaEP6527krs",
-  "fetched": "2026-12-10T00:46:53.129896+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.starpower.world/",
-  "platforms": [
-   "binance-smart-chain",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 0.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/starpowerworld",
-  "twitter_followers": null,
-  "watchers": 369
  },
  "status": {
   "categories": [
@@ -5443,7 +5463,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/account/74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
-  "fetched": "2026-12-12T05:37:27.609265+00:00",
+  "fetched": "2026-12-13T05:46:24.301453+00:00",
   "genesis": null,
   "github": "https://github.com/kyegomez/swarms",
   "homepage": "https://swarms.world/",
@@ -5451,7 +5471,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -5889,7 +5909,7 @@
    "Koinpark",
    "Kraken"
   ],
-  "cex_count": 21,
+  "cex_count": 20,
   "chat": null,
   "commits_4w": null,
   "description": "Velvet Capital is a social trading terminal for non-custodial crypto trading \u2014 spot, perpetual futures (perps) and yield strategies on Robinhood Chain, Solana, Base, BNB Chain, Ethereum, Hyperliquid, Ink, Monad, Sonic and other chains. Its social layer includes a wallet tracker for following top traders and smart-money flows, alongside AI trading agent for token research and onchain analysis. Trades route through aggregated DEX liquidity with MEV protection and advanced order types (limit orders, TP/SL), executing from users' own wallets. ",
@@ -5903,7 +5923,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x8b194370825E37b33373e74A41009161808C1488",
-  "fetched": "2026-12-12T03:53:27.404178+00:00",
+  "fetched": "2026-12-13T05:44:04.465899+00:00",
   "genesis": null,
   "github": "https://github.com/Velvet-Capital",
   "homepage": "https://www.velvet.capital/",
@@ -5912,13 +5932,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/velvetcapital",
   "telegram_users": null,
   "twitter": "https://x.com/velvet_capital",
   "twitter_followers": null,
-  "watchers": 4887
+  "watchers": 4888
  },
  "venus": {
   "categories": [
