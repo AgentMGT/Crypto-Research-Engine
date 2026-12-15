@@ -200,7 +200,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xBf8E8f0e8866a7052F948C16508644347c57aba3",
-  "fetched": "2026-12-14T05:17:08.144918+00:00",
+  "fetched": "2026-12-15T05:21:11.969894+00:00",
   "genesis": null,
   "github": "https://github.com/aeonfun/aeon",
   "homepage": "https://www.aeon.fun/",
@@ -714,15 +714,15 @@
    "Coinbase Exchange",
    "Crypto.com Exchange",
    "Gate",
-   "HTX",
    "KuCoin",
    "MEXC",
    "Mudrex",
    "Near Intents",
    "Rhea Finance",
-   "Trisolaris"
+   "Trisolaris",
+   "WhiteBIT"
   ],
-  "cex_count": 13,
+  "cex_count": 12,
   "chat": null,
   "commits_4w": null,
   "description": "Aurora is an EVM built on the NEAR Protocol, delivering a turn-key solution for developers to operate their apps on an Ethereum-compatible, high-throughput, scalable and future-safe platform, with low transaction costs for their users.",
@@ -731,7 +731,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-14T05:19:22.027230+00:00",
+  "fetched": "2026-12-15T05:21:15.190022+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -829,7 +829,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xb2000000000000000000004c27f6523082f41d01",
-  "fetched": "2026-12-12T03:49:52.066475+00:00",
+  "fetched": "2026-12-15T05:19:52.346670+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://basecatonbase.com",
@@ -837,13 +837,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/basecatonbase",
   "telegram_users": null,
   "twitter": "https://x.com/BasecatOnBase",
   "twitter_followers": null,
-  "watchers": 1032
+  "watchers": 1035
  },
  "bio-protocol": {
   "categories": [
@@ -1053,49 +1053,6 @@
   "twitter": "https://x.com/SolClaudia_",
   "twitter_followers": null,
   "watchers": 304
- },
- "clearpool-2": {
-  "categories": [
-   "Ethereum Ecosystem"
-  ],
-  "cex": [
-   "Biconomy.com",
-   "Bitget",
-   "Bitunix",
-   "Bybit",
-   "KCEX",
-   "KuCoin",
-   "MEXC",
-   "OrangeX",
-   "Ourbit",
-   "Upbit",
-   "WEEX",
-   "XT.COM"
-  ],
-  "cex_count": 12,
-  "chat": "https://clearpool.medium.com/",
-  "commits_4w": null,
-  "description": "Clearpool is an institutional credit marketplace that connects lenders with vetted institutional borrowers through on-chain vaults. Currently on EVM, Ripple has committed a significant investment to make Clearpool the flagship lending market on the XRP Ledger.\n\nEach vault is an independent market with a risk curator, who underwrites borrowers off-chain, structures legal agreements and monitors repayments. Lenders deposit stablecoins and earn yield from professional trading firms and stablecoin enabled Fintechs.\n\nProducts include credit vaults (including revolving credit lines for fintech and payments companies), the Treasury Pool backed by short-term U.S. Treasury bills, X-Pool for delta-neutral fund strategies, and Clearpool Prime, a permissioned environment for KYC/AML-verified counterparties. \n\nClearpool runs on Ethereum and other EVM networks and is extending to the XRP Ledger. \n\nCLEAR is the protocol\u2019s governance and utility token.",
-  "dex": [
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.com/invite/YYzxscA4nu",
-  "explorer": "https://etherscan.io/token/0x5200f539478F58D9aEA962095ba3b16b5e550E00",
-  "fetched": "2026-12-12T00:58:02.941319+00:00",
-  "genesis": null,
-  "github": "https://github.com/clearpool-finance",
-  "homepage": "https://clearpool.finance/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/ClearpoolFin",
-  "twitter_followers": null,
-  "watchers": 320
  },
  "clore-ai": {
   "categories": [
@@ -1533,7 +1490,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump",
-  "fetched": "2026-12-13T05:42:44.477598+00:00",
+  "fetched": "2026-12-15T05:19:45.959319+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://daddysuniversity.com/",
@@ -1687,41 +1644,6 @@
   "twitter": "https://x.com/dogwifcoin",
   "twitter_followers": null,
   "watchers": 118950
- },
- "dogwifjob": {
-  "categories": [
-   "Solana Ecosystem",
-   "Meme",
-   "Dog-Themed",
-   "Solana Meme",
-   "Pump.fun Ecosystem"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "PumpSwap",
-   "Raydium"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
-  "fetched": "2026-12-12T00:55:33.032616+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://dogwifjob.com/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/dogwifjob",
-  "telegram_users": null,
-  "twitter": "https://x.com/dogwifjob_sol",
-  "twitter_followers": null,
-  "watchers": 52
  },
  "dowge": {
   "categories": [
@@ -1971,13 +1893,13 @@
    "Bitvavo",
    "Coinbase Exchange",
    "Crypto.com Exchange",
-   "Gemini",
    "HTX",
    "Hibt",
    "KCEX",
-   "Kraken"
+   "Kraken",
+   "KuCoin"
   ],
-  "cex_count": 22,
+  "cex_count": 21,
   "chat": null,
   "commits_4w": null,
   "description": "The ability to lend and borrow assets efficiently is a crucial feature of any financial system. In the world of traditional finance, this process is typically facilitated by trusted and permissioned third-parties such as banks, who connect people with a surplus of money to those who need access to it in the short term. In the world of decentralised finance (DeFi), trusted and permissioned third-parties are no longer needed; banks have been replaced by trustless and permissionless lending protocols running on the blockchain (1).\nAmong the first-generation of DeFi lending protocols are Compound (2) and Aave (3). These protocols provide users with access to lending and borrowing capabilities for a handful of the most liquid ERC20 tokens. However, these protocols were not designed to handle the risks associated with lending and borrowing illiquid or volatile assets and have therefore relied on a permissioned listing system to protect their users from the risks associated with such assets.\nConsequently, there remains significant unmet demand for lending and borrowing the long tail of crypto assets. On the lending side, users want to deposit tokens to earn yield and take leveraged long positions. On the borrowing side, users want to reduce their exposure to volatility and take leveraged short positions. Here, we present Euler: a permissionless lending protocol custom-built with an array of new features to help users lend and borrow more types of tokens than ever before.",
@@ -1988,7 +1910,7 @@
   ],
   "discord": "https://discord.com/invite/CdG97VSYGk",
   "explorer": "https://etherscan.io/token/0xd9fcd98c322942075a5c3860693e9f4f03aae07b",
-  "fetched": "2026-12-13T13:21:32.444081+00:00",
+  "fetched": "2026-12-15T05:23:28.374538+00:00",
   "genesis": null,
   "github": "https://github.com/euler-xyz",
   "homepage": "https://www.euler.finance/",
@@ -2005,7 +1927,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/eulerfinance",
   "twitter_followers": null,
-  "watchers": 7081
+  "watchers": 7085
  },
  "everipedia": {
   "categories": [
@@ -2358,6 +2280,57 @@
   "twitter_followers": null,
   "watchers": 17251
  },
+ "geodnet": {
+  "categories": [
+   "Gaming (GameFi)",
+   "Solana Ecosystem",
+   "Polygon Ecosystem",
+   "Play To Earn",
+   "DePIN",
+   "Pantera Capital Portfolio",
+   "Robotics"
+  ],
+  "cex": [
+   "Backpack Exchange ",
+   "Bithumb",
+   "Coinbase Exchange",
+   "Crypto.com Exchange",
+   "Gate",
+   "KCEX",
+   "MEXC",
+   "Upbit"
+  ],
+  "cex_count": 8,
+  "chat": "https://www.youtube.com/@GEODNET",
+  "commits_4w": null,
+  "description": "The Global Earth Observation Decentralized Network (GEODNET) is a decentralized network of Space Weather mining stations that report the real-time influence of the Sun\u2019s solar winds on the Global Navigation Satellite System (GNSS) signals.  This data is commonly used to accurately correct GNSS (GPS and other navigation satellite) signals to provide centimeter level positioning accuracy and improve absolute time accuracy to nano-second level. ",
+  "dex": [
+   "Meteora",
+   "Orca",
+   "Quickswap (v3)",
+   "Raydium (CLMM)",
+   "Uniswap V3 (Polygon)",
+   "Uniswap V4 (Polygon)"
+  ],
+  "discord": "https://discord.gg/geodnet",
+  "explorer": "https://polygonscan.com/token/0xac0f66379a6d7801d7726d5a943356a172549adb",
+  "fetched": "2026-12-15T05:23:38.097084+00:00",
+  "genesis": null,
+  "github": "https://github.com/geodnet",
+  "homepage": "https://geodnet.com/",
+  "platforms": [
+   "polygon-pos",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 55.56,
+  "stars": null,
+  "telegram": "https://t.me/geodnet",
+  "telegram_users": null,
+  "twitter": "https://x.com/GEODNET",
+  "twitter_followers": null,
+  "watchers": 10028
+ },
  "georgeplaysclashroyale": {
   "categories": [
    "Solana Ecosystem",
@@ -2378,7 +2351,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump",
-  "fetched": "2026-12-14T05:11:12.908374+00:00",
+  "fetched": "2026-12-15T05:19:49.163976+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pump.fun/coin/6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump",
@@ -2778,45 +2751,6 @@
   "twitter_followers": null,
   "watchers": 35785
  },
- "imo": {
-  "categories": [
-   "Tokenized Real Estate",
-   "Tokenized Assets",
-   "Solana Ecosystem",
-   "Real World Assets (RWA)",
-   "Base Ecosystem",
-   "Base Native"
-  ],
-  "cex": [
-   "Bitunix",
-   "MEXC"
-  ],
-  "cex_count": 2,
-  "chat": null,
-  "commits_4w": null,
-  "description": "IMO is a simple, modern and intuitive way to invest in real estate.\n\nThe project aims to enable individuals to benefit from passive monthly income, regardless of the amount invested and without having to provide their own funds. The democratization and expansion of IMO's crypto-money is contributing to the growth of the company, the assets it owns and thus the income it pays out.",
-  "dex": [
-   "Uniswap V3 (Base)"
-  ],
-  "discord": null,
-  "explorer": "https://basescan.org/token/0x5A7a2bf9fFae199f088B25837DcD7E115CF8E1bb",
-  "fetched": "2026-12-12T00:57:56.180013+00:00",
-  "genesis": null,
-  "github": "https://github.com/IMOInvest",
-  "homepage": "https://imo-invest.com/",
-  "platforms": [
-   "base",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/IMO_Invest",
-  "telegram_users": null,
-  "twitter": "https://x.com/IMO__Invest",
-  "twitter_followers": null,
-  "watchers": 2942
- },
  "initia": {
   "categories": [
    "Infrastructure",
@@ -2867,63 +2801,6 @@
   "twitter": "https://x.com/initiaFDN",
   "twitter_followers": null,
   "watchers": 5465
- },
- "iotex": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Internet of Things (IOT)",
-   "Ethereum Ecosystem",
-   "DePIN",
-   "Base Ecosystem",
-   "Account Abstraction",
-   "AI Agents",
-   "GMCI DePIN Index",
-   "GMCI Index",
-   "Made in USA",
-   "Robotics",
-   "Base Native"
-  ],
-  "cex": [
-   "Azbit",
-   "BTCC",
-   "BTSE",
-   "Binance",
-   "Binance US",
-   "BingX",
-   "BitDelta",
-   "BitKan",
-   "Bitbaby",
-   "Bitrue",
-   "Bitunix",
-   "CoinUp.io"
-  ],
-  "cex_count": 37,
-  "chat": "https://www.facebook.com/iotex.io/",
-  "commits_4w": null,
-  "description": "IoTeX is the blockchain platform for Real-World AI. Since 2017, its foundational infrastructure has delivered verified, real-time data from the real world to AI systems and decentralized applications. Powering  100+ projects and 40M devices across mobility, robotics, energy, health, and more, IoTeX enables developers to build next-gen AI models and applications that deliver real-world impact. The IoTeX tech stack provides the data, identity, and verification layers to fulfill the surging demand for real-world data in the new AI era. Trusted by partners like Google, Samsung, IEEE, ARM, and Nordic Semiconductor, IoTeX is uniquely positioned to capture the multi-trillion-dollar AI and data economy.",
-  "dex": [
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://iotexscan.io/",
-  "fetched": "2026-12-12T00:58:09.447704+00:00",
-  "genesis": null,
-  "github": "https://github.com/iotexproject/iotex-core",
-  "homepage": "https://iotex.io",
-  "platforms": [
-   "base",
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/IoTeX",
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": "https://t.me/IoTeXGroup",
-  "telegram_users": null,
-  "twitter": "https://x.com/iotex_io",
-  "twitter_followers": null,
-  "watchers": 61620
  },
  "ishares-msci-south-korea-etf-bstocks-tokenized-stock": {
   "categories": [
@@ -3408,7 +3285,7 @@
    "BtcTurk | Kripto",
    "Bybit"
   ],
-  "cex_count": 36,
+  "cex_count": 37,
   "chat": null,
   "commits_4w": null,
   "description": "What is Magic?\n\nMAGIC is the native token of Treasure. Treasure creates AI-powered entertainment experiences using MAGIC.",
@@ -3422,7 +3299,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342",
-  "fetched": "2026-12-13T13:19:09.851543+00:00",
+  "fetched": "2026-12-15T05:23:34.906527+00:00",
   "genesis": null,
   "github": "https://github.com/TreasureProject",
   "homepage": "https://treasure.lol/",
@@ -3438,7 +3315,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 38897
+  "watchers": 38895
  },
  "mamo": {
   "categories": [
@@ -3580,10 +3457,9 @@
    "Gate",
    "Kraken",
    "KuCoin",
-   "LBank",
-   "MEXC"
+   "LBank"
   ],
-  "cex_count": 8,
+  "cex_count": 7,
   "chat": "https://blog.marlin.org/",
   "commits_4w": null,
   "description": "High-performance network infrastructure for modern decentralized networks\n\n",
@@ -3592,7 +3468,7 @@
   ],
   "discord": "https://discord.gg/pdQZyyy",
   "explorer": "https://etherscan.io/token/0x57b946008913b82e4df85f501cbaed910e58d26c",
-  "fetched": "2026-12-14T05:18:11.562387+00:00",
+  "fetched": "2026-12-15T05:24:41.422344+00:00",
   "genesis": null,
   "github": "https://github.com/marlinprotocol/OpenWeaver",
   "homepage": "https://www.marlin.org/",
@@ -3601,13 +3477,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/marlinprotocol/",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/marlinprotocol",
   "telegram_users": null,
   "twitter": "https://x.com/marlinprotocol",
   "twitter_followers": null,
-  "watchers": 31914
+  "watchers": 31913
  },
  "marscoin-4": {
   "categories": [
@@ -3663,8 +3539,8 @@
    "DWF Labs Portfolio"
   ],
   "cex": [
-   "Upbit",
-   "Upbit Indonesia "
+   "Gate",
+   "Upbit"
   ],
   "cex_count": 2,
   "chat": "https://t.me/mvlchain_kr",
@@ -3676,7 +3552,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa849eaae994fb86afa73382e9bd88c2b6b18dc71",
-  "fetched": "2026-12-14T05:20:25.589721+00:00",
+  "fetched": "2026-12-15T05:22:18.480150+00:00",
   "genesis": null,
   "github": "https://github.com/mvlchain/PWSwitch",
   "homepage": "https://mvlchain.io/",
@@ -4390,7 +4266,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa21af1050f7b26e0cff45ee51548254c41ed6b5c",
-  "fetched": "2026-12-13T13:19:00.154161+00:00",
+  "fetched": "2026-12-15T05:19:55.554445+00:00",
   "genesis": null,
   "github": "https://github.com/osakaprotocol",
   "homepage": "https://osaka.win",
@@ -4401,7 +4277,7 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/Osakaprotocol",
   "telegram_users": null,
@@ -4442,7 +4318,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-14T05:14:33.213738+00:00",
+  "fetched": "2026-12-15T05:21:02.262624+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -4453,7 +4329,7 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.comhttps://www.reddit.com/r/OVR_AR_Platform/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/OVRtheReality",
   "telegram_users": null,
@@ -5012,7 +4888,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-12-14T05:14:36.447015+00:00",
+  "fetched": "2026-12-15T05:23:31.584263+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -5023,7 +4899,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/reservecurrency",
   "telegram_users": null,
@@ -5090,13 +4966,13 @@
    "Biconomy.com",
    "Bilaxy",
    "Binance",
-   "BingX",
    "Bit2Me",
    "Bitkub",
    "Bitlo",
-   "Bitrue"
+   "Bitrue",
+   "Bittime"
   ],
-  "cex_count": 37,
+  "cex_count": 36,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -5108,7 +4984,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-14T05:13:29.666460+00:00",
+  "fetched": "2026-12-15T05:21:08.748423+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5118,62 +4994,68 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25863
+  "watchers": 25864
  },
- "sanctum-2": {
+ "safepal": {
   "categories": [
-   "Decentralized Finance (DeFi)",
-   "Solana Ecosystem",
-   "Liquid Staking Governance Tokens",
-   "LSDFi",
-   "Liquid Staking",
-   "Governance"
+   "BNB Chain Ecosystem",
+   "Wallets",
+   "Ethereum Ecosystem",
+   "Animoca Brands Portfolio",
+   "Binance Launchpad",
+   "Energi Ecosystem",
+   "YZi Labs (Prev. Binance Labs) Portfolio"
   ],
   "cex": [
-   "Bithumb",
+   "BTCC",
+   "Biconomy.com",
+   "Binance",
    "Bitrue",
-   "Bybit",
-   "Crypto.com Exchange",
+   "Bittime",
+   "Bitvavo",
+   "BloFin",
+   "CoinUp.io",
    "Gate",
-   "KCEX",
-   "Kraken",
-   "KuCoin",
-   "MEXC",
-   "Mudrex",
-   "Ourbit",
-   "Upbit"
+   "Indodax",
+   "KoinBX",
+   "Koinpark"
   ],
-  "cex_count": 12,
-  "chat": "https://www.twitch.tv/sanctumso",
+  "cex_count": 18,
+  "chat": null,
   "commits_4w": null,
-  "description": "",
+  "description": "SafePal is a cryptocurrency wallet that aims to provide a secure and user-friendly crypto management platform for the masses. SafePal provides hardware wallet and software wallet product lines, all paired and managed through the SafePal App, where users can easily store, manage, swap, trade, and grow their crypto wealth.",
   "dex": [
-   "Meteora",
-   "Orca"
+   "ApeSwap",
+   "Biswap",
+   "PancakeSwap (v2)",
+   "PancakeSwap V1 (BSC)",
+   "PancakeSwap V3 (BSC)"
   ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/CLoUDKc4Ane7HeQcPpE3YHnznRxhMimJ4MyaUqyHFzAu",
-  "fetched": "2026-12-12T03:53:30.560634+00:00",
+  "discord": "https://discord.com/invite/BuKynZqRNj",
+  "explorer": "https://bscscan.com/token/0xd41fdb03ba84762dd66a0af1a6c8540ff1ba5dfb",
+  "fetched": "2026-12-15T05:19:42.716313+00:00",
   "genesis": null,
-  "github": null,
-  "homepage": "https://www.sanctum.so/",
+  "github": "https://github.com/SafePalWallet",
+  "homepage": "https://www.safepal.com/",
   "platforms": [
-   "solana"
+   "binance-smart-chain",
+   "energi",
+   "ethereum"
   ],
   "reddit": null,
   "sentiment_up": null,
   "stars": null,
-  "telegram": "https://t.me/+YbdmERNxJxNiMjU0",
+  "telegram": "https://t.me/SafePalwallet",
   "telegram_users": null,
-  "twitter": "https://x.com/sanctumso",
+  "twitter": "https://x.com/iSafePal",
   "twitter_followers": null,
-  "watchers": 5793
+  "watchers": 30784
  },
  "sapien-2": {
   "categories": [
@@ -5630,54 +5512,6 @@
   "twitter_followers": null,
   "watchers": 10232
  },
- "status": {
-  "categories": [
-   "Infrastructure",
-   "Smart Contract Platform",
-   "SocialFi",
-   "Ethereum Ecosystem",
-   "Layer 2 (L2)",
-   "Privacy Infrastructure",
-   "Privacy"
-  ],
-  "cex": [
-   "Bitkub",
-   "Bitunix",
-   "DigiFinex",
-   "Gate",
-   "HTX",
-   "Indodax",
-   "MEXC",
-   "OKX",
-   "Ourbit",
-   "Upbit"
-  ],
-  "cex_count": 10,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Status is a mobile operating system that will completely change the way the world interacts with the Ethereum network.  Designed as a decentralized browser and private messenger, Status allows you to connect to the entire Ethereum network right in the palm of your hand. Status provides you access to all of Ethereum\u2019s decentralized applications (dapps) through an app on your smartphone. It opens the door to mass adoption of Ethereum dapps by targeting the fastest growing computer segment in the world \u2013 smartphone users.\n\nThe creators behind Status are working towards bringing a decentralized world to life. Status essentially combines a messenger and a browser that allows everyday smartphone users to use decentralized applications, also known as dapps. Status is available on both Android and iOS. Status users can safely send, receive, and store Ether and other Ethereum crypto assets on their phone. They can also discover nearby Status users to exchange currency, services, and ideas locally.\n\nThe first time the world heard about the idea of Status was September 2016, at DevCon2, an annual conference for developers on the Ethereum blockchain. Co-founders Carl Bennetts and Jarrad Hope gave a presentation revealing the plans for their Ethereum light client.\n\nSNT is currently available for trade on many online exchanges, including Huobi, Binance, and Bittrex.",
-  "dex": [
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x744d70fdbe2ba4cf95131626614a1763df805b9e",
-  "fetched": "2026-12-12T00:58:06.162452+00:00",
-  "genesis": "2017-06-19",
-  "github": "https://github.com/status-im/status-react",
-  "homepage": "https://status.im/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/statusim/",
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/ethstatus",
-  "twitter_followers": null,
-  "watchers": 18258
- },
  "stonk-3": {
   "categories": [
    "Solana Ecosystem",
@@ -5956,7 +5790,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x77777feddddffc19ff86db637967013e6c6a116c",
-  "fetched": "2026-12-14T05:21:35.498773+00:00",
+  "fetched": "2026-12-15T05:22:21.736604+00:00",
   "genesis": null,
   "github": "https://github.com/tornadocash",
   "homepage": "https://tornadocash.eth.limo",
@@ -5971,7 +5805,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/TornadoCash",
   "twitter_followers": null,
-  "watchers": 19396
+  "watchers": 19397
  },
  "tung-tung-tung-sahur-2": {
   "categories": [
@@ -6037,7 +5871,7 @@
    "BloFin",
    "CEX.IO"
   ],
-  "cex_count": 28,
+  "cex_count": 27,
   "chat": "https://blog.usual.money/",
   "commits_4w": null,
   "description": "",
@@ -6047,7 +5881,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-14T05:15:43.176280+00:00",
+  "fetched": "2026-12-15T05:21:05.555373+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -6223,7 +6057,7 @@
   ],
   "discord": null,
   "explorer": "http://etherscan.io/token/0x1d71ffe68520ea660bf7ef453d02345dffd9775a",
-  "fetched": "2026-12-14T05:13:26.445149+00:00",
+  "fetched": "2026-12-15T05:20:58.948044+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.wojakcoin.lol/",
@@ -6231,13 +6065,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 86.67,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/SecondWojak",
   "twitter_followers": null,
-  "watchers": 1434
+  "watchers": 1440
  },
  "woo-network": {
   "categories": [
@@ -6648,7 +6482,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x01791F726B4103694969820be083196cC7c045fF",
-  "fetched": "2026-12-14T05:15:39.905169+00:00",
+  "fetched": "2026-12-15T05:23:24.975200+00:00",
   "genesis": null,
   "github": "https://github.com/yield-basis",
   "homepage": "https://yieldbasis.com/",
