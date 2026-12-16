@@ -650,6 +650,56 @@
   "twitter_followers": null,
   "watchers": 1187
  },
+ "api3": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Oracle",
+   "Ethereum Ecosystem",
+   "DWF Labs Portfolio",
+   "Pantera Capital Portfolio",
+   "Governance"
+  ],
+  "cex": [
+   "BTCC",
+   "BVOX",
+   "Bilaxy",
+   "Binance",
+   "Binance US",
+   "BingX",
+   "Bit2Me",
+   "BitDelta",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitlo"
+  ],
+  "cex_count": 47,
+  "chat": "https://medium.com/api3",
+  "commits_4w": null,
+  "description": "Api3 builds data infrastructure for DeFi and for AI. Its first-party oracles deliver price feeds signed by the API providers that produce the data, and its OEV mechanism recovers the value released when a price update moves a market and returns it to the protocols that use the feed.\n\nOn top of those feeds, Api3 curates lending markets on Morpho across several networks, earning a performance fee when borrowers use them. It also builds for AI, for example AirnodeHub, where agents find, call and pay for APIs whose responses are signed by the provider.\n\nThe API3 token has a fixed supply of 200,000,000. A 2026 primary proposal ended staking emissions, removed the ability to mint and transferred ownership of the token contract to the dead address, so no more API3 can be created. Governance runs on Snapshot under api3.eth with one token, one vote. Revenue from the business buys API3 on the market every month.",
+  "dex": [
+   "Uniswap V2 (Ethereum)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": "https://discord.com/invite/qnRrcfnm5W",
+  "explorer": "https://etherscan.io/token/0x0b38210ea11411557c13457d4da7dc6ea731b88a",
+  "fetched": "2026-12-16T17:35:58.862537+00:00",
+  "genesis": null,
+  "github": "https://github.com/api3dao/airnode",
+  "homepage": "https://api3.org/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/API3/",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/API3DAO",
+  "telegram_users": null,
+  "twitter": "https://x.com/API3DAO",
+  "twitter_followers": null,
+  "watchers": 45654
+ },
  "apro": {
   "categories": [
    "Infrastructure",
@@ -957,7 +1007,7 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 49,
+  "cex_count": 50,
   "chat": null,
   "commits_4w": null,
   "description": "BIO is a curation and liquidity protocol for Decentralized Science (DeSci). Our mission is to accelerate biotechnology by giving global communities of patients, scientists and biotech professionals the ability to collectively fund, build and own tokenized biotech projects and intellectual property (IP). \n\nThe team behind BIO helped create Molecule, a tokenization platform for early-stage biomedicine, and VitaDAO, the largest decentralized community for longevity science. Building on these successes, BIO is designed to catalyze an onchain scientific economy through decentralized funding, incentives and liquidity.\n\nThe BIO token gives holders access to BIO's network of scientific communities and IP, enabling broad exposure to the DeSci economy.",
@@ -971,7 +1021,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xcb1592591996765Ec0eFc1f92599A19767ee5ffA",
-  "fetched": "2026-12-14T20:54:02.677301+00:00",
+  "fetched": "2026-12-16T17:36:05.338666+00:00",
   "genesis": null,
   "github": "https://github.com/bio-xyz",
   "homepage": "https://www.bio.xyz/",
@@ -982,7 +1032,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/bio_protocol",
   "telegram_users": null,
@@ -1043,12 +1093,11 @@
    "Meteora DLMM Pro",
    "Orca",
    "PumpSwap",
-   "Raydium",
    "Raydium (CLMM)"
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
-  "fetched": "2026-12-14T10:05:15.359595+00:00",
+  "fetched": "2026-12-16T17:34:52.415808+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.buttcoinfoundation.org/",
@@ -1056,7 +1105,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -1098,6 +1147,40 @@
   "twitter": "https://x.com/cartoonmoney_ai",
   "twitter_followers": null,
   "watchers": 343
+ },
+ "chutes": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Bittensor Ecosystem",
+   "Bittensor Subnets"
+  ],
+  "cex": [
+   "Kraken",
+   "MEXC",
+   "Subnet Tokens"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [],
+  "discord": null,
+  "explorer": "https://taostats.io/subnets/64/chart",
+  "fetched": "2026-12-16T17:36:08.535012+00:00",
+  "genesis": null,
+  "github": "https://github.com/rayonlabs/chutes",
+  "homepage": "https://chutes.ai/",
+  "platforms": [
+   "bittensor"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/chutes_ai",
+  "twitter_followers": null,
+  "watchers": 2133
  },
  "claudia-2": {
   "categories": [
@@ -2703,16 +2786,16 @@
    "Biconomy.com",
    "Bit2Me",
    "Bitget",
+   "Bitkub",
    "Bitrue",
    "Bittime",
    "Bitunix",
    "Bitvavo",
    "BloFin",
    "BtcTurk | Kripto",
-   "Bybit",
-   "CoinUp.io"
+   "Bybit"
   ],
-  "cex_count": 31,
+  "cex_count": 32,
   "chat": "http://chat.helium.com/",
   "commits_4w": null,
   "description": "Helium is a decentralized machine network powered by a physical blockchain. The network is created by gateways who also double as miners on our network. These gateway operators can earn tokens based on coverage they provide as well as transaction fees gained from machines connecting to their gateway\n\nHelium is a new cryptocurrency. Hotspots earn for providing and validating wireless coverage and when devices on the network connect to the internet through Hospots\n\nHelium is mined and distributed to Hotspot Owners, Helium Inc, and investors.\nThere is no pre-mine of Helium, and every month approximately 5,000,000 new Helium are minted.\n\nAt the end of each mining period, roughly every 30 to 60 mins, Helium is distributed according to the allocation shown:",
@@ -2722,7 +2805,7 @@
   ],
   "discord": null,
   "explorer": "https://explorer.helium.com/",
-  "fetched": "2026-12-15T00:44:40.784274+00:00",
+  "fetched": "2026-12-16T17:36:02.174749+00:00",
   "genesis": null,
   "github": "https://github.com/helium/erlang-hbbft",
   "homepage": "https://www.helium.com/",
@@ -2730,13 +2813,13 @@
    "solana"
   ],
   "reddit": "https://www.reddit.com/r/HeliumNetwork",
-  "sentiment_up": 33.33,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/helium_network",
   "telegram_users": null,
   "twitter": "https://x.com/helium",
   "twitter_followers": null,
-  "watchers": 129331
+  "watchers": 129332
  },
  "hodl-7": {
   "categories": [
@@ -2870,6 +2953,45 @@
   "twitter": "https://x.com/iEx_ec",
   "twitter_followers": null,
   "watchers": 35789
+ },
+ "imo": {
+  "categories": [
+   "Tokenized Real Estate",
+   "Tokenized Assets",
+   "Solana Ecosystem",
+   "Real World Assets (RWA)",
+   "Base Ecosystem",
+   "Base Native"
+  ],
+  "cex": [
+   "Bitunix",
+   "MEXC"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "IMO is a simple, modern and intuitive way to invest in real estate.\n\nThe project aims to enable individuals to benefit from passive monthly income, regardless of the amount invested and without having to provide their own funds. The democratization and expansion of IMO's crypto-money is contributing to the growth of the company, the assets it owns and thus the income it pays out.",
+  "dex": [
+   "Uniswap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/token/0x5A7a2bf9fFae199f088B25837DcD7E115CF8E1bb",
+  "fetched": "2026-12-16T17:34:55.625747+00:00",
+  "genesis": null,
+  "github": "https://github.com/IMOInvest",
+  "homepage": "https://imo-invest.com/",
+  "platforms": [
+   "base",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/IMO_Invest",
+  "telegram_users": null,
+  "twitter": "https://x.com/IMO__Invest",
+  "twitter_followers": null,
+  "watchers": 2943
  },
  "initia": {
   "categories": [
