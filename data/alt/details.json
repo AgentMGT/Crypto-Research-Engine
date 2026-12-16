@@ -294,9 +294,9 @@
    "BitDelta",
    "BitKan",
    "Bitget",
+   "Bitkub",
    "Bitlo",
-   "Bitrue",
-   "Bittime"
+   "Bitrue"
   ],
   "cex_count": 41,
   "chat": null,
@@ -307,7 +307,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xb528edbef013aff855ac3c50b381f253af13b997",
-  "fetched": "2026-12-14T16:46:35.824463+00:00",
+  "fetched": "2026-12-16T07:06:36.595465+00:00",
   "genesis": null,
   "github": "https://github.com/aevoxyz",
   "homepage": "https://www.aevo.xyz/",
@@ -315,13 +315,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/aevoxyz",
   "twitter_followers": null,
-  "watchers": 25510
+  "watchers": 25507
  },
  "ai-rig-complex": {
   "categories": [
@@ -1141,6 +1141,48 @@
   "twitter": "https://x.com/SolClaudia_",
   "twitter_followers": null,
   "watchers": 307
+ },
+ "clearpool-2": {
+  "categories": [
+   "Ethereum Ecosystem"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Bitget",
+   "Bitunix",
+   "Bybit",
+   "KCEX",
+   "KuCoin",
+   "MEXC",
+   "OrangeX",
+   "Ourbit",
+   "Upbit",
+   "XT.COM"
+  ],
+  "cex_count": 11,
+  "chat": "https://clearpool.medium.com/",
+  "commits_4w": null,
+  "description": "Clearpool is an institutional credit marketplace that connects lenders with vetted institutional borrowers through on-chain vaults. Currently on EVM, Ripple has committed a significant investment to make Clearpool the flagship lending market on the XRP Ledger.\n\nEach vault is an independent market with a risk curator, who underwrites borrowers off-chain, structures legal agreements and monitors repayments. Lenders deposit stablecoins and earn yield from professional trading firms and stablecoin enabled Fintechs.\n\nProducts include credit vaults (including revolving credit lines for fintech and payments companies), the Treasury Pool backed by short-term U.S. Treasury bills, X-Pool for delta-neutral fund strategies, and Clearpool Prime, a permissioned environment for KYC/AML-verified counterparties. \n\nClearpool runs on Ethereum and other EVM networks and is extending to the XRP Ledger. \n\nCLEAR is the protocol\u2019s governance and utility token.",
+  "dex": [
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": "https://discord.com/invite/YYzxscA4nu",
+  "explorer": "https://etherscan.io/token/0x5200f539478F58D9aEA962095ba3b16b5e550E00",
+  "fetched": "2026-12-16T07:04:19.829626+00:00",
+  "genesis": null,
+  "github": "https://github.com/clearpool-finance",
+  "homepage": "https://clearpool.finance/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/ClearpoolFin",
+  "twitter_followers": null,
+  "watchers": 346
  },
  "clore-ai": {
   "categories": [
@@ -2163,7 +2205,7 @@
   ],
   "discord": null,
   "explorer": "https://explorer.forta.network/",
-  "fetched": "2026-12-14T13:27:49.748516+00:00",
+  "fetched": "2026-12-16T07:04:13.474810+00:00",
   "genesis": null,
   "github": "https://github.com/forta-network",
   "homepage": "https://forta.org/",
@@ -2180,7 +2222,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/FortaNetwork",
   "twitter_followers": null,
-  "watchers": 7723
+  "watchers": 7724
  },
  "frax-share": {
   "categories": [
@@ -2649,18 +2691,22 @@
    "Solana Meme",
    "Pump.fun Ecosystem"
   ],
-  "cex": [],
-  "cex_count": 0,
+  "cex": [
+   "LBank",
+   "MEXC"
+  ],
+  "cex_count": 2,
   "chat": null,
   "commits_4w": null,
   "description": "HODL is a memecoin inspired by one of the most iconic moments in crypto history. The term \u201cHODL\u201d originated in 2013 from a famous post on the BitcoinTalk forum titled \u201cI AM HODLING\u201d by the user GameKyuubi. What started as a typo quickly became a cultural symbol representing conviction and long-term belief in crypto.\n\nMore than a decade later, HODL has evolved from an internet meme into a token that celebrates the spirit of holding through volatility and supporting decentralized communities. Built around one of the most recognized memes in the crypto ecosystem, HODL aims to represent the culture, resilience, and humor that have shaped the cryptocurrency space since its early days.",
   "dex": [
    "Meteora",
-   "PumpSwap"
+   "PumpSwap",
+   "Raydium (CLMM)"
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
-  "fetched": "2026-12-14T16:56:06.650583+00:00",
+  "fetched": "2026-12-16T07:03:06.929412+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://hodl2013.com/",
@@ -2668,13 +2714,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/hodl_2013",
   "telegram_users": null,
   "twitter": "https://x.com/hodl2013",
   "twitter_followers": null,
-  "watchers": 133
+  "watchers": 136
  },
  "iexec-rlc": {
   "categories": [
@@ -2786,6 +2832,66 @@
   "twitter_followers": null,
   "watchers": 5465
  },
+ "instadapp": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Solana Ecosystem",
+   "Polygon Ecosystem",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "Coinbase Ventures Portfolio",
+   "Pantera Capital Portfolio",
+   "Binance Alpha Spotlight",
+   "Plasma Ecosystem",
+   "Base Native"
+  ],
+  "cex": [
+   "BVOX",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "BloFin",
+   "Bybit",
+   "Coinbase Exchange",
+   "Deepcoin",
+   "Gate",
+   "Hibt"
+  ],
+  "cex_count": 24,
+  "chat": null,
+  "commits_4w": null,
+  "description": "On Instadapp, users and developers manage and build their DeFi portfolio - the world's most advanced platform to start leveraging the full potential of Decentralized Finance.",
+  "dex": [
+   "Meteora",
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V3 (Polygon)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": "https://discord.com/invite/C76CeZc",
+  "explorer": "https://etherscan.io/token/0x6f40d4a6237c257fff2db00fa0510deeecd303eb",
+  "fetched": "2026-12-16T07:02:03.708281+00:00",
+  "genesis": null,
+  "github": "https://github.com/instadapp/dsa-connect",
+  "homepage": "https://fluid.io/",
+  "platforms": [
+   "arbitrum-one",
+   "base",
+   "ethereum",
+   "plasma"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/0xfluid",
+  "twitter_followers": null,
+  "watchers": 11534
+ },
  "ishares-msci-south-korea-etf-bstocks-tokenized-stock": {
   "categories": [
    "Tokenized Assets",
@@ -2806,11 +2912,12 @@
   "commits_4w": null,
   "description": "",
   "dex": [
-   "PancakeSwap V3 (BSC)"
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V4 (BSC)"
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xbe82f76637dba2c114c41df856c2c51e522e2cb8",
-  "fetched": "2026-12-14T07:58:14.832286+00:00",
+  "fetched": "2026-12-16T07:05:29.890030+00:00",
   "genesis": null,
   "github": null,
   "homepage": null,
@@ -2824,7 +2931,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 28
+  "watchers": 30
  },
  "joe": {
   "categories": [
@@ -2883,46 +2990,6 @@
   "twitter": "https://x.com/LFJ_gg",
   "twitter_followers": null,
   "watchers": 62887
- },
- "keyboard-cat-base": {
-  "categories": [
-   "Meme",
-   "Base Ecosystem",
-   "Cat-Themed",
-   "Base Meme",
-   "IP Meme",
-   "Base Native"
-  ],
-  "cex": [
-   "Aero Slipstream (Base)",
-   "Coinbase Exchange"
-  ],
-  "cex_count": 2,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "Aerodrome SlipStream",
-   "Uniswap V2 (Base)",
-   "Uniswap V3 (Base)"
-  ],
-  "discord": null,
-  "explorer": "https://basescan.org/token/0x9a26f5433671751c3276a065f57e5a02d2817973",
-  "fetched": "2026-12-13T05:42:50.901549+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://keyboardcat.fun",
-  "platforms": [
-   "base"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/keyboardcatonbase",
-  "telegram_users": null,
-  "twitter": "https://x.com/KeyboardCatBase",
-  "twitter_followers": null,
-  "watchers": 6179
  },
  "kled-ai": {
   "categories": [
@@ -3282,7 +3349,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342",
-  "fetched": "2026-12-15T05:23:34.906527+00:00",
+  "fetched": "2026-12-16T07:05:33.363193+00:00",
   "genesis": null,
   "github": "https://github.com/TreasureProject",
   "homepage": "https://treasure.lol/",
@@ -3292,13 +3359,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 66.67,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 38895
+  "watchers": 38896
  },
  "mamo": {
   "categories": [
@@ -3403,7 +3470,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
-  "fetched": "2026-12-13T21:30:18.148467+00:00",
+  "fetched": "2026-12-16T07:04:10.257851+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://manyushiba.com/",
@@ -3411,13 +3478,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/ManyuShiba",
   "telegram_users": null,
   "twitter": "https://x.com/RealManyu",
   "twitter_followers": null,
-  "watchers": 6853
+  "watchers": 6852
  },
  "marlin": {
   "categories": [
@@ -4129,42 +4196,6 @@
   "twitter_followers": null,
   "watchers": 26438
  },
- "onyc": {
-  "categories": [
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Real World Assets (RWA)",
-   "Yield-Bearing Stablecoin"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
-  "dex": [
-   "Meteora",
-   "Orca",
-   "Raydium (CLMM)"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-  "fetched": "2026-12-13T05:46:30.693676+00:00",
-  "genesis": null,
-  "github": "https://github.com/onre-finance",
-  "homepage": "https://onre.finance",
-  "platforms": [
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/onrefinance",
-  "twitter_followers": null,
-  "watchers": 426
- },
  "openeden": {
   "categories": [
    "BNB Chain Ecosystem",
@@ -4658,7 +4689,7 @@
    "Crypto.com Exchange",
    "Gate"
   ],
-  "cex_count": 22,
+  "cex_count": 20,
   "chat": null,
   "commits_4w": null,
   "description": "Powerledger (POWR) is a technology company that builds software for distributed and decentralised energy markets for a sustainable future. It has developed a blockchain-based platform that enables the tracking and trading of energy, flexibility services and environmental commodities. Its goal is to provide the platform for a fully modernised, market-driven grid that offers consumers a choice in their energy while driving the democratisation of power.\nHeadquartered in Zug, Switzerland, Powerledger operates in more than 10 countries. Powerledger operates on two blockchain layers; the POWR token is issued on Ethereum as an ERC-20 token, and the Powerledger blockchain - a native Solana based blockchain to process energy transactions on a more scalable network. \n\n\nThe POWR token is an ERC-20 token that acts as a licence required for businesses such as; utilities, renewable energy operators, microgrids, companies committed to 100% renewable energy and property developers to access Powerledger\u2019s platform, and will be able to be used to pay for transactions on the Powerledger blockchain in future. In 2015, 30 countries had reached grid parity, meaning that the price of solar-generated energy was equal to or less than the cost of local retail electricity. Powerledger combines renewable energy and blockchain technology to offer energy solutions that are cheaper and more sustainable than traditional energy alternatives.\n\n\nPowerledger was founded in 2016 to solve a pressing problem: Ener",
@@ -4667,7 +4698,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x595832f8fc6bf59c85c527fec3740a1b7a361269",
-  "fetched": "2026-12-14T13:27:56.174037+00:00",
+  "fetched": "2026-12-16T07:04:16.657984+00:00",
   "genesis": "2017-06-03",
   "github": "https://github.com/PowerLedger",
   "homepage": "https://powerledger.io/",
@@ -4682,7 +4713,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/PowerLedger_io",
   "twitter_followers": null,
-  "watchers": 21650
+  "watchers": 21652
  },
  "propy": {
   "categories": [
@@ -5196,7 +5227,7 @@
    "Bitrue",
    "Bittime"
   ],
-  "cex_count": 36,
+  "cex_count": 35,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -5208,7 +5239,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-15T05:21:08.748423+00:00",
+  "fetched": "2026-12-16T07:04:23.050409+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5218,13 +5249,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25864
+  "watchers": 25863
  },
  "safepal": {
   "categories": [
@@ -6574,7 +6605,7 @@
    "BitDelta",
    "BitKan"
   ],
-  "cex_count": 48,
+  "cex_count": 46,
   "chat": null,
   "commits_4w": null,
   "description": "Yearn Finance is a suite of products in Decentralized Finance (DeFi) that provides lending aggregation, yield generation, and insurance on the Ethereum blockchain. The protocol is maintained by various independent developers and is governed by YFI holders.\n\nIt started out as a passion project by Andre Cronje to automate the process of switching capital between lending platforms in search of the best yield offered, as the lending yield is a floating rate rather than fixed rate. Funds are shifted between dYdX, AAVE, and Compound automatically as interest rates change between these protocols.&nbsp;\n\nThe service offered includes major USD tokens such as DAI, USDT, USDC, and TUSD. For example, if a user deposits DAI into yearn.finance, the user will receive yDAI token in return, which is a yield-bearing DAI token.&nbsp;\n\nLater on, it collaborated with Curve Finance to release a yield-bearing USD tokens pool that includes four y-tokens: yDAI, yUSDT, yUSDC and yTUSD, it is named as yUSD.&nbsp;\n\nYearn Finance debuted the vault feature after its token launch, igniting a frenzy on automated yield farming and is considered the initiator of the category of yield farming aggregator. Basically, the vault will help users to claim yield farming rewards and sell it for the underlying assets.&nbsp;\n\nVaults benefit users by socializing gas costs, automating the yield generation and rebalancing process, and automatically shifting capital as opportunities arise. End users also do not need to have",
@@ -6588,7 +6619,7 @@
   ],
   "discord": "https://discord.gg/93PHbB4",
   "explorer": "https://etherscan.io/token/0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e",
-  "fetched": "2026-12-14T07:58:18.138946+00:00",
+  "fetched": "2026-12-16T07:05:26.714674+00:00",
   "genesis": null,
   "github": "https://github.com/yearn",
   "homepage": "https://yearn.fi/",
@@ -6599,13 +6630,13 @@
    "energi"
   ],
   "reddit": "https://www.reddit.com/r/yearn_finance/",
-  "sentiment_up": null,
+  "sentiment_up": 33.33,
   "stars": null,
   "telegram": "https://t.me/yearnfinance",
   "telegram_users": null,
   "twitter": "https://x.com/yearnfi",
   "twitter_followers": null,
-  "watchers": 70390
+  "watchers": 70388
  },
  "yee-token": {
   "categories": [
