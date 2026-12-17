@@ -136,6 +136,7 @@
   "cex": [
    "Biconomy.com",
    "Binance",
+   "Binance US",
    "Bitrue",
    "Bittime",
    "Gate",
@@ -143,11 +144,10 @@
    "KuCoin",
    "MEXC",
    "Mudrex",
-   "Toobit",
-   "WEEX",
-   "WhiteBIT"
+   "TokoCrypto",
+   "Toobit"
   ],
-  "cex_count": 12,
+  "cex_count": 14,
   "chat": null,
   "commits_4w": null,
   "description": "heyAura is a personal AI agent, helping users optimize their portfolio by generating yield, identifying opportunities, and automatically claiming airdrops. It gathers real-time data by analyzing onchain activity, assessing risk tolerance, and considering current market conditions and trends to deliver the most suitable suggestions. heyAura can even execute strategies on smart accounts by taking into account the user risk tolerance level.",
@@ -159,7 +159,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xade00c28244d5ce17d72e40330b1c318cd12b7c3",
-  "fetched": "2026-12-14T13:26:43.178768+00:00",
+  "fetched": "2026-12-17T01:14:19.855024+00:00",
   "genesis": "2017-07-01",
   "github": "https://github.com/heyauradev",
   "homepage": "https://www.heyaura.com/",
@@ -169,13 +169,13 @@
    "robinhood"
   ],
   "reddit": "https://www.reddit.com/r/AdEx",
-  "sentiment_up": null,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/+Oki8IRbVXVlmNTQ0",
   "telegram_users": null,
   "twitter": "https://x.com/heyAura",
   "twitter_followers": null,
-  "watchers": 9348
+  "watchers": 9350
  },
  "aeon-2": {
   "categories": [
@@ -559,7 +559,7 @@
   ],
   "discord": "https://discord.gg/GgQWeK8jmS",
   "explorer": "https://bscscan.com/token/0x8263cd1601fe73c066bf49cc09841f35348e3be0",
-  "fetched": "2026-12-15T12:44:42.051968+00:00",
+  "fetched": "2026-12-17T01:09:28.092364+00:00",
   "genesis": null,
   "github": "https://github.com/alturanft",
   "homepage": "https://www.altura.com/",
@@ -568,13 +568,13 @@
    "binance-smart-chain"
   ],
   "reddit": "https://www.reddit.com/r/AlturaNFT/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/AlturaGaming",
   "telegram_users": null,
   "twitter": "https://x.com/altura",
   "twitter_followers": null,
-  "watchers": 113385
+  "watchers": 113386
  },
  "anonymous-cat": {
   "categories": [
@@ -1653,7 +1653,7 @@
    "Bittime",
    "Bitunix"
   ],
-  "cex_count": 30,
+  "cex_count": 32,
   "chat": null,
   "commits_4w": null,
   "description": "COW token allows its holders the right to govern and curate the infrastructure of the CoW Protocol ecosystem through the CowDAO. Additionally, COW token holders receive fee discounts when trading on CowSwap &amp; some other perks.",
@@ -1667,7 +1667,7 @@
   ],
   "discord": "https://discord.gg/cowprotocol",
   "explorer": "https://etherscan.io/token/0xdef1ca1fb7fbcdc777520aa7f396b4e015f497ab",
-  "fetched": "2026-12-15T11:37:04.861902+00:00",
+  "fetched": "2026-12-17T01:10:31.797976+00:00",
   "genesis": null,
   "github": "https://github.com/gnosis/cow-token/",
   "homepage": "https://cow.fi",
@@ -1678,13 +1678,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/CoWSwap",
   "twitter_followers": null,
-  "watchers": 10746
+  "watchers": 10748
  },
  "daddy-tate": {
   "categories": [
@@ -1721,6 +1721,51 @@
   "twitter": null,
   "twitter_followers": null,
   "watchers": 10098
+ },
+ "daydreams": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Solana Ecosystem",
+   "Base Ecosystem",
+   "Starknet Ecosystem",
+   "AI Agents",
+   "Pump.fun Ecosystem",
+   "AI Applications",
+   "AI Framework",
+   "x402 Ecosystem",
+   "Base Native"
+  ],
+  "cex": [
+   "KCEX"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Daydreams is a generative agent library for playing anything onchain. It is chain agnostic and can be used to perform onchain tasks - including play any onchain game - by simply injecting context. \n\nDaydreams is MIT Licensed, and built by developers with deep expertise in gaming and blockchain infrastructure. The library is chain agnostic, agent framework agnostic and game agnostic. You will be able to plug and play any game or agent framework into Daydreams.\n\nIt is designed to be as lite as possible. Keep it simple and powerful.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Meteora",
+   "Raydium"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump",
+  "fetched": "2026-12-17T01:10:35.032342+00:00",
+  "genesis": null,
+  "github": "https://github.com/daydreamsai/daydreams",
+  "homepage": "https://www.daydreams.systems",
+  "platforms": [
+   "base",
+   "solana",
+   "starknet"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/+kGzGMRvsQhY5Njg0",
+  "telegram_users": null,
+  "twitter": "https://x.com/daydreamsagents",
+  "twitter_followers": null,
+  "watchers": 1369
  },
  "deapcoin": {
   "categories": [
@@ -2394,6 +2439,52 @@
   "twitter": "https://x.com/FortaNetwork",
   "twitter_followers": null,
   "watchers": 7724
+ },
+ "four": {
+  "categories": [
+   "Gaming (GameFi)",
+   "BNB Chain Ecosystem",
+   "Launchpad"
+  ],
+  "cex": [
+   "Aster",
+   "Binance",
+   "BingX",
+   "Bitget",
+   "Bitrue",
+   "Bitunix",
+   "BloFin",
+   "CoinUp.io",
+   "Coins.ph",
+   "Coinstore",
+   "FameEX",
+   "Gate"
+  ],
+  "cex_count": 20,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V4 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x5b73A93b4E5e4f1FD27D8b3F8C97D69908b5E284",
+  "fetched": "2026-12-17T01:12:09.489626+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://linktr.ee/Four_FORM_",
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/Four_FORM_",
+  "twitter_followers": null,
+  "watchers": 3019
  },
  "frankencoin": {
   "categories": [
@@ -3272,7 +3363,7 @@
   ],
   "discord": "https://discord.com/invite/lfj",
   "explorer": "https://snowtrace.io/token/0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
-  "fetched": "2026-12-15T21:05:23.332998+00:00",
+  "fetched": "2026-12-17T01:11:38.728191+00:00",
   "genesis": null,
   "github": "https://github.com/traderjoe-xyz",
   "homepage": "https://lfj.gg/avalanche",
@@ -3283,13 +3374,13 @@
    "mantle"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/LFJ_gg",
   "twitter_followers": null,
-  "watchers": 62887
+  "watchers": 62885
  },
  "kled-ai": {
   "categories": [
@@ -4050,7 +4141,7 @@
   ],
   "discord": "https://discord.com/invite/mira-network",
   "explorer": "https://basescan.org/token/0x7AaFD31a321d3627b30A8e2171264B56852187fe",
-  "fetched": "2026-12-14T16:54:53.000847+00:00",
+  "fetched": "2026-12-17T01:11:41.954502+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://mira.network/",
@@ -4059,13 +4150,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 83.33,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/1",
   "telegram_users": null,
   "twitter": "https://x.com/miranetwork",
   "twitter_followers": null,
-  "watchers": 2286
+  "watchers": 2388
  },
  "mocaverse": {
   "categories": [
@@ -4282,7 +4373,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x70bef3bb2f001da2fddb207dae696cd9faff3f5d",
-  "fetched": "2026-12-15T11:34:24.676680+00:00",
+  "fetched": "2026-12-17T01:09:24.834856+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://ninjatraders.io/",
@@ -4389,6 +4480,42 @@
   "twitter": "https://x.com/nosana_ai",
   "twitter_followers": null,
   "watchers": 26438
+ },
+ "onyc": {
+  "categories": [
+   "Solana Ecosystem",
+   "Ethereum Ecosystem",
+   "Real World Assets (RWA)",
+   "Yield-Bearing Stablecoin"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
+  "dex": [
+   "Meteora",
+   "Orca",
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
+  "fetched": "2026-12-17T01:13:12.741198+00:00",
+  "genesis": null,
+  "github": "https://github.com/onre-finance",
+  "homepage": "https://onre.finance",
+  "platforms": [
+   "ethereum",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/onrefinance",
+  "twitter_followers": null,
+  "watchers": 430
  },
  "openeden": {
   "categories": [
@@ -5055,7 +5182,7 @@
   ],
   "discord": null,
   "explorer": "https://tronscan.org/#/token20/TX5eXdf8458bZ77fk8xdvUgiQmC3L93iv7",
-  "fetched": "2026-12-15T21:03:19.876548+00:00",
+  "fetched": "2026-12-17T01:08:17.861361+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://puss.meme/",
@@ -5063,7 +5190,7 @@
    "tron"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/+ilhuIKrbgCYzZjI1",
   "telegram_users": null,
@@ -5495,7 +5622,7 @@
   ],
   "discord": "https://discord.gg/7Y8AzhfgQ",
   "explorer": "https://basescan.org/address/0xC729777d0470F30612B1564Fd96E8Dd26f5814E3",
-  "fetched": "2026-12-14T07:53:18.990583+00:00",
+  "fetched": "2026-12-17T01:14:23.101663+00:00",
   "genesis": null,
   "github": "https://github.com/Sapien-io",
   "homepage": "https://www.sapien.io/",
@@ -5503,13 +5630,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/SapienCommunity",
   "telegram_users": null,
   "twitter": "https://x.com/BuildOnSapien",
   "twitter_followers": null,
-  "watchers": 4275
+  "watchers": 4289
  },
  "saturn": {
   "categories": [
@@ -5780,6 +5907,54 @@
   "twitter": null,
   "twitter_followers": null,
   "watchers": 665
+ },
+ "spacex-robinhood-tokenized-stock": {
+  "categories": [
+   "Tokenized Assets",
+   "Tokenized Stocks",
+   "Real World Assets (RWA)",
+   "Robinhood Chain Stocks Ecosystem",
+   "Robinhood Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Robinhood)",
+   "Alandale (CL)",
+   "Arcus",
+   "DLMM King V2.0 (Robinhood)",
+   "Ekubo V3 (Robinhood)",
+   "Long.xyz",
+   "Metric (Robinhood)",
+   "Ramses V3 (Robinhood)",
+   "Rialto",
+   "Robinhood Chain Lighter (Spot)",
+   "Up V3"
+  ],
+  "cex_count": 11,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Pons V2 Dex",
+   "Uniswap V3 (Robinhood)",
+   "Uniswap V4 (Robinhood)"
+  ],
+  "discord": null,
+  "explorer": "https://robinhoodchain.blockscout.com/token/0x4a0E65A3EcceC6dBe60AE065F2e7bb85Fae35eEa",
+  "fetched": "2026-12-17T01:13:16.225974+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://robinhood.com/us/en/",
+  "platforms": [
+   "robinhood"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/RobinhoodApp",
+  "twitter_followers": null,
+  "watchers": 230
  },
  "ssv-network": {
   "categories": [
@@ -6242,7 +6417,7 @@
   ],
   "discord": "https://discord.com/invite/tigfoundation",
   "explorer": "https://basescan.org/token/0x0C03Ce270B4826Ec62e7DD007f0B716068639F7B",
-  "fetched": "2026-12-15T21:05:17.595539+00:00",
+  "fetched": "2026-12-17T01:12:05.495879+00:00",
   "genesis": null,
   "github": "https://github.com/tig-foundation",
   "homepage": "https://www.tig.foundation/",
@@ -6256,7 +6431,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tigfoundation",
   "twitter_followers": null,
-  "watchers": 3778
+  "watchers": 3782
  },
  "tokenised-gbp": {
   "categories": [
@@ -6512,7 +6687,7 @@
   ],
   "discord": null,
   "explorer": "http://etherscan.io/token/0x1d71ffe68520ea660bf7ef453d02345dffd9775a",
-  "fetched": "2026-12-15T05:20:58.948044+00:00",
+  "fetched": "2026-12-17T01:08:21.202391+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.wojakcoin.lol/",
@@ -6520,13 +6695,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/SecondWojak",
   "twitter_followers": null,
-  "watchers": 1440
+  "watchers": 1445
  },
  "woo-network": {
   "categories": [
