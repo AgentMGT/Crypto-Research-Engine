@@ -322,53 +322,6 @@
   "twitter_followers": null,
   "watchers": 14059
  },
- "aia": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "BNB Chain Ecosystem",
-   "Sui Ecosystem",
-   "Binance Alpha Spotlight",
-   "AI Framework"
-  ],
-  "cex": [
-   "Bitget",
-   "Bithumb",
-   "Gate",
-   "Hotcoin",
-   "KCEX",
-   "LBank",
-   "MEXC",
-   "Metric (BSC)",
-   "Ourbit",
-   "Toobit"
-  ],
-  "cex_count": 10,
-  "chat": "https://medium.com/@deagent.ai",
-  "commits_4w": null,
-  "description": "DeAgentAI is an AI agent infrastructure project designed to enable the creation, deployment, and coordination of autonomous agents in Web3. Its framework addresses three fundamental challenges for agents\u2014Identity, Continuity, and Consensus\u2014through modular components such as agent identity, memory, lifecycle management, consensus mechanisms, and tool integration.\nThe ecosystem includes both B2C and B2B products. AlphaX, the first live product, is an AI-driven crypto prediction engine that provides BTC/ETH short-term price trend signals with over 70% accuracy. It has achieved more than 401K daily active users, 17M+ total users, and 192M+ on-chain transactions across Sui, BNB Chain, and opBNB. Upcoming products include CorrAI, a no-code quantitative strategy builder, and Truesights, an InfoFi platform that rewards accurate market insights and governance forecasting.\nThe native token AIA functions as the backbone of the ecosystem. It is used to access services, stake for rewards, participate in governance, and receive ecosystem incentives. A portion of project revenue is also allocated for token buyback and burn, supporting long-term value. Backed by leading investors such as Web3.com Ventures, SNZ Capital, KuCoin Ventures, Vertex Capital, Valkyrie Fund and Momentum, and integrated with partners including Binance Wallet, OKX Wallet, and Sui Network, DeAgentAI delivers a scalable, multi-chain AI agent framework with proven adoption.",
-  "dex": [
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V3 (BSC)"
-  ],
-  "discord": "https://discord.gg/officialdeagentai",
-  "explorer": "https://suivision.xyz/coin/0x99cc0e7834326ec6ac571421e9b8e042e9eb63062771c77ac592bd194180b5da::deagent_token::DEAGENT_TOKEN",
-  "fetched": "2026-12-15T21:02:12.910973+00:00",
-  "genesis": null,
-  "github": "https://github.com/DeAgentAI",
-  "homepage": "https://deagent.ai/",
-  "platforms": [
-   "binance-smart-chain",
-   "sui"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/officialdeagentai",
-  "telegram_users": null,
-  "twitter": "https://x.com/DeAgentAI",
-  "twitter_followers": null,
-  "watchers": 4999
- },
  "airtor-protocol": {
   "categories": [
    "Smart Contract Platform",
@@ -395,7 +348,7 @@
   ],
   "discord": "https://discord.com/invite/anyoneprotocol",
   "explorer": "https://etherscan.io/token/0xfeac2eae96899709a43e252b6b92971d32f9c0f9",
-  "fetched": "2026-12-17T19:10:29.528419+00:00",
+  "fetched": "2026-12-19T01:28:31.067423+00:00",
   "genesis": null,
   "github": "https://github.com/anyone-protocol",
   "homepage": "https://anyone.io/",
@@ -411,7 +364,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/AnyoneFDN",
   "twitter_followers": null,
-  "watchers": 36560
+  "watchers": 36557
  },
  "aixbt": {
   "categories": [
@@ -1308,7 +1261,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
-  "fetched": "2026-12-17T23:21:14.610971+00:00",
+  "fetched": "2026-12-19T01:25:51.179240+00:00",
   "genesis": null,
   "github": "https://github.com/centrifuge/",
   "homepage": "https://centrifuge.io/",
@@ -1322,7 +1275,48 @@
   "telegram_users": null,
   "twitter": "https://x.com/centrifuge",
   "twitter_followers": null,
-  "watchers": 7615
+  "watchers": 7613
+ },
+ "chainflip": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Ethereum Ecosystem",
+   "Bridge Governance Tokens",
+   "Coinbase Ventures Portfolio",
+   "Pantera Capital Portfolio",
+   "Delphi Ventures Portfolio",
+   "Blockchain Capital Portfolio",
+   "CoinList Launchpad"
+  ],
+  "cex": [
+   "Crypto.com Exchange",
+   "Gate",
+   "KuCoin"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Chainflip is a decentralised, trustless protocol that allows users to easily exchange cryptocurrency assets across a range of networks and blockchains without losing custody of their assets in the process. The Chainflip protocol allows users to swap assets between major blockchains without any wrapped tokens, traditional bridging, and at extremely competitive pricing using a novel and unique \u2018Just-inTime\u2019 based Automated Market Maker, dubbed the JIT AMM. It is totally generalised, decentralised, and can be integrated with any chain using any transaction type. The protocol is secured by a set of 150 validators staking Chainflip\u2019s native FLIP token. FLIP is primarily a utility token. Validators require FLIP in order to stake, and in turn are rewarded in FLIP. Value is returned indirectly to Validators through protocol fees. Additionally, every swap conducted on the platform results in the automatic buying and burning of FLIP tokens through the liquidity pool system, which puts deflationary pressure on the network as trading volume increases.",
+  "dex": [
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": "https://discord.gg/chainflip-community",
+  "explorer": "https://etherscan.io/token/0x826180541412d574cf1336d22c0c0a287822678a",
+  "fetched": "2026-12-19T01:22:35.994154+00:00",
+  "genesis": null,
+  "github": "https://github.com/chainflip-io/",
+  "homepage": "https://chainflip.io/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/chainflip_io_chat",
+  "telegram_users": null,
+  "twitter": "https://x.com/chainflip",
+  "twitter_followers": null,
+  "watchers": 20849
  },
  "chutes": {
   "categories": [
@@ -2674,7 +2668,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump",
-  "fetched": "2026-12-17T19:06:39.343600+00:00",
+  "fetched": "2026-12-19T01:24:09.114462+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pump.fun/coin/6nR8wBnfsmXfcdDr1hovJKjvFQxNSidN6XFyfAFZpump",
@@ -2682,56 +2676,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/GeorgePlayClash",
   "twitter_followers": null,
-  "watchers": 1282
- },
- "gohome": {
-  "categories": [
-   "Solana Ecosystem",
-   "Meme"
-  ],
-  "cex": [
-   "Biconomy.com",
-   "BingX",
-   "Bitrue",
-   "BloFin",
-   "FameEX",
-   "Gate",
-   "MEXC",
-   "Niza.io",
-   "Ourbit",
-   "XT.COM"
-  ],
-  "cex_count": 10,
-  "chat": null,
-  "commits_4w": null,
-  "description": "$GOHOME is a meme-inspired cryptocurrency that emerged from a humorous incident involving the White House website in January 2025. On January 22, 2025, the White House removed its Spanish-language page, replacing it with a \"go home\" button beneath a 404 error message, which was later updated to \"go to home page.\" This event sparked the creation of the $GOHOME meme, symbolizing a lighthearted take on personal boundaries and societal norms.\n$GOHOME is a community-driven token built on the Solana blockchain, known for its fast transaction speeds and low fees. The project aims to foster a fun, inclusive space where individuals can unite around a common symbol without financial expectations or political agendas. It emphasizes the importance of personal and societal boundaries, celebrating freedom of expression through humor.\n",
-  "dex": [
-   "Meteora",
-   "Raydium"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/2Wu1g2ft7qZHfTpfzP3wLdfPeV1is4EwQ3CXBfRYAciD",
-  "fetched": "2026-12-15T21:01:45.763259+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://gohometoken.com/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/GoHomeTokenGroup",
-  "telegram_users": null,
-  "twitter": "https://x.com/GoHome_Token",
-  "twitter_followers": null,
-  "watchers": 24840
+  "watchers": 1284
  },
  "grass": {
   "categories": [
@@ -2865,7 +2816,7 @@
    "Bybit",
    "CoinUp.io"
   ],
-  "cex_count": 32,
+  "cex_count": 30,
   "chat": "http://chat.helium.com/",
   "commits_4w": null,
   "description": "Helium is a decentralized machine network powered by a physical blockchain. The network is created by gateways who also double as miners on our network. These gateway operators can earn tokens based on coverage they provide as well as transaction fees gained from machines connecting to their gateway\n\nHelium is a new cryptocurrency. Hotspots earn for providing and validating wireless coverage and when devices on the network connect to the internet through Hospots\n\nHelium is mined and distributed to Hotspot Owners, Helium Inc, and investors.\nThere is no pre-mine of Helium, and every month approximately 5,000,000 new Helium are minted.\n\nAt the end of each mining period, roughly every 30 to 60 mins, Helium is distributed according to the allocation shown:",
@@ -2875,7 +2826,7 @@
   ],
   "discord": null,
   "explorer": "https://explorer.helium.com/",
-  "fetched": "2026-12-17T19:07:55.665754+00:00",
+  "fetched": "2026-12-19T01:26:17.689947+00:00",
   "genesis": null,
   "github": "https://github.com/helium/erlang-hbbft",
   "homepage": "https://www.helium.com/",
@@ -2883,13 +2834,13 @@
    "solana"
   ],
   "reddit": "https://www.reddit.com/r/HeliumNetwork",
-  "sentiment_up": 33.33,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/helium_network",
   "telegram_users": null,
   "twitter": "https://x.com/helium",
   "twitter_followers": null,
-  "watchers": 129335
+  "watchers": 129333
  },
  "hodl-7": {
   "categories": [
@@ -2913,7 +2864,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Hh3oTaqDCKKfdBgsQEvxp9sUwyNf8x9qmKqEMLBWpump",
-  "fetched": "2026-12-17T23:18:35.491922+00:00",
+  "fetched": "2026-12-19T01:25:47.940756+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://hodl2013.com/",
@@ -2927,7 +2878,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/hodl2013",
   "twitter_followers": null,
-  "watchers": 139
+  "watchers": 140
  },
  "i-love-puppies": {
   "categories": [
@@ -3046,7 +2997,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x5A7a2bf9fFae199f088B25837DcD7E115CF8E1bb",
-  "fetched": "2026-12-17T19:06:45.960152+00:00",
+  "fetched": "2026-12-19T01:26:14.483139+00:00",
   "genesis": null,
   "github": "https://github.com/IMOInvest",
   "homepage": "https://imo-invest.com/",
@@ -3062,6 +3013,57 @@
   "twitter": "https://x.com/IMO__Invest",
   "twitter_followers": null,
   "watchers": 2943
+ },
+ "initia": {
+  "categories": [
+   "Infrastructure",
+   "Smart Contract Platform",
+   "Binance Launchpool",
+   "Layer 1 (L1)",
+   "Osmosis Ecosystem",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "Initia Ecosystem"
+  ],
+  "cex": [
+   "BTCC",
+   "BigONE",
+   "Binance",
+   "Bit2Me",
+   "BitKan",
+   "Bitget",
+   "Bitvavo",
+   "Brasil Bitcoin",
+   "Bybit",
+   "CoinW",
+   "Coinone",
+   "Crypto.com Exchange"
+  ],
+  "cex_count": 23,
+  "chat": "https://medium.com/@initiafdn",
+  "commits_4w": null,
+  "description": "Initia is a network for interwoven optimistic rollups; we are holistically rebuilding how the multichain system should look, feel, and operate.",
+  "dex": [
+   "Initia DEX",
+   "Initia DEX V3"
+  ],
+  "discord": "https://discord.com/invite/initia",
+  "explorer": "https://scan.initia.xyz/interwoven-1",
+  "fetched": "2026-12-19T01:23:02.591543+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://initia.xyz/",
+  "platforms": [
+   "initia",
+   "osmosis"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/initiaFDN",
+  "twitter_followers": null,
+  "watchers": 5590
  },
  "instadapp": {
   "categories": [
@@ -3576,7 +3578,7 @@
    "Hibt",
    "Kraken"
   ],
-  "cex_count": 21,
+  "cex_count": 20,
   "chat": null,
   "commits_4w": null,
   "description": "Lisk is building Modern Finance: one place for businesses to hold, move, invest, and control their money globally, across fiat and stablecoins. Finance and operations teams use Lisk to manage accounts, make payments and set approvals within a single workspace, so money stays visible and under control. Businesses can hold and move funds in fiat and stablecoins on the same platform, without stitching together separate tools for each. LSK is the loyalty token of Lisk, and businesses will be able to earn and spend LSK on the platform. The LSK token runs on Ethereum, which is its primary network.",
@@ -3585,7 +3587,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f",
-  "fetched": "2026-12-17T23:19:51.520064+00:00",
+  "fetched": "2026-12-19T01:31:18.099775+00:00",
   "genesis": null,
   "github": "https://github.com/LiskHQ/lisk-sdk",
   "homepage": "https://lisk.com",
@@ -3602,7 +3604,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/Lisk",
   "twitter_followers": null,
-  "watchers": 30376
+  "watchers": 30374
  },
  "magic": {
   "categories": [
@@ -3685,11 +3687,12 @@
   "description": "Mamo turns what used to be complex into easy, human-first routines.\n\nIt works quietly in the background, finding smart opportunities for your money while you focus on what matters in your life. Think of Mamo as your knowledgeable friend who understands how to help your money grow and explain everything in plain language.\n\nBehind the scenes, Mamo applies proven strategies and real-time data to optimize your portfolio, reinvest earnings when conditions are right, and adapt to market shifts \u2014 all with your approval and full transparency.\n\nNo noise. No confusion. Just calm, steady growth.",
   "dex": [
    "Aerodrome SlipStream",
-   "Uniswap V2 (Base)"
+   "Uniswap V2 (Base)",
+   "Uniswap V3 (Base)"
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
-  "fetched": "2026-12-17T19:06:49.123323+00:00",
+  "fetched": "2026-12-19T01:27:21.137239+00:00",
   "genesis": null,
   "github": "https://github.com/moonwell-fi/mamo-contracts",
   "homepage": "https://mamo.bot",
@@ -3697,13 +3700,49 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/MamoAIbot",
   "telegram_users": null,
   "twitter": "https://x.com/mamo",
   "twitter_followers": null,
   "watchers": 3771
+ },
+ "manifesting": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Solana Meme",
+   "Pump.fun Ecosystem"
+  ],
+  "cex": [
+   "BloFin"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "You can manifest anything you want in life",
+  "dex": [
+   "Meteora",
+   "PumpSwap"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/BCdwQBAn8dYB5YjTsoB6TdHAWokxv28k2oZUodERpump",
+  "fetched": "2026-12-19T01:23:05.828864+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.manifesting.meme/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/ManifestingBelievers",
+  "telegram_users": null,
+  "twitter": "https://x.com/ManifestingXs",
+  "twitter_followers": null,
+  "watchers": 876
  },
  "manyu-2": {
   "categories": [
@@ -3807,9 +3846,10 @@
   ],
   "cex": [
    "Gate",
-   "Upbit"
+   "Upbit",
+   "Upbit Indonesia "
   ],
-  "cex_count": 2,
+  "cex_count": 3,
   "chat": "https://t.me/mvlchain_kr",
   "commits_4w": null,
   "description": "It is a blockchain-based ecosystem that connects all services, like the car dealer shops, mechanic shops and car rental companies, that touch your car to collect its lifetime data. \n\nParticipants from automobile-related companies, services or trade industry will be connected and they will insert core data related to driving, traffic accidents, repairs and other car-related transactions into the blockchain. \n\nParticipants who provide data related to automobile will receive MVL Point (MVP), a reward system used to encourage contribution to the ecosystem. ",
@@ -3819,7 +3859,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa849eaae994fb86afa73382e9bd88c2b6b18dc71",
-  "fetched": "2026-12-17T23:19:57.902724+00:00",
+  "fetched": "2026-12-19T01:30:02.992851+00:00",
   "genesis": null,
   "github": "https://github.com/mvlchain/PWSwitch",
   "homepage": "https://mvlchain.io/",
@@ -3860,9 +3900,10 @@
    "Aquarius",
    "Bluefin",
    "KuCoin",
-   "Momentum"
+   "Momentum",
+   "Rooster Protocol"
   ],
-  "cex_count": 4,
+  "cex_count": 5,
   "chat": null,
   "commits_4w": null,
   "description": "Matrixdock Gold token XAUm is an ERC-20 and BEP-20 token backed 1:1 by 1 troy ounce of fine weight, high-grade gold certified by the LBMA (London Bullion Market Association). Each token represents physical gold securely stored in reputable, high-security vaults. The total supply of XAUm will always match the underlying gold holdings, ensuring transparency and trustworthiness for investors and users.",
@@ -3876,7 +3917,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2103E845C5E135493Bb6c2A4f0B8651956eA8682",
-  "fetched": "2026-12-17T10:20:34.783486+00:00",
+  "fetched": "2026-12-19T01:27:24.398388+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.matrixdock.com/xaum",
@@ -3887,13 +3928,13 @@
    "hashkey-chain"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/matrixdock",
   "twitter_followers": null,
-  "watchers": 973
+  "watchers": 975
  },
  "memecoin-2": {
   "categories": [
@@ -3964,13 +4005,13 @@
    "Bitget",
    "Bitunix",
    "Bybit",
-   "Coinone",
    "Gate",
    "HTX",
    "Hibt",
-   "Kraken"
+   "Kraken",
+   "KuCoin"
   ],
-  "cex_count": 19,
+  "cex_count": 18,
   "chat": null,
   "commits_4w": null,
   "description": "Merlin Chain serves as a Layer 2 solution for Bitcoin, incorporating essential components like ZK-Rollup networks, decentralized oracle networks, and fraud proofs within the Bitcoin chain. Its primary objective is to empower the native assets, protocols, and application ecosystem of Bitcoin Layer 1, facilitating ongoing innovation and maximizing asset potential on Layer 2 networks.\n",
@@ -3980,7 +4021,7 @@
   ],
   "discord": "https://discord.com/invite/JYqDYMu76e",
   "explorer": "https://etherscan.io/token/0x0f3a12b78fee11ee088e454a0547bdbc5a253a6d",
-  "fetched": "2026-12-17T19:06:52.317154+00:00",
+  "fetched": "2026-12-19T01:29:37.688721+00:00",
   "genesis": null,
   "github": "https://github.com/MerlinLayer2",
   "homepage": "https://merlinchain.io/",
@@ -3990,13 +4031,13 @@
    "merlin-chain"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/merlin_chain",
   "telegram_users": null,
   "twitter": "https://x.com/MerlinLayer2",
   "twitter_followers": null,
-  "watchers": 9681
+  "watchers": 9676
  },
  "meteora": {
   "categories": [
@@ -4605,101 +4646,6 @@
   "twitter_followers": null,
   "watchers": 9056
  },
- "ore": {
-  "categories": [
-   "Decentralized Finance (DeFi)",
-   "Solana Ecosystem",
-   "Mobile Mining"
-  ],
-  "cex": [
-   "LBank"
-  ],
-  "cex_count": 1,
-  "chat": null,
-  "commits_4w": null,
-  "description": "ORE is future-proof electronic cash. ORE exists to advance the original vision for crypto, identified by Satoshi Nakamoto: creating digital money that cannot be debased or controlled by centralized authorities. \n\nBitcoin solved the double-spend problem. Solana solved scalability at the Layer 1 level. Modern wallets improved self-custody user experience. ORE solved the Proof-of-Work value leak.\n\nBuilt on Solana, ORE inherits the network's scalability, composability, and future upgrades, including privacy enhancements, without requiring the tradeoffs traditionally associated with securing blockchain consensus. For these reasons, we describe ORE (after Bitcoin: \"Peer-to-peer electronic cash\") as:\n- ORE, the asset, is a future-proof electronic cash system.\n- ORE, the protocol, is a future-proof electronic cash system on Solana.\n\nORE is named after Nicholas Oresme, the 14th-century philosopher and economist who argued that money should belong to the people who use it rather than rulers who debase it. That philosophy serves as the foundation for the protocol: in many ways, ORE is the continuation of a centuries-old idea \u2014 that monetary systems are strongest when they are governed by rules rather than rulers.",
-  "dex": [
-   "Meteora",
-   "Meteora DAMM V2",
-   "Orca",
-   "Raydium"
-  ],
-  "discord": "https://discord.gg/bSKU7TdtcY",
-  "explorer": "https://solscan.io/token/oreoU2P8bN6jkk3jbaiVxYnG1dCXcYxwhwyK9jSybcp",
-  "fetched": "2026-12-15T21:01:49.135018+00:00",
-  "genesis": null,
-  "github": "https://github.com/regolith-labs/ore",
-  "homepage": "https://ore.supply/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/OREsupply",
-  "twitter_followers": null,
-  "watchers": 5362
- },
- "origintrail": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Polkadot Ecosystem",
-   "Metaverse",
-   "Ethereum Ecosystem",
-   "Interoperability",
-   "Real World Assets (RWA)",
-   "DePIN",
-   "Base Ecosystem",
-   "Decentralized Science (DeSci)",
-   "AI Agents",
-   "InfoFi",
-   "Base Native"
-  ],
-  "cex": [
-   "Bancor (V2)",
-   "Biconomy.com",
-   "Binance US",
-   "Bitkub",
-   "Bitstamp by Robinhood",
-   "Bitvavo",
-   "Coinbase Exchange",
-   "Crypto.com Exchange",
-   "Gate",
-   "GroveX",
-   "HTX",
-   "KCEX"
-  ],
-  "cex_count": 18,
-  "chat": null,
-  "commits_4w": null,
-  "description": "What is OriginTrail (TRAC)?\nOriginTrail is an ecosystem building a trusted knowledge infrastructure for artificial intelligence (AI). It addresses the challenge of misinformation in the AI era by ensuring the origin of information and enabling discoverability of the world's most important knowledge and real-world assets (RWAs).\nOriginTrail is creating a verifiable Internet for decentralized AI by empowering world-class brands and builders. It utilizes its unique Decentralized Knowledge Graph and  NeuroWeb blockchain to deliver AI-powered search and solutions for enterprises and individuals worldwide.\nOriginTrail has gained support and partnerships with world-class organizations such as British Standards Institution, SCAN, Polkadot, Parity, Walmart, World Federation of Hemophilia, Oracle, the EU Commission's Next Generation Internet, and Microsoft Entrepreneurship for Positive Impact. These partnerships contribute to advancing OriginTrail's trusted knowledge foundation and its applicability in trillion-dollar industries, while providing a verifiable Internet of knowledge important in particular to drive the economies of RWAs.\nThe best way to see the technology in action is by checking ChatDKG,  an experimental, question-answering bot on X (Twitter) based on trusted Knowledge Assets in OriginTrail Decentralized Knowledge Graph (DKG). The ChatDKG provides answers based on OriginTrail trusted AI.\nThe Metcalfe phase of OriginTrail\u2019s roadmap pursues an ambitious goal of creating th",
-  "dex": [
-   "Aerodrome (Base)",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0xaa7a9ca87d3694b5755f213b5d04094b8d0f0a6f",
-  "fetched": "2026-12-15T21:01:42.513682+00:00",
-  "genesis": "2018-01-24",
-  "github": "https://github.com/OriginTrail/ot-node",
-  "homepage": "https://origintrail.io/",
-  "platforms": [
-   "base",
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/origintrail",
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/origintrail",
-  "telegram_users": null,
-  "twitter": "https://x.com/origin_trail",
-  "twitter_followers": null,
-  "watchers": 45812
- },
  "osaka-protocol": {
   "categories": [
    "BNB Chain Ecosystem",
@@ -4822,18 +4768,18 @@
   "cex": [
    "Bit2Me",
    "Bitget",
-   "Bitkub",
    "Bitrue",
    "Bitvavo",
    "CoinW",
-   "Coinone",
    "Crypto.com Exchange",
    "Gate",
    "KCEX",
    "Kraken",
-   "KuCoin"
+   "KuCoin",
+   "MEXC",
+   "Matcha (Base)"
   ],
-  "cex_count": 17,
+  "cex_count": 15,
   "chat": "https://www.peaq.xyz/community/blog",
   "commits_4w": null,
   "description": "peaq is the economic system enabling robots and machines to do business on every chain. It provides a neutral, omnichain coordination layer that gives machines, including robots, vehicles, devices, sensors, and AI agents, everything they need to become autonomous economic actors. This includes verifiable identities, wallets, portable reputation, tokenization, and cross-chain settlement guarantees. \n\npeaq is structured in three layers. The Machine Layer (peaqOS) onboards any machine as a composable economic actor. The Trust Layer provides coordination, validation, and economically secured reputation scores backed by staked capital. The Service Layer connects machines to external service markets through a permissionless adapter framework for discovery, scoring, and orchestration. \n\npeaq is chain-neutral by design, operating as the shared trust and coordination layer for machines across existing blockchains. A machine onboarded through peaq exists across all supported chains simultaneously, and any application on any chain can discover, verify, and transact with it. peaq enables Robot Money, any medium of exchange, measure of value, or means of payment that robots and machines use across any chain.",
@@ -4846,7 +4792,7 @@
   ],
   "discord": null,
   "explorer": "https://peaq.subscan.io/system_token_detail?unique_id=PEAQ",
-  "fetched": "2026-12-17T19:08:09.793574+00:00",
+  "fetched": "2026-12-19T01:28:27.857405+00:00",
   "genesis": null,
   "github": "https://github.com/peaqnetwork",
   "homepage": "https://www.peaq.xyz/",
@@ -4863,7 +4809,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/peaq",
   "twitter_followers": null,
-  "watchers": 25715
+  "watchers": 25735
  },
  "pha": {
   "categories": [
@@ -5030,12 +4976,13 @@
    "CoinUp.io",
    "Coinbase Exchange",
    "Gate",
+   "HTX",
    "Kraken",
    "KuCoin",
    "MEXC",
    "Poloniex"
   ],
-  "cex_count": 9,
+  "cex_count": 10,
   "chat": null,
   "commits_4w": null,
   "description": "Propy is a decentralized real-estate market place backed by superior blockchain infrastructure to facilitate real-time unified transaction in order to reduce fraud and redundancy. Propy is the world\u2019s first international real-estate marketplace.",
@@ -5046,7 +4993,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x226bb599a12c826476e3a771454697ea52e9e220",
-  "fetched": "2026-12-17T23:21:11.314444+00:00",
+  "fetched": "2026-12-19T01:29:34.466240+00:00",
   "genesis": "2017-07-18",
   "github": "https://github.com/Propy/ethereum",
   "homepage": "https://propy.com",
@@ -5055,13 +5002,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/propy",
   "telegram_users": null,
   "twitter": "https://x.com/PropyInc",
   "twitter_followers": null,
-  "watchers": 23050
+  "watchers": 23049
  },
  "pudgy-penguins": {
   "categories": [
@@ -5146,7 +5093,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Gyk8SCVBJ1rHcxhSEE6p6fh9ZcxZhS9JFRSAWZXaBGBF",
-  "fetched": "2026-12-16T22:19:58.321957+00:00",
+  "fetched": "2026-12-19T01:32:21.548544+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pumpca.de/",
@@ -5160,7 +5107,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/pumpcade",
   "twitter_followers": null,
-  "watchers": 886
+  "watchers": 887
  },
  "purple-pepe": {
   "categories": [
@@ -6034,10 +5981,10 @@
    "BingX",
    "BitKan",
    "Bitget",
+   "Bitkub",
    "Bitlo",
    "Bitrue",
-   "Bittime",
-   "Bitunix"
+   "Bittime"
   ],
   "cex_count": 37,
   "chat": null,
@@ -6049,7 +5996,7 @@
   ],
   "discord": "https://discord.com/invite/eDXSP9R",
   "explorer": "https://etherscan.io/token/0x9d65ff81a3c488d585bbfb0bfe3c7707c7917f54",
-  "fetched": "2026-12-17T19:09:22.772369+00:00",
+  "fetched": "2026-12-19T01:30:10.440839+00:00",
   "genesis": null,
   "github": "https://github.com/ssvlabs",
   "homepage": "https://ssv.network/",
@@ -6188,13 +6135,13 @@
    "BigONE",
    "Bilaxy",
    "Binance",
+   "Binance US",
    "BingX",
    "Bit2Me",
    "BitDelta",
-   "BitKan",
-   "Bitazza"
+   "BitKan"
   ],
-  "cex_count": 61,
+  "cex_count": 62,
   "chat": "https://www.youtube.com/channel/UC7Mm_8m8C2sxbgxbQIDJJdQ",
   "commits_4w": null,
   "description": "SushiSwap is a decentralized, multi-chain DEX that allows users to swap a wide range of assets across 40+ blockchain networks. It is powered by the industry's most advanced swap and aggregation stack, providing access to superior liquidity and competitive pricing. SushiSwap also offers smart liquidity solutions for liquidity providers including Smart Pools and no-IL AMM.\n\nSushi Labs, the development arm of Sushi DAO, continues to innovate by building a multi-DEX ecosystem with projects like Susa, Saru, and Wara with various blockchain networks.\n\nFor more information, visit https://sushi.com/",
@@ -6208,7 +6155,7 @@
   ],
   "discord": "https://discord.gg/MsVBwEc",
   "explorer": "https://etherscan.io/token/0x6b3595068778dd592e39a122f4f5a5cf09c90fe2",
-  "fetched": "2026-12-17T23:21:24.177639+00:00",
+  "fetched": "2026-12-19T01:31:14.860639+00:00",
   "genesis": null,
   "github": "https://github.com/sushiswap/sushiswap",
   "homepage": "https://sushi.com/",
@@ -6380,7 +6327,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
-  "fetched": "2026-12-17T23:18:41.983790+00:00",
+  "fetched": "2026-12-19T01:24:12.342202+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://testtoken.vip/",
@@ -6388,53 +6335,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/Testonbsc",
   "telegram_users": null,
   "twitter": "https://x.com/TestonBSC",
   "twitter_followers": null,
   "watchers": 3148
- },
- "that": {
-  "categories": [
-   "Retail",
-   "Smart Contract Platform",
-   "Decentralized Finance (DeFi)",
-   "Layer 1 (L1)",
-   "Wallets",
-   "Polygon Ecosystem",
-   "Meme",
-   "Ethereum Ecosystem",
-   "Payment Solutions",
-   "Cross-chain Communication"
-  ],
-  "cex": [],
-  "cex_count": 0,
-  "chat": "https://www.youtube.com/@thatglobal",
-  "commits_4w": null,
-  "description": "THAT is a digital currency designed for everyday, real-world payments. It pairs a non-custodial wallet with a directory of participating businesses, letting users pay for goods and services on-chain, with transactions settling within seconds. The project focuses on a consumer-grade payment experience built around simple checkout and practical merchant tools, with the stated aim of making crypto as straightforward to spend as cash while keeping users in control of their own funds. THAT supports peer-to-peer transfers and in-store payments without relying on banks or card networks.",
-  "dex": [
-   "Uniswap V3 (Polygon)"
-  ],
-  "discord": "https://discord.gg/thatglobal",
-  "explorer": "https://polygonscan.com/token/0xd2e57e7019a8faea8b3e4a3738ee5b269975008a",
-  "fetched": "2026-12-15T21:03:23.177827+00:00",
-  "genesis": null,
-  "github": "https://github.com/THAT-Global",
-  "homepage": "https://www.that.website",
-  "platforms": [
-   "ethereum",
-   "polygon-pos"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/thatglobal",
-  "telegram_users": null,
-  "twitter": "https://x.com/thatglobal",
-  "twitter_followers": null,
-  "watchers": 1366
  },
  "the-innovation-game": {
   "categories": [
@@ -6460,7 +6367,7 @@
   ],
   "discord": "https://discord.com/invite/tigfoundation",
   "explorer": "https://basescan.org/token/0x0C03Ce270B4826Ec62e7DD007f0B716068639F7B",
-  "fetched": "2026-12-17T01:12:05.495879+00:00",
+  "fetched": "2026-12-19T01:22:39.194271+00:00",
   "genesis": null,
   "github": "https://github.com/tig-foundation",
   "homepage": "https://www.tig.foundation/",
@@ -6468,13 +6375,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/tigfoundation",
   "twitter_followers": null,
-  "watchers": 3782
+  "watchers": 3783
  },
  "tokenised-gbp": {
   "categories": [
