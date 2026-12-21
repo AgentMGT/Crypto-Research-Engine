@@ -100,7 +100,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xBf8E8f0e8866a7052F948C16508644347c57aba3",
-  "fetched": "2026-12-20T18:30:16.278385+00:00",
+  "fetched": "2026-12-21T23:01:18.685919+00:00",
   "genesis": null,
   "github": "https://github.com/aeonfun/aeon",
   "homepage": "https://www.aeon.fun/",
@@ -108,13 +108,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/aeon_agent",
   "telegram_users": null,
   "twitter": "https://x.com/aeonframework",
   "twitter_followers": null,
-  "watchers": 437
+  "watchers": 442
  },
  "aethir": {
   "categories": [
@@ -250,7 +250,7 @@
   ],
   "discord": "https://discord.com/invite/anyoneprotocol",
   "explorer": "https://etherscan.io/token/0xfeac2eae96899709a43e252b6b92971d32f9c0f9",
-  "fetched": "2026-12-20T09:11:42.536703+00:00",
+  "fetched": "2026-12-21T23:00:08.808284+00:00",
   "genesis": null,
   "github": "https://github.com/anyone-protocol",
   "homepage": "https://anyone.io/",
@@ -266,7 +266,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/AnyoneFDN",
   "twitter_followers": null,
-  "watchers": 36555
+  "watchers": 36554
  },
  "altura": {
   "categories": [
@@ -300,7 +300,7 @@
   ],
   "discord": "https://discord.gg/GgQWeK8jmS",
   "explorer": "https://bscscan.com/token/0x8263cd1601fe73c066bf49cc09841f35348e3be0",
-  "fetched": "2026-12-20T12:12:55.291639+00:00",
+  "fetched": "2026-12-21T22:58:47.326064+00:00",
   "genesis": null,
   "github": "https://github.com/alturanft",
   "homepage": "https://www.altura.com/",
@@ -315,7 +315,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/altura",
   "twitter_followers": null,
-  "watchers": 113382
+  "watchers": 113376
  },
  "anonymous-cat": {
   "categories": [
@@ -358,6 +358,39 @@
   "twitter_followers": null,
   "watchers": 2212
  },
+ "anvil": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [
+   "MEXC"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Anvil is a system of Ethereum-based smart contracts that manages collateral and issues fully secured credit. A primary example is a letter of credit (LOC), analogous to a paper bank cheque drawing verified funds, providing an economic guarantee of payment.\n\nAnvil enables transparency and trustless verification of assets, thereby reducing counterparty risk. The protocol is designed for maximum efficiency and extensibility to incorporate collateral throughout decentralized and traditional finance. \n\nWhat can Anvil be used for?\nAnvil is a unified protocol for asset provision, designed explicitly for safety, simplicity, and composability as a primitive building block in the development of other applications. \n\nPayments: LOCs offer security for both online and in-store digital payment transactions.\n\nCounterparty credit: LOCs can be accepted on centralized exchanges to secure instant deposits for immediate trading or more efficient liquidity provision.\n\nAsset bridging: LOCs can facilitate immediate cross-platform transactions. LOCs can also secure deposit or withdrawal transactions on layer 2 (L2) implementations. In instances where a platform integrates Anvil LOCs, immediate, on-demand asset transfers can be safely executed.",
+  "dex": [
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xaeeaa594e7dc112d67b8547fe9767a02c15b5597",
+  "fetched": "2026-12-21T23:00:15.420561+00:00",
+  "genesis": null,
+  "github": "https://github.com/AcronymFoundation",
+  "homepage": "https://www.anvil.xyz",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/anvil_xyz",
+  "twitter_followers": null,
+  "watchers": 1188
+ },
  "aurora-near": {
   "categories": [
    "Near Protocol Ecosystem",
@@ -390,7 +423,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-20T18:28:41.737219+00:00",
+  "fetched": "2026-12-21T23:00:00.454638+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -400,13 +433,13 @@
    "near-protocol"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/auroraisnear",
   "telegram_users": null,
   "twitter": "https://x.com/auroraisnear",
   "twitter_followers": null,
-  "watchers": 23718
+  "watchers": 23715
  },
  "ava-ai": {
   "categories": [
@@ -501,60 +534,6 @@
   "twitter": "https://x.com/BasecatOnBase",
   "twitter_followers": null,
   "watchers": 1037
- },
- "based-brett": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Meme",
-   "Base Ecosystem",
-   "Frog-Themed",
-   "Base Meme",
-   "The Boy\u2019s Club",
-   "Base Native"
-  ],
-  "cex": [
-   "Aero Slipstream (Base)",
-   "BTSE",
-   "Biconomy.com",
-   "Binance US",
-   "BingX",
-   "BitKan",
-   "Bitkub",
-   "Bitrue",
-   "Bittime",
-   "Bitunix",
-   "Bitvavo",
-   "BloFin"
-  ],
-  "cex_count": 37,
-  "chat": null,
-  "commits_4w": null,
-  "description": "BRETT the dancer, gamer, and cultural icon of BASE chain (some like to call me the PEPE of BASE).",
-  "dex": [
-   "Aerodrome (Base)",
-   "Aerodrome SlipStream",
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Base)"
-  ],
-  "discord": null,
-  "explorer": "https://basescan.org/token/0x532f27101965dd16442e59d40670faf5ebb142e4",
-  "fetched": "2026-12-18T18:56:25.878065+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.basedbrett.com/",
-  "platforms": [
-   "base",
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/basedbrett",
-  "telegram_users": null,
-  "twitter": "https://x.com/BasedBrett",
-  "twitter_followers": null,
-  "watchers": 82833
  },
  "bim-2": {
   "categories": [
@@ -875,6 +854,48 @@
   "twitter_followers": null,
   "watchers": 20849
  },
+ "cheems-token": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Meme"
+  ],
+  "cex": [
+   "Bitget",
+   "Gate",
+   "Hibt",
+   "Indodax",
+   "KCEX",
+   "Kraken",
+   "MEXC",
+   "Ourbit",
+   "WEEX"
+  ],
+  "cex_count": 9,
+  "chat": null,
+  "commits_4w": null,
+  "description": "\u3010What is the project about?\u3011\n\n\u201cCheems\u201d is the lord of memes, a small, pitiful, helpless Shiba Inu.\n\nWe pay respect to everyone who love Cheems, who has undergone various market dumps, project rugs and collapses in crypto market. \n\nCheems is here for y\u2019all, whether you have lost your house, risked your health, or got fucked by Doge, come to Cheems and gather a crowd, together, we can generate more wealth.\n\n\n\u3010What makes your project unique?\u3011\n\nCheems ain\u2019t about pump and dump, Cheems is purely here to remind you people who is the Lord of Memes.\n\n$Cheems will give up the permission to control the contract, have no tax income, no team reserves, absolutely no sources of income in anyway, 100% dedicated to the market.\n\n\n\u3010History of your project.\u3011\nNo\n\n\n\u3010What\u2019s next for your project?\u3011\nkeep meme and keep building on BNB Chain\n\n\u3010What can your token be used for?\u3011\nswap, invest, and any ecosystem project",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V3 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x0DF0587216a4a1bB7d5082fdc491d93d2dD4B413",
+  "fetched": "2026-12-21T22:56:18.221172+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.cheems.pet/",
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/LordCheems_Bsc",
+  "telegram_users": null,
+  "twitter": "https://x.com/LordCheems_bsc",
+  "twitter_followers": null,
+  "watchers": 4153
+ },
  "chutes": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -1094,7 +1115,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x7ad1A8Fc42Ac150B04dED5825D21a0C90b6d28D8",
-  "fetched": "2026-12-20T18:27:32.017439+00:00",
+  "fetched": "2026-12-21T22:58:40.894031+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.conconai.com",
@@ -1102,7 +1123,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/conconai",
   "telegram_users": null,
@@ -1160,6 +1181,66 @@
   "twitter": "https://x.com/convexfinance",
   "twitter_followers": null,
   "watchers": 32796
+ },
+ "cookie": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Marketing",
+   "Analytics",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "Animoca Brands Portfolio",
+   "Base Ecosystem",
+   "AI Agents",
+   "Binance Alpha Spotlight",
+   "InfoFi",
+   "Governance",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "BTSE",
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "BloFin"
+  ],
+  "cex_count": 33,
+  "chat": "https://docs.cookie.community/cookie-dao",
+  "commits_4w": null,
+  "description": "Cookie DAO is the largest AI agents index and a data layer for AI and humans. It created crypto\u2019s first AI Agents index, [cookie.fun](http://cookie.fun/), giving investors and traders a top-level overview of the AI agents market. It eliminates the need to blindly invest in hundreds of new AI agents by providing data that allows for informed and targeted investments. Real-time analytics make powerful decision-making easier and safer for traders to laser-pick the most promising agents to invest in or spot market and sentiment shifts in real time.\n\nBased on 7TB of live data feeds, Cookie DAO is building the primary infrastructure for AI agents-driven reality. Cookie DAO is the first project on the market to aggregate and index live data of all AI agents, presenting it in human\u2014and AI-friendly formats\u2014index dashboards and agent APIs.\n\nCookie DAO is powered by the COOKIE token, which guarantees that Cookie DAO keeps gathering and indexing the growing amount of AI agent data. It is a utility token that that grants access to the token-gated sections of the [cookie.fun](http://cookie.fun) index and is required for AI agents that plug into the Cookie DAO APIs.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Aerodrome Slipstream 3",
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": "https://discord.com/invite/XKhHrHtSHK",
+  "explorer": "https://bscscan.com/token/0xc0041ef357b183448b235a8ea73ce4e4ec8c265f",
+  "fetched": "2026-12-21T22:59:53.780714+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.cookie.fun/",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/cookie_dao",
+  "telegram_users": null,
+  "twitter": "https://x.com/cookiedotfun",
+  "twitter_followers": null,
+  "watchers": 33245
  },
  "coq-inu": {
   "categories": [
@@ -1490,7 +1571,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DQnkBM4eYYMnVE8Qy2K3BB7uts1fh2EwBVktEz6jpump",
-  "fetched": "2026-12-20T18:25:12.205453+00:00",
+  "fetched": "2026-12-21T22:57:21.460720+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.dji6930.com/",
@@ -1498,13 +1579,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/DOWGEPortal",
   "telegram_users": null,
   "twitter": "https://x.com/dji6930",
   "twitter_followers": null,
-  "watchers": 3504
+  "watchers": 3503
  },
  "dusk-network": {
   "categories": [
@@ -2143,7 +2224,7 @@
    "Bybit",
    "CoinUp.io"
   ],
-  "cex_count": 31,
+  "cex_count": 30,
   "chat": "http://chat.helium.com/",
   "commits_4w": null,
   "description": "Helium is a decentralized machine network powered by a physical blockchain. The network is created by gateways who also double as miners on our network. These gateway operators can earn tokens based on coverage they provide as well as transaction fees gained from machines connecting to their gateway\n\nHelium is a new cryptocurrency. Hotspots earn for providing and validating wireless coverage and when devices on the network connect to the internet through Hospots\n\nHelium is mined and distributed to Hotspot Owners, Helium Inc, and investors.\nThere is no pre-mine of Helium, and every month approximately 5,000,000 new Helium are minted.\n\nAt the end of each mining period, roughly every 30 to 60 mins, Helium is distributed according to the allocation shown:",
@@ -2153,7 +2234,7 @@
   ],
   "discord": null,
   "explorer": "https://explorer.helium.com/",
-  "fetched": "2026-12-20T18:27:35.233292+00:00",
+  "fetched": "2026-12-21T23:01:21.938048+00:00",
   "genesis": null,
   "github": "https://github.com/helium/erlang-hbbft",
   "homepage": "https://www.helium.com/",
@@ -2161,13 +2242,13 @@
    "solana"
   ],
   "reddit": "https://www.reddit.com/r/HeliumNetwork",
-  "sentiment_up": 50.0,
+  "sentiment_up": 33.33,
   "stars": null,
   "telegram": "https://t.me/helium_network",
   "telegram_users": null,
   "twitter": "https://x.com/helium",
   "twitter_followers": null,
-  "watchers": 129324
+  "watchers": 129322
  },
  "hodl-7": {
   "categories": [
@@ -2626,63 +2707,39 @@
   "twitter_followers": null,
   "watchers": 37711
  },
- "joe": {
+ "kishu-inu": {
   "categories": [
-   "Decentralized Exchange (DEX)",
-   "Exchange-based Tokens",
-   "Decentralized Finance (DeFi)",
-   "Yield Farming",
-   "Automated Market Maker (AMM)",
-   "BNB Chain Ecosystem",
-   "Avalanche Ecosystem",
-   "Launchpad",
-   "Arbitrum Ecosystem",
-   "Mantle Ecosystem",
-   "DeFiance Capital Portfolio",
-   "Delphi Ventures Portfolio",
-   "Dex Aggregator"
+   "Meme",
+   "Ethereum Ecosystem",
+   "Dog-Themed"
   ],
   "cex": [
-   "BVOX",
-   "Binance",
-   "BingX",
-   "Bitget",
-   "Bitkub",
-   "Bitrue",
-   "Bittime",
-   "Bitunix",
-   "BloFin",
-   "Crypto.com Exchange",
-   "Deepcoin",
-   "Gate"
+   "MEXC"
   ],
-  "cex_count": 28,
-  "chat": "https://joecontent.substack.com/",
+  "cex_count": 1,
+  "chat": null,
   "commits_4w": null,
-  "description": "Trader Joe is a leading decentralised exchange on Arbitrum, Avalanche and BNB Chain. \n\nOn the Trader Joe platform you can swap tokens, provide liquidity, yield farm and also shop for NFTs at the Joepegs Marketplace.\n\nThe Trader Joe DEX is powered by the Liquidity Book Automated Market Maker (AMM), the most efficient and versatile AMM in DeFi.\n\nJOE is the native governance token that also accrues a share of trading fees collected by Liquidity Pools.",
+  "description": "\"KISHU INU was created in April 2021 with the goal of being a decentralized meme project with true purpose.\n\nKISHU\u2019s mission is to bring popular cryptocurrency concepts to the mainstream. Unlike older, comparable projects, KISHU introduces holders to next-gen concepts such as participation rewards, NFTs, decentralized exchanges, and more.\n\nWithin the first month of its launch, KISHU made history by surpassing a $2 billion market cap and over 100,000 holders. This was an unprecedented milestone for a project of its kind, and proved the world\u2019s belief in the project.\"",
   "dex": [
-   "LFJ"
+   "Uniswap V2 (Ethereum)"
   ],
-  "discord": "https://discord.com/invite/lfj",
-  "explorer": "https://snowtrace.io/token/0x6e84a6216ea6dacc71ee8e6b0a5b7322eebc0fdd",
-  "fetched": "2026-12-18T18:57:32.331454+00:00",
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xa2b4c0af19cc16a6cfacce81f192b024d625817d",
+  "fetched": "2026-12-21T22:58:34.391183+00:00",
   "genesis": null,
-  "github": "https://github.com/traderjoe-xyz",
-  "homepage": "https://lfj.gg/avalanche",
+  "github": "https://github.com/Kishu-Inu/Kishu-Inu-Contracts",
+  "homepage": "https://kishu.finance/",
   "platforms": [
-   "arbitrum-one",
-   "avalanche",
-   "binance-smart-chain",
-   "mantle"
+   "ethereum"
   ],
-  "reddit": null,
-  "sentiment_up": 100.0,
+  "reddit": "https://www.reddit.com/r/KishuInu/",
+  "sentiment_up": null,
   "stars": null,
-  "telegram": null,
+  "telegram": "https://t.me/KishuInuCommunity",
   "telegram_users": null,
-  "twitter": "https://x.com/LFJ_gg",
+  "twitter": "https://x.com/InuKishu",
   "twitter_followers": null,
-  "watchers": 62885
+  "watchers": 84050
  },
  "kled-ai": {
   "categories": [
@@ -3299,7 +3356,7 @@
    "Bitkub",
    "Bitlo"
   ],
-  "cex_count": 48,
+  "cex_count": 52,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -3308,7 +3365,7 @@
   ],
   "discord": "https://discord.gg/memeland",
   "explorer": "https://etherscan.io/token/0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74",
-  "fetched": "2026-12-20T09:09:06.444681+00:00",
+  "fetched": "2026-12-21T22:57:31.095486+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.memecoin.org/",
@@ -3316,13 +3373,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/memecoin",
   "twitter_followers": null,
-  "watchers": 158043
+  "watchers": 158041
  },
  "merlin-chain": {
   "categories": [
@@ -3735,7 +3792,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://tonscan.org/address/EQAvlWFDxGF2lXm67y4yzC17wYKD9A0guwPkMs1gOsM__NOT",
-  "fetched": "2026-12-20T12:09:16.809576+00:00",
+  "fetched": "2026-12-21T22:57:24.672715+00:00",
   "genesis": null,
   "github": "https://github.com/OpenBuilders",
   "homepage": "https://t.me/notcoin_bot",
@@ -3743,13 +3800,13 @@
    "the-open-network"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 66.67,
   "stars": null,
   "telegram": "https://t.me/notcoin",
   "telegram_users": null,
   "twitter": "https://x.com/thenotcoin",
   "twitter_followers": null,
-  "watchers": 117785
+  "watchers": 117787
  },
  "orbs": {
   "categories": [
@@ -3881,7 +3938,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-20T18:28:51.939787+00:00",
+  "fetched": "2026-12-21T23:01:25.131310+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -3892,13 +3949,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.comhttps://www.reddit.com/r/OVR_AR_Platform/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/OVRtheReality",
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114933
+  "watchers": 114940
  },
  "peaq-2": {
   "categories": [
@@ -4111,6 +4168,47 @@
   "twitter_followers": null,
   "watchers": 21654
  },
+ "proprietary-trading-network": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "AI Agents",
+   "AI Applications",
+   "Bittensor Ecosystem",
+   "Trading Bots",
+   "Bittensor Subnets"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Kraken",
+   "Subnet Tokens"
+  ],
+  "cex_count": 3,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Vanta Network (VANTA) is a decentralized, permissionless infrastructure for prop trading, built on Bittensor as Subnet 8. The network evaluates simulated trading accounts, applies risk rules and distributes rewards onchain. Every scoring rule and every change to it is published in the network's open-source repository.",
+  "dex": [
+   "Aerodrome SlipStream"
+  ],
+  "discord": "https://discord.gg/vantatrading",
+  "explorer": "https://taostats.io/subnets/8/chart",
+  "fetched": "2026-12-21T23:01:28.379443+00:00",
+  "genesis": null,
+  "github": "https://github.com/taoshidev/vanta-network",
+  "homepage": "https://www.vantanetwork.io/",
+  "platforms": [
+   "base",
+   "bittensor"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/vantatrading",
+  "twitter_followers": null,
+  "watchers": 485
+ },
  "propy": {
   "categories": [
    "Tokenized Real Estate",
@@ -4298,6 +4396,44 @@
   "twitter_followers": null,
   "watchers": 4607
  },
+ "puss": {
+  "categories": [
+   "Meme",
+   "Tron Ecosystem",
+   "TRON Meme"
+  ],
+  "cex": [
+   "BingX",
+   "LBank",
+   "MEXC",
+   "Poloniex",
+   "XT.COM"
+  ],
+  "cex_count": 5,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "SunSwap V2"
+  ],
+  "discord": null,
+  "explorer": "https://tronscan.org/#/token20/TX5eXdf8458bZ77fk8xdvUgiQmC3L93iv7",
+  "fetched": "2026-12-21T22:57:27.886991+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://puss.meme/",
+  "platforms": [
+   "tron"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/+ilhuIKrbgCYzZjI1",
+  "telegram_users": null,
+  "twitter": "https://x.com/pussmemecoin",
+  "twitter_followers": null,
+  "watchers": 1356
+ },
  "qanplatform": {
   "categories": [
    "Smart Contract Platform",
@@ -4455,7 +4591,7 @@
    "Bitunix",
    "Bitvavo"
   ],
-  "cex_count": 30,
+  "cex_count": 32,
   "chat": null,
   "commits_4w": null,
   "description": "Renzo Finance is a blockchain technology company building the tools and infrastructure needed to make professional-grade yield strategies accessible onchain.\n\nRenzo takes strategies that have traditionally required professional trading desks and complex infrastructure and makes them easier to access and automate. The strategies operate directly inside accounts users already own and control. Users keep control of their assets and positions, and Renzo never pools or takes custody of their funds.\n\nThe debut product is Renzo Basis, a delta-neutral strategy running on Hyperliquid. It buys spot and shorts an equal-sized perpetual on the same asset, so price moves on the two legs offset each other. Yield comes from the funding rate that leveraged longs pay shorts, settled hourly. BTC and HYPE are the first markets, with additional markets added over time.",
@@ -4466,7 +4602,7 @@
   ],
   "discord": "https://discord.gg/renzoprotocol",
   "explorer": "https://etherscan.io/token/0x3b50805453023a91a8bf641e279401a0b23fa6f9",
-  "fetched": "2026-12-20T18:26:21.989457+00:00",
+  "fetched": "2026-12-21T22:59:50.581134+00:00",
   "genesis": null,
   "github": "https://github.com/Renzo-Protocol",
   "homepage": "https://www.renzofinance.com/",
@@ -4482,7 +4618,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/RenzoFinance",
   "twitter_followers": null,
-  "watchers": 12551
+  "watchers": 12550
  },
  "reppo": {
   "categories": [
@@ -4556,14 +4692,14 @@
   "dex": [
    "Aerodrome (Base)",
    "Aerodrome SlipStream",
-   "Curve (Arbitrum)",
    "Curve (Ethereum)",
    "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Base)"
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Ethereum)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-12-20T18:27:28.762142+00:00",
+  "fetched": "2026-12-21T22:58:37.654973+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -4580,7 +4716,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90684
+  "watchers": 90681
  },
  "resistance-dog": {
   "categories": [
@@ -4647,7 +4783,7 @@
    "Bitrue",
    "Bittime"
   ],
-  "cex_count": 39,
+  "cex_count": 40,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -4659,7 +4795,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-20T18:27:38.486135+00:00",
+  "fetched": "2026-12-21T22:59:57.006212+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -4669,13 +4805,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25858
+  "watchers": 25859
  },
  "saucecoin": {
   "categories": [
@@ -4743,52 +4879,6 @@
   "twitter": "https://x.com/ScamcoinSPL",
   "twitter_followers": null,
   "watchers": 1148
- },
- "seeker": {
-  "categories": [
-   "Infrastructure",
-   "Solana Ecosystem"
-  ],
-  "cex": [
-   "BingX",
-   "BitKan",
-   "Bitkub",
-   "Bitrue",
-   "Bitstamp by Robinhood",
-   "BloFin",
-   "Bybit",
-   "Byreal",
-   "CEX.IO",
-   "Coinbase Exchange",
-   "Crypto.com Exchange",
-   "Gate"
-  ],
-  "cex_count": 21,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Seeker is building a decentralized mobile ecosystem designed to challenge entrenched mobile incumbents through its TEEPin network architecture and community governance. It aims to solve the pain points of centralized app store gatekeeping, lack of developer freedom, and restricted user access to crypto applications. The vision is to create a community-owned platform with decentralized governance, no gatekeepers, direct developer-user access, and TEEPin security architecture.",
-  "dex": [
-   "Meteora",
-   "Orca",
-   "Raydium"
-  ],
-  "discord": "https://discord.gg/solanamobile",
-  "explorer": "https://solscan.io/token/SKRbvo6Gf7GondiT3BbTfuRDPqLWei4j2Qy2NPGZhW3",
-  "fetched": "2026-12-18T16:13:41.376468+00:00",
-  "genesis": null,
-  "github": "https://github.com/solana-mobile",
-  "homepage": "https://solanamobile.com/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/solanamobile",
-  "twitter_followers": null,
-  "watchers": 9157
  },
  "semicon-bull-3x-etf-bstocks-tokenized-stock": {
   "categories": [
@@ -5280,7 +5370,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xA1313eb9f3A445606D9583bcAc3ebeB56a858279",
-  "fetched": "2026-12-20T18:30:02.938238+00:00",
+  "fetched": "2026-12-21T23:02:31.617873+00:00",
   "genesis": null,
   "github": "https://github.com/src-company/tacit",
   "homepage": "https://tacit.finance",
@@ -5294,7 +5384,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tacitfi",
   "twitter_followers": null,
-  "watchers": 547
+  "watchers": 556
  },
  "test-3": {
   "categories": [
@@ -5550,7 +5640,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-20T18:26:25.224212+00:00",
+  "fetched": "2026-12-21T22:58:44.110826+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -5566,7 +5656,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 23495
+  "watchers": 23497
  },
  "velvet": {
   "categories": [
