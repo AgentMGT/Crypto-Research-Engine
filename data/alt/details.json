@@ -190,14 +190,14 @@
    "BloFin",
    "CEX.IO",
    "CoinW",
+   "Crypto.com Exchange",
    "Gate",
    "HTX",
    "KCEX",
    "Kraken",
-   "LBank",
-   "MEXC"
+   "LBank"
   ],
-  "cex_count": 14,
+  "cex_count": 15,
   "chat": null,
   "commits_4w": null,
   "description": "we're here to make you take the red pill. then, the blue pill.",
@@ -208,7 +208,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-  "fetched": "2026-12-20T12:12:58.460234+00:00",
+  "fetched": "2026-12-21T15:11:59.145291+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.arc.fun/",
@@ -216,13 +216,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/+CI-vivonuApiZWQ0",
   "telegram_users": null,
   "twitter": "https://x.com/arcdotfun",
   "twitter_followers": null,
-  "watchers": 14057
+  "watchers": 14059
  },
  "airtor-protocol": {
   "categories": [
@@ -486,7 +486,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xb2000000000000000000004c27f6523082f41d01",
-  "fetched": "2026-12-20T12:09:20.037681+00:00",
+  "fetched": "2026-12-21T15:07:10.702639+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://basecatonbase.com",
@@ -494,13 +494,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/basecatonbase",
   "telegram_users": null,
   "twitter": "https://x.com/BasecatOnBase",
   "twitter_followers": null,
-  "watchers": 1038
+  "watchers": 1037
  },
  "based-brett": {
   "categories": [
@@ -649,10 +649,9 @@
    "KCEX",
    "LBank",
    "MEXC",
-   "Poloniex",
    "XT.COM"
   ],
-  "cex_count": 5,
+  "cex_count": 4,
   "chat": null,
   "commits_4w": null,
   "description": "Bobo Coin is a meme Solana token based off of Bobo the Bear. Bobo the Bear is a meme character associated with bearish markets and is often posted on 4chan's /biz/ board. It originated in 2018 and has since gained popularity with over 40,000 mentions. Bobo is commonly shared alongside Apu Apustaja and Pepe the Frog memes to satirize poor investment choices and express pessimism in financial markets.",
@@ -661,7 +660,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump",
-  "fetched": "2026-12-19T18:12:29.424302+00:00",
+  "fetched": "2026-12-21T15:07:13.961544+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://bobothebear.io",
@@ -675,7 +674,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/bobocouncil",
   "twitter_followers": null,
-  "watchers": 440
+  "watchers": 438
  },
  "burn-lucky-sheep": {
   "categories": [
@@ -984,51 +983,6 @@
   "twitter": "https://x.com/clore_ai",
   "twitter_followers": null,
   "watchers": 23124
- },
- "codatta": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Big Data",
-   "BNB Chain Ecosystem",
-   "OKX Ventures Portfolio",
-   "Binance Alpha Spotlight"
-  ],
-  "cex": [
-   "Gate",
-   "KCEX",
-   "Kraken",
-   "KuCoin",
-   "LBank",
-   "MEXC",
-   "Ourbit",
-   "Toobit",
-   "Webot"
-  ],
-  "cex_count": 9,
-  "chat": null,
-  "commits_4w": null,
-  "description": "XnY Protocol is an on-chain layer that records contributions to datasets, makes ownership divisible, and distributes revenue as royalties to holders of ownership shares. Contributions are sealed as fingerprints bound to the contributor\u2019s identity, assembled into dataset versions, and revenue paid for those versions is distributed to whoever holds the ownership fractions. The protocol turns data contributions into royalties by creating a transparent, verifiable record of who contributed what, enabling contributors to retain rights and receive ongoing compensation as the data is used to train and test AI systems.",
-  "dex": [
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V3 (BSC)"
-  ],
-  "discord": null,
-  "explorer": "https://bscscan.com/token/0xE3225e11Cab122F1a126A28997788E5230838ab9",
-  "fetched": "2026-12-18T09:35:50.890087+00:00",
-  "genesis": null,
-  "github": "https://github.com/humanbased-ai",
-  "homepage": "https://xny.ai",
-  "platforms": [
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/codatta_io",
-  "telegram_users": null,
-  "twitter": "https://x.com/xnyai_hq",
-  "twitter_followers": null,
-  "watchers": 1962
  },
  "codec-flow": {
   "categories": [
@@ -1384,6 +1338,57 @@
   "twitter_followers": null,
   "watchers": 10096
  },
+ "dappos": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "AI Applications",
+   "Binance Alpha Spotlight"
+  ],
+  "cex": [
+   "BingX",
+   "Bitget",
+   "Gate",
+   "KCEX",
+   "Kraken",
+   "LBank",
+   "MEXC",
+   "Metric (BSC)",
+   "OKX",
+   "Poloniex",
+   "Toobit",
+   "Upbit"
+  ],
+  "cex_count": 12,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V3 (BSC)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x951f086a127e280724fd93ccc543f65065afeb5e",
+  "fetched": "2026-12-21T15:07:01.032237+00:00",
+  "genesis": null,
+  "github": "https://github.com/DappOSDao/",
+  "homepage": "https://dappos.com/",
+  "platforms": [
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 0.0,
+  "stars": null,
+  "telegram": "https://t.me/DapposOfficial",
+  "telegram_users": null,
+  "twitter": "https://x.com/dappOS_com",
+  "twitter_followers": null,
+  "watchers": 923
+ },
  "daydreams": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -1538,7 +1543,7 @@
   ],
   "discord": "https://discord.gg/dusk-official",
   "explorer": "https://apps.dusk.network/explorer/",
-  "fetched": "2026-12-20T12:11:45.573452+00:00",
+  "fetched": "2026-12-21T15:09:33.272210+00:00",
   "genesis": null,
   "github": "https://github.com/dusk-network/dusk-blockchain",
   "homepage": "https://dusk.network/",
@@ -1547,13 +1552,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/DuskNetwork/",
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/DuskNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/DuskFoundation",
   "twitter_followers": null,
-  "watchers": 32068
+  "watchers": 32066
  },
  "egl1": {
   "categories": [
@@ -1578,7 +1583,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xf4b385849f2e817e92bffbfb9aeb48f950ff4444",
-  "fetched": "2026-12-18T16:12:28.509993+00:00",
+  "fetched": "2026-12-21T15:08:17.144263+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://eagles.land",
@@ -1592,7 +1597,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/egll_american",
   "twitter_followers": null,
-  "watchers": 604
+  "watchers": 607
  },
  "ekubo-protocol": {
   "categories": [
@@ -1614,7 +1619,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x04c46e830bb56ce22735d5d8fc9cb90309317d0f",
-  "fetched": "2026-12-20T12:10:35.959678+00:00",
+  "fetched": "2026-12-21T15:09:23.649136+00:00",
   "genesis": null,
   "github": "https://github.com/EkuboProtocol",
   "homepage": "https://app.ekubo.org/",
@@ -1629,7 +1634,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/EkuboProtocol",
   "twitter_followers": null,
-  "watchers": 1950
+  "watchers": 1948
  },
  "flock-2": {
   "categories": [
@@ -2202,6 +2207,58 @@
   "twitter_followers": null,
   "watchers": 140
  },
+ "home": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "BNB Chain Ecosystem",
+   "Solana Ecosystem",
+   "Base Ecosystem",
+   "Account Abstraction",
+   "Dex Aggregator",
+   "Base Native"
+  ],
+  "cex": [
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitkub",
+   "Bitunix",
+   "Bitvavo",
+   "Bybit",
+   "Bybit EU",
+   "CoinW",
+   "Coinbase Exchange",
+   "Coinone"
+  ],
+  "cex_count": 30,
+  "chat": "https://blog.defi.app/",
+  "commits_4w": null,
+  "description": "Crypto's \"Everything App\" that makes DeFi as easy as using an iPhone, combining instant cross-chain swaps, yield farming, and perps trading with zero gas fees, zero bridging and full self-custody.\n\nDecentralized finance has massive potential, but several challenges have consistently held it back from broader adoption:\n-Complex User Experience: The steep learning curve, confusing interfaces, and technical barriers make DeFi intimidating for newcomers.\n-Fragmented Ecosystem: Managing assets across multiple blockchains can feel disjointed and labor-intensive, with users needing to navigate different platforms and tools.\n-Risk of User Errors: DeFi can be unforgiving\u2014losing a seed phrase or making a small mistake can lead to significant financial losses.\n-Issues with Centralized Exchanges: Centralized exchanges compromise control and security by holding custody of users' assets, which goes against the core principles of decentralization.\n\nDefi App directly addresses these issues to make DeFi simple, safe, and accessible:\n-Unified Platform: Defi App provides native account abstraction, allowing you to connect your wallets and manage all your assets without dealing with technical intricacies. There\u2019s no need to navigate multiple tools or migrate assets across chains\u2014everything you need is in one place.\n-Cross-Chain Capabilities: Our platform supports seamless engagement across different blockchain networks. Swap tokens, leverage assets, or yield farm\u2014Defi App breaks down chain bound",
+  "dex": [
+   "Meteora",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": "https://discord.com/invite/defiapp",
+  "explorer": "https://basescan.org/token/0x4bfaa776991e85e5f8b1255461cbbd216cfc714f",
+  "fetched": "2026-12-21T15:05:54.089949+00:00",
+  "genesis": null,
+  "github": "https://github.com/defi-app",
+  "homepage": "https://defi.app",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 62.5,
+  "stars": null,
+  "telegram": "https://t.me/OfficialDefiApp",
+  "telegram_users": null,
+  "twitter": "https://x.com/defiapp",
+  "twitter_followers": null,
+  "watchers": 3805
+ },
  "hunt-token": {
   "categories": [
    "Gaming (GameFi)",
@@ -2698,48 +2755,6 @@
   "twitter_followers": null,
   "watchers": 472
  },
- "landwolf-0x67": {
-  "categories": [
-   "Meme",
-   "Ethereum Ecosystem",
-   "The Boy\u2019s Club"
-  ],
-  "cex": [
-   "BTSE",
-   "BingX",
-   "BloFin",
-   "Gate",
-   "GroveX",
-   "MEXC",
-   "Poloniex",
-   "XT.COM"
-  ],
-  "cex_count": 8,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Launched in April, $WOLF coin, also known as Landwolf, was gifted to the community by its developer and has rapidly evolved into an unstoppable force with a vibrant and engaged community. Inspired by the playful and imaginative world of 'Boysclub' by Matt Furie, $WOLF coin embraces the spirit of fun and camaraderie. It is designed solely for entertainment purposes, with no inherent utility but to serve as a token of enjoyment and community participation. As a true token 'for the People,' $WOLF coin continues to foster a lively and supportive environment where members can connect, share, and revel in the joy of collective amusement.",
-  "dex": [
-   "Curve (Ethereum)",
-   "Uniswap V2 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x67466be17df832165f8c80a5a120ccc652bd7e69",
-  "fetched": "2026-12-18T09:33:21.929109+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://boysclubwolf.com/",
-  "platforms": [
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": null,
-  "twitter_followers": null,
-  "watchers": 6384
- },
  "liquity": {
   "categories": [
    "Decentralized Finance (DeFi)",
@@ -2907,6 +2922,7 @@
   "cex": [
    "BVOX",
    "Binance",
+   "Binance US",
    "BitKan",
    "Bitkub",
    "Bitlo",
@@ -2915,10 +2931,9 @@
    "Bitunix",
    "Bitvavo",
    "BtcTurk | Kripto",
-   "Bybit",
-   "CoinW"
+   "Bybit"
   ],
-  "cex_count": 36,
+  "cex_count": 37,
   "chat": null,
   "commits_4w": null,
   "description": "What is Magic?\n\nMAGIC is the native token of Treasure. Treasure creates AI-powered entertainment experiences using MAGIC.",
@@ -2932,7 +2947,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342",
-  "fetched": "2026-12-20T12:13:01.658490+00:00",
+  "fetched": "2026-12-21T15:10:49.523521+00:00",
   "genesis": null,
   "github": "https://github.com/TreasureProject",
   "homepage": "https://treasure.lol/",
@@ -2942,13 +2957,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 38898
+  "watchers": 38901
  },
  "mamo": {
   "categories": [
@@ -3054,7 +3069,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
-  "fetched": "2026-12-19T18:12:22.903131+00:00",
+  "fetched": "2026-12-21T15:07:07.535387+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://manyushiba.com/",
@@ -3062,7 +3077,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/ManyuShiba",
   "telegram_users": null,
@@ -3102,7 +3117,7 @@
   ],
   "discord": "https://discord.gg/pdQZyyy",
   "explorer": "https://etherscan.io/token/0x57b946008913b82e4df85f501cbaed910e58d26c",
-  "fetched": "2026-12-20T12:10:32.712373+00:00",
+  "fetched": "2026-12-21T15:09:36.465465+00:00",
   "genesis": null,
   "github": "https://github.com/marlinprotocol/OpenWeaver",
   "homepage": "https://www.marlin.org/",
@@ -3437,7 +3452,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://suiscan.xyz/mainnet/coin/0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT/txs",
-  "fetched": "2026-12-20T12:09:13.581643+00:00",
+  "fetched": "2026-12-21T15:05:57.491009+00:00",
   "genesis": null,
   "github": "https://github.com/mmt-finance/clmm-sdk",
   "homepage": "https://www.mmt.finance/",
@@ -3446,13 +3461,13 @@
    "sui"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/mmtfinance",
   "telegram_users": null,
   "twitter": "https://x.com/MMTFinance",
   "twitter_followers": null,
-  "watchers": 4377
+  "watchers": 4386
  },
  "moo-deng": {
   "categories": [
@@ -3585,7 +3600,7 @@
   ],
   "discord": "https://discord.com/invite/natix-network-811964821000028160",
   "explorer": "https://solscan.io/token/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
-  "fetched": "2026-12-20T12:11:42.364337+00:00",
+  "fetched": "2026-12-21T15:10:39.895188+00:00",
   "genesis": null,
   "github": "https://github.com/natixnetwork",
   "homepage": "https://www.natix.network/",
@@ -3593,13 +3608,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 41.67,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/NATIXNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/NATIXNetwork",
   "twitter_followers": null,
-  "watchers": 8405
+  "watchers": 8442
  },
  "ninja-squad": {
   "categories": [
@@ -3736,95 +3751,6 @@
   "twitter_followers": null,
   "watchers": 117785
  },
- "numeraire": {
-  "categories": [
-   "Decentralized Finance (DeFi)",
-   "Analytics",
-   "Ethereum Ecosystem",
-   "Paradigm Portfolio",
-   "DragonFly Capital Portfolio",
-   "Energi Ecosystem"
-  ],
-  "cex": [
-   "BTCC",
-   "BTSE",
-   "BVOX",
-   "Biconomy.com",
-   "Binance",
-   "Binance US",
-   "BingX",
-   "Bit2Me",
-   "BitKan",
-   "Bitget",
-   "Bitlo",
-   "Bitrue"
-  ],
-  "cex_count": 42,
-  "chat": null,
-  "commits_4w": null,
-  "description": "",
-  "dex": [
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x1776e1f26f98b1a5df9cd347953a26dd3cb46671",
-  "fetched": "2026-12-18T12:45:01.256778+00:00",
-  "genesis": "2017-06-20",
-  "github": "https://github.com/erasureprotocol/erasure-protocol",
-  "homepage": "https://numer.ai/",
-  "platforms": [
-   "energi",
-   "ethereum"
-  ],
-  "reddit": "https://www.reddit.com/r/numerai",
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/numerai",
-  "twitter_followers": null,
-  "watchers": 33619
- },
- "onyc": {
-  "categories": [
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Real World Assets (RWA)",
-   "Yield-Bearing Stablecoin"
-  ],
-  "cex": [
-   "Manifest"
-  ],
-  "cex_count": 1,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Licensed to deploy digital assets as insurance collateral, OnRe provides a new class of investors with direct access consistent real-world returns. Through structured products designed to generate yield in both rising and falling markets, OnRe offers a return profile not achievable in traditional finance. With an emphasis on transparency, scalability, and capital efficiency, OnRe is redefining how capital supports reinsurance, creating access to an industry that has historically remained out of reach.\n\nThe first product, ONyc, is a multi-collateral, yield-bearing asset backed by stablecoins and used to underwrite real world private placements and accrue yield from reinsurance premiums. ONyc targets a base yield exceeding 16%, driven by reinsurance performance that remains uncorrelated across market cycles. Alongside this base return, the collateral assets themselves contribute additional yield, resulting in a compound, multi-source return designed to deliver steady performance and capture upside as markets evolve.\n\nCurrently collateralized in sUSDe, ONyc combines uncorrelated real-world yield with crypto-native yield opportunities. Through this approach, OnRe aims to connect digital asset allocators to the $750 billion reinsurance market.",
-  "dex": [
-   "Meteora",
-   "Orca",
-   "Raydium (CLMM)"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/5Y8NV33Vv7WbnLfq3zBcKSdYPrk7g2KoiQoe7M2tcxp5",
-  "fetched": "2026-12-18T09:35:54.057088+00:00",
-  "genesis": null,
-  "github": "https://github.com/onre-finance",
-  "homepage": "https://onre.finance",
-  "platforms": [
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/onrefinance",
-  "twitter_followers": null,
-  "watchers": 431
- },
  "orbs": {
   "categories": [
    "Infrastructure",
@@ -3921,57 +3847,6 @@
   "twitter": "https://x.com/OREsupply",
   "twitter_followers": null,
   "watchers": 5370
- },
- "osaka-protocol": {
-  "categories": [
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "Avalanche Ecosystem",
-   "Polygon Ecosystem",
-   "Meme",
-   "Arbitrum Ecosystem",
-   "Ethereum Ecosystem",
-   "Optimism Ecosystem",
-   "Base Ecosystem",
-   "Dog-Themed",
-   "Base Native"
-  ],
-  "cex": [
-   "Ourbit",
-   "XT.COM"
-  ],
-  "cex_count": 2,
-  "chat": "https://medium.com/@mephis3",
-  "commits_4w": null,
-  "description": "Osaka protocol is a decentralized project that started with an airdrop for 30% of total supply to all people that sold SHIB before it went to moon. The purpose of Osaka Phase 1 is to establish a distributed community that works together to propagate the ecosystem.",
-  "dex": [
-   "LFJ",
-   "PancakeSwap (v2)",
-   "Uniswap V2 (Base)",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Arbitrum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0xa21af1050f7b26e0cff45ee51548254c41ed6b5c",
-  "fetched": "2026-12-18T09:33:18.756204+00:00",
-  "genesis": null,
-  "github": "https://github.com/osakaprotocol",
-  "homepage": "https://osaka.win",
-  "platforms": [
-   "arbitrum-one",
-   "avalanche",
-   "base",
-   "binance-smart-chain"
-  ],
-  "reddit": null,
-  "sentiment_up": 0.0,
-  "stars": null,
-  "telegram": "https://t.me/Osakaprotocol",
-  "telegram_users": null,
-  "twitter": "https://x.com/osakaprotocol",
-  "twitter_followers": null,
-  "watchers": 29690
  },
  "ovr": {
   "categories": [
@@ -4169,7 +4044,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-12-20T12:11:52.022110+00:00",
+  "fetched": "2026-12-21T15:09:26.852588+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -4183,7 +4058,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16902
+  "watchers": 16900
  },
  "power-ledger": {
   "categories": [
@@ -4445,7 +4320,7 @@
   ],
   "discord": "https://discord.com/invite/pEHCdjEJQc",
   "explorer": "https://etherscan.io/token/0xaaa9214f675316182eaa21c85f0ca99160cc3aaa",
-  "fetched": "2026-12-19T18:27:41.822951+00:00",
+  "fetched": "2026-12-21T15:09:30.060120+00:00",
   "genesis": null,
   "github": "https://github.com/qanplatform/qanx-token",
   "homepage": "https://www.qanplatform.com/",
@@ -4454,13 +4329,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/QANplatform/",
-  "sentiment_up": 70.0,
+  "sentiment_up": 75.0,
   "stars": null,
   "telegram": "https://t.me/QANplatform",
   "telegram_users": null,
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
-  "watchers": 21294
+  "watchers": 21297
  },
  "railgun": {
   "categories": [
@@ -4632,7 +4507,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xff8104251e7761163fac3211ef5583fb3f8583d6",
-  "fetched": "2026-12-20T12:11:48.810834+00:00",
+  "fetched": "2026-12-21T15:10:43.110685+00:00",
   "genesis": null,
   "github": "https://github.com/Reppo-Labs",
   "homepage": "https://reppo.xyz/",
@@ -4646,7 +4521,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/Reppo",
   "twitter_followers": null,
-  "watchers": 1274
+  "watchers": 1275
  },
  "reserve-rights-token": {
   "categories": [
@@ -5147,9 +5022,9 @@
    "Gate",
    "HTX",
    "Indodax",
-   "MEXC",
    "OKX",
    "Ourbit",
+   "Poloniex",
    "Upbit"
   ],
   "cex_count": 10,
@@ -5162,7 +5037,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x744d70fdbe2ba4cf95131626614a1763df805b9e",
-  "fetched": "2026-12-19T18:16:23.759431+00:00",
+  "fetched": "2026-12-21T15:08:20.400305+00:00",
   "genesis": "2017-06-19",
   "github": "https://github.com/status-im/status-react",
   "homepage": "https://status.im/",
@@ -5170,13 +5045,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/statusim/",
-  "sentiment_up": 50.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/ethstatus",
   "twitter_followers": null,
-  "watchers": 18259
+  "watchers": 18258
  },
  "stonk-3": {
   "categories": [
@@ -5453,7 +5328,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
-  "fetched": "2026-12-20T09:09:12.888155+00:00",
+  "fetched": "2026-12-21T15:07:04.288510+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://testtoken.vip/",
@@ -5467,7 +5342,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/TestonBSC",
   "twitter_followers": null,
-  "watchers": 3148
+  "watchers": 3150
  },
  "the-innovation-game": {
   "categories": [
@@ -5540,7 +5415,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x27f6c8289550fCE67f6B50BeD1F519966aFE5287",
-  "fetched": "2026-12-20T12:13:07.999564+00:00",
+  "fetched": "2026-12-21T15:10:52.678938+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.tokenisedgbp.com",
@@ -5622,7 +5497,7 @@
   ],
   "discord": "https://discord.com/invite/reilabs",
   "explorer": "https://basescan.org/token/0x6B2504A03ca4D43d0D73776F6aD46dAb2F2a4cFD",
-  "fetched": "2026-12-19T09:49:06.720839+00:00",
+  "fetched": "2026-12-21T15:11:55.947574+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://reilabs.org/",
@@ -5630,13 +5505,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/reiportal",
   "telegram_users": null,
   "twitter": "https://x.com/rei_labs",
   "twitter_followers": null,
-  "watchers": 5161
+  "watchers": 5162
  },
  "usual": {
   "categories": [
@@ -6044,7 +5919,7 @@
    "BitDelta",
    "BitKan"
   ],
-  "cex_count": 44,
+  "cex_count": 46,
   "chat": null,
   "commits_4w": null,
   "description": "Yearn Finance is a suite of products in Decentralized Finance (DeFi) that provides lending aggregation, yield generation, and insurance on the Ethereum blockchain. The protocol is maintained by various independent developers and is governed by YFI holders.\n\nIt started out as a passion project by Andre Cronje to automate the process of switching capital between lending platforms in search of the best yield offered, as the lending yield is a floating rate rather than fixed rate. Funds are shifted between dYdX, AAVE, and Compound automatically as interest rates change between these protocols.&nbsp;\n\nThe service offered includes major USD tokens such as DAI, USDT, USDC, and TUSD. For example, if a user deposits DAI into yearn.finance, the user will receive yDAI token in return, which is a yield-bearing DAI token.&nbsp;\n\nLater on, it collaborated with Curve Finance to release a yield-bearing USD tokens pool that includes four y-tokens: yDAI, yUSDT, yUSDC and yTUSD, it is named as yUSD.&nbsp;\n\nYearn Finance debuted the vault feature after its token launch, igniting a frenzy on automated yield farming and is considered the initiator of the category of yield farming aggregator. Basically, the vault will help users to claim yield farming rewards and sell it for the underlying assets.&nbsp;\n\nVaults benefit users by socializing gas costs, automating the yield generation and rebalancing process, and automatically shifting capital as opportunities arise. End users also do not need to have",
@@ -6057,7 +5932,7 @@
   ],
   "discord": "https://discord.gg/93PHbB4",
   "explorer": "https://etherscan.io/token/0x0bc529c00c6401aef6d220be8c6ea1667f6ad93e",
-  "fetched": "2026-12-20T09:12:52.338927+00:00",
+  "fetched": "2026-12-21T15:10:46.304406+00:00",
   "genesis": null,
   "github": "https://github.com/yearn",
   "homepage": "https://yearn.fi/",
@@ -6074,7 +5949,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/yearnfi",
   "twitter_followers": null,
-  "watchers": 70390
+  "watchers": 70394
  },
  "yee-token": {
   "categories": [
