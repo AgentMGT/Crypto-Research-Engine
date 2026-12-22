@@ -287,7 +287,7 @@
    "Kraken",
    "LBank"
   ],
-  "cex_count": 15,
+  "cex_count": 16,
   "chat": null,
   "commits_4w": null,
   "description": "we're here to make you take the red pill. then, the blue pill.",
@@ -298,7 +298,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-  "fetched": "2026-12-21T15:11:59.145291+00:00",
+  "fetched": "2026-12-22T20:32:34.100581+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.arc.fun/",
@@ -306,13 +306,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/+CI-vivonuApiZWQ0",
   "telegram_users": null,
   "twitter": "https://x.com/arcdotfun",
   "twitter_followers": null,
-  "watchers": 14059
+  "watchers": 14057
  },
  "airtor-protocol": {
   "categories": [
@@ -1398,15 +1398,13 @@
    "Made in USA"
   ],
   "cex": [
-   "Balancer V2 (Avalanche)",
    "Crypto.com Exchange",
    "Gate",
    "HTX",
    "Kraken",
-   "KuCoin",
-   "SAFEbit"
+   "KuCoin"
   ],
-  "cex_count": 7,
+  "cex_count": 5,
   "chat": null,
   "commits_4w": null,
   "description": "We are the #1 meme coin on AVAX. Founded by well respected members of the community. They took no distribution and put the entire supply of the coin with 150 avax in initial liquidity. The contract has been fully renounced and liquidity burned. ",
@@ -1416,7 +1414,7 @@
   ],
   "discord": "https://discord.gg/5Nde2b9B3m",
   "explorer": "https://snowtrace.io/token/0x420fca0121dc28039145009570975747295f2329?chainid=43114",
-  "fetched": "2026-12-21T09:17:05.298114+00:00",
+  "fetched": "2026-12-22T20:29:53.417758+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.coqinu.com/",
@@ -1424,13 +1422,13 @@
    "avalanche"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/coqinuavax",
   "twitter_followers": null,
-  "watchers": 52863
+  "watchers": 52861
  },
  "cow-protocol": {
   "categories": [
@@ -1660,6 +1658,46 @@
   "twitter": "https://x.com/daydreamsagents",
   "twitter_followers": null,
   "watchers": 1369
+ },
+ "diem": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "Base Native",
+   "Venice Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Aero Volatile (Base)",
+   "Coinbase Exchange"
+  ],
+  "cex_count": 3,
+  "chat": "https://www.youtube.com/@askvenice",
+  "commits_4w": null,
+  "description": "DIEM transforms AI compute from a service you rent into an onchain asset you own: tokenized intelligence. Each Diem token represents $1 per day of Venice API capacity that never expires and never changes value. \nDIEM are ERC20 tokens on Base and can be transferred, traded, and staked. DIEM can only be minted by locking staked VVV (sVVV), making DIEM and VVV a foundational assets for onchain AI.\nTokenizing intelligence with DIEM creates new possibilities:\n\nDevelopers/agents: 1 DIEM = $1/day Venice API access, forever\nVVV holders: Monetize unused compute as DIEM \u2192 earn yield \u2192 buy back later to unlock VVV\nApps: Fixed AI costs, guaranteed capacity, no variable API bills\nOnchain economy: Agents own their intelligence, DeFi collateralizes compute\n\nMinting DIEM with VVV creates a brand-new onchain building block for AI \u2013 programmable, composable compute\n",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/address/0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
+  "fetched": "2026-12-22T20:31:11.031724+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://venice.ai",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/AskVenice",
+  "twitter_followers": null,
+  "watchers": 1518
  },
  "dot": {
   "categories": [
@@ -2111,13 +2149,13 @@
    "Bitrue",
    "Bitvavo",
    "Bybit",
+   "Coinone",
    "Crypto.com Exchange",
    "Gate",
    "Kraken",
-   "MEXC",
-   "Mudrex"
+   "MEXC"
   ],
-  "cex_count": 13,
+  "cex_count": 14,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -2131,7 +2169,7 @@
   ],
   "discord": "https://discord.gg/MTZu6Hf57d",
   "explorer": "https://etherscan.io/token/0x3432b6a60d23ca0dfca7761b7ab56459d9c964d0",
-  "fetched": "2026-12-21T09:20:44.039253+00:00",
+  "fetched": "2026-12-22T20:31:20.923241+00:00",
   "genesis": null,
   "github": "https://github.com/fraxfinance/frax-solidity",
   "homepage": "https://frax.finance",
@@ -2142,13 +2180,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/fraxfinance",
   "telegram_users": null,
   "twitter": "https://x.com/fraxfinance",
   "twitter_followers": null,
-  "watchers": 41105
+  "watchers": 41115
  },
  "funfair": {
   "categories": [
@@ -2802,58 +2840,6 @@
   "twitter_followers": null,
   "watchers": 1881
  },
- "jito-governance-token": {
-  "categories": [
-   "Decentralized Finance (DeFi)",
-   "Solana Ecosystem",
-   "Liquid Staking Governance Tokens",
-   "Multicoin Capital Portfolio",
-   "Alameda Research Portfolio",
-   "Delphi Ventures Portfolio",
-   "Liquid Staking",
-   "Made in USA"
-  ],
-  "cex": [
-   "Azbit",
-   "BTCC",
-   "BTSE",
-   "BVOX",
-   "Backpack Exchange ",
-   "Biconomy.com",
-   "Binance",
-   "Binance US",
-   "BingX",
-   "BitDelta",
-   "BitKan",
-   "Bitget"
-  ],
-  "cex_count": 70,
-  "chat": "https://www.youtube.com/@jitosolana",
-  "commits_4w": null,
-  "description": "JTO is the governance token of the Jito Network. Jito Network is a major contributor to the Solana ecosystem through its JitoSOL liquid staking pool, and its collection of MEV products. Users can exchange their SOL for JitoSOL. In return, holders maintain SOL\u2019s liquidity and DeFi opportunities while earning yield from staking. JitoSOL uniquely provides its holders with additional rewards from transaction revenue associated with MEV extraction on Solana. Maximum extractable value (MEV) describes profit opportunities attributable to the specific order of transaction execution. For example, a large swap on Orca can lower the pool\u2019s price below that of Raydium or Serum. Traders will race to profit from that price difference and this arbitrage is considered MEV. The Jito Foundation was created to minimize the negative impacts of MEV, equitably distribute the profits and increase transparency. Jito published an open source validator client designed to create a competitive market for MEV extraction. The client enables auctions within each block for the opportunity to capture that block\u2019s MEV. Traders submit bids, and the highest bidders within each block can harvest available MEV.",
-  "dex": [
-   "Meteora",
-   "Orca",
-   "Raydium (CLMM)"
-  ],
-  "discord": "https://discord.gg/jtxcommunity",
-  "explorer": "https://solscan.io/token/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
-  "fetched": "2026-12-19T18:11:19.618716+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.jito.network/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/jtx_trade",
-  "telegram_users": null,
-  "twitter": "https://x.com/jito",
-  "twitter_followers": null,
-  "watchers": 37711
- },
  "jobcoin-2": {
   "categories": [
    "Solana Ecosystem",
@@ -2958,42 +2944,6 @@
   "twitter": "https://x.com/useKled",
   "twitter_followers": null,
   "watchers": 2004
- },
- "knots": {
-  "categories": [
-   "Solana Ecosystem",
-   "Meme",
-   "Solana Meme",
-   "StonkFun Ecosystem"
-  ],
-  "cex": [
-   "Poloniex"
-  ],
-  "cex_count": 1,
-  "chat": null,
-  "commits_4w": null,
-  "description": "STONK backwards is KNOTS\n\nThey are in a constant symbiosis and feed on each other\n\nHolding $KNOTS earns you $STONK rewards from a 3% transfer tax\n\nEvery time $KNOTS moves, part of the transaction fee goes back to $KNOTS holders in $STONK.\n\nInstead of another Memecoin that needs a 14 page explanation for why it exists, the two memes are directly connected through the token mechanics.\n\nSometimes the best ideas are the ones you understand immediately.",
-  "dex": [
-   "Meteora",
-   "Raydium"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
-  "fetched": "2026-12-19T18:26:32.184601+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://www.knotsstonk.com/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/knotsstonk",
-  "telegram_users": null,
-  "twitter": "https://x.com/KnotsOnStonk",
-  "twitter_followers": null,
-  "watchers": 472
  },
  "liquity": {
   "categories": [
@@ -3124,7 +3074,7 @@
    "BtcTurk | Kripto",
    "Bybit"
   ],
-  "cex_count": 37,
+  "cex_count": 36,
   "chat": null,
   "commits_4w": null,
   "description": "What is Magic?\n\nMAGIC is the native token of Treasure. Treasure creates AI-powered entertainment experiences using MAGIC.",
@@ -3138,7 +3088,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342",
-  "fetched": "2026-12-21T15:10:49.523521+00:00",
+  "fetched": "2026-12-22T20:32:30.796129+00:00",
   "genesis": null,
   "github": "https://github.com/TreasureProject",
   "homepage": "https://treasure.lol/",
@@ -3148,13 +3098,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 38901
+  "watchers": 38900
  },
  "mamo": {
   "categories": [
@@ -3224,7 +3174,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
-  "fetched": "2026-12-21T15:07:07.535387+00:00",
+  "fetched": "2026-12-22T20:29:56.567000+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://manyushiba.com/",
@@ -3272,7 +3222,7 @@
   ],
   "discord": "https://discord.gg/pdQZyyy",
   "explorer": "https://etherscan.io/token/0x57b946008913b82e4df85f501cbaed910e58d26c",
-  "fetched": "2026-12-21T15:09:36.465465+00:00",
+  "fetched": "2026-12-22T20:32:27.551266+00:00",
   "genesis": null,
   "github": "https://github.com/marlinprotocol/OpenWeaver",
   "homepage": "https://www.marlin.org/",
@@ -3281,7 +3231,7 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/marlinprotocol/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/marlinprotocol",
   "telegram_users": null,
@@ -3317,7 +3267,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xfe189e97832da1573e4e4ff034f4ffc3a15c7777#transactions",
-  "fetched": "2026-12-21T09:18:15.169189+00:00",
+  "fetched": "2026-12-22T20:30:07.387394+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.marscoinbnb.com/",
@@ -3325,13 +3275,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/MarsCoin7777",
   "twitter_followers": null,
-  "watchers": 2415
+  "watchers": 2420
  },
  "mass-vehicle-ledger": {
   "categories": [
@@ -4541,7 +4491,7 @@
   ],
   "discord": "https://discord.com/invite/pEHCdjEJQc",
   "explorer": "https://etherscan.io/token/0xaaa9214f675316182eaa21c85f0ca99160cc3aaa",
-  "fetched": "2026-12-21T15:09:30.060120+00:00",
+  "fetched": "2026-12-22T20:31:14.410245+00:00",
   "genesis": null,
   "github": "https://github.com/qanplatform/qanx-token",
   "homepage": "https://www.qanplatform.com/",
@@ -4550,13 +4500,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/QANplatform/",
-  "sentiment_up": 75.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/QANplatform",
   "telegram_users": null,
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
-  "watchers": 21297
+  "watchers": 21298
  },
  "railgun": {
   "categories": [
@@ -5194,7 +5144,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "fetched": "2026-12-21T09:20:40.875047+00:00",
+  "fetched": "2026-12-22T20:31:17.663849+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.stonkfun.xyz/",
@@ -5202,13 +5152,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/StonkFunXyz",
   "telegram_users": null,
   "twitter": "https://x.com/LaunchOnSF",
   "twitter_followers": null,
-  "watchers": 7301
+  "watchers": 7303
  },
  "super-inu-2": {
   "categories": [
@@ -5236,7 +5186,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-  "fetched": "2026-12-19T18:12:26.165758+00:00",
+  "fetched": "2026-12-22T20:29:50.135805+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.stonkfun.xyz/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
@@ -5244,13 +5194,48 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 821
+  "watchers": 826
+ },
+ "surplus-intelligence": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "Bankr Ecosystem"
+  ],
+  "cex": [
+   "Matcha (Base)"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Surplus Intelligence is the largest market for AI inference.\n\nInference is becoming a core cost of software. Agents, coding tools, and automated workflows will call models constantly. That creates a demand for a cheaper, more liquid, more programmable market for inference.\n\nSurplus turns unused capacity into revenue, and turns inference into a market-priced resource.",
+  "dex": [
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": "https://discord.gg/HhkJR6HCd",
+  "explorer": "https://basescan.org/token/0x5F29BF1588AD90060A5fA99950Da88cA60b9F03B",
+  "fetched": "2026-12-22T20:31:24.164043+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.surplusintelligence.ai/",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 58.33,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/AskSurplus",
+  "twitter_followers": null,
+  "watchers": 838
  },
  "sushi": {
   "categories": [
@@ -5441,7 +5426,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
-  "fetched": "2026-12-21T15:07:04.288510+00:00",
+  "fetched": "2026-12-22T20:29:59.807177+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://testtoken.vip/",
