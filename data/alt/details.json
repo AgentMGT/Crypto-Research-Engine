@@ -37,11 +37,11 @@
    "Biconomy.com",
    "Bilaxy",
    "Binance",
+   "Binance US",
    "BingX",
    "Bit2Me",
    "BitDelta",
-   "Bitazza",
-   "Bitbaby"
+   "Bitazza"
   ],
   "cex_count": 60,
   "chat": "https://www.youtube.com/@1inch_swap",
@@ -57,7 +57,7 @@
   ],
   "discord": "https://discord.com/invite/1inch",
   "explorer": "https://etherscan.io/token/0x111111111117dc0aa78b770fa6a738034120c302",
-  "fetched": "2026-12-20T18:28:55.164582+00:00",
+  "fetched": "2026-12-22T17:48:14.059378+00:00",
   "genesis": null,
   "github": "https://github.com/1inch",
   "homepage": "https://1inch.com/",
@@ -74,7 +74,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/1inch",
   "twitter_followers": null,
-  "watchers": 118421
+  "watchers": 118424
  },
  "adex": {
   "categories": [
@@ -226,6 +226,41 @@
   "twitter": "https://x.com/AethirCloud",
   "twitter_followers": null,
   "watchers": 42664
+ },
+ "agoras-currency-of-tau": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Smart Contract Platform",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [
+   "MEXC"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Agoras is the native currency of Tau, and it\u2019s designed as money you can program. Terms can be attached to the funds themselves, in the same plain language used for account rules. These terms can set how fast it can be spent, what it can be spent on, when it comes back and when it stops existing. For example, you can send 2,000 AGRS that can only be spent at 500 a week, or send funds to a brother so that anything unspent returns after 30 days. You can also send a donation that can only be spent on registered charitable purposes, and that restriction stays with the funds even if they\u2019re passed on. Because the terms travel with the money, they\u2019re enforced wherever it goes, and no one has to remember to follow up.",
+  "dex": [
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x738865301a9b7dd80dc3666dd48cf034ec42bdda",
+  "fetched": "2026-12-22T17:47:07.582803+00:00",
+  "genesis": null,
+  "github": "https://github.com/idni/tau",
+  "homepage": "https://tau.net/",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/tauchain",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": null,
+  "twitter_followers": null,
+  "watchers": 9673
  },
  "ai-rig-complex": {
   "categories": [
@@ -727,6 +762,48 @@
   "twitter_followers": null,
   "watchers": 181
  },
+ "binance-peg-dogecoin": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Avalanche Ecosystem",
+   "Meme",
+   "Binance-Peg Tokens"
+  ],
+  "cex": [
+   "THENA V3",
+   "Unchain X"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Tokens that are wrapped and pegged by Binance on a 1:1 ratio to the corresponding native token. Also supports BEP20 token deposits and withdrawals at Binance.com",
+  "dex": [
+   "ApeSwap",
+   "BabyDogeSwap",
+   "BabySwap",
+   "Bakeryswap",
+   "Biswap",
+   "Biswap V3"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/address/0xba2ae424d960c26247dd6c32edc70b295c744c43",
+  "fetched": "2026-12-22T17:45:48.139929+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "http://dogecoin.com/",
+  "platforms": [
+   "avalanche",
+   "binance-smart-chain"
+  ],
+  "reddit": "https://www.reddit.com/r/dogecoin/",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/dogecoin",
+  "twitter_followers": null,
+  "watchers": 6733
+ },
  "bobo-coin-2": {
   "categories": [
    "Solana Ecosystem",
@@ -750,7 +827,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump",
-  "fetched": "2026-12-21T15:07:13.961544+00:00",
+  "fetched": "2026-12-22T17:47:01.061742+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://bobothebear.io",
@@ -823,7 +900,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
-  "fetched": "2026-12-21T01:23:23.187493+00:00",
+  "fetched": "2026-12-22T17:46:57.738772+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.buttcoinfoundation.org/",
@@ -837,7 +914,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/ButtCoin",
   "twitter_followers": null,
-  "watchers": 970
+  "watchers": 969
  },
  "cartoon-money": {
   "categories": [
@@ -1507,11 +1584,10 @@
    "MEXC",
    "Metric (BSC)",
    "OKX",
-   "Poloniex",
    "Toobit",
    "Upbit"
   ],
-  "cex_count": 12,
+  "cex_count": 11,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -1523,7 +1599,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x951f086a127e280724fd93ccc543f65065afeb5e",
-  "fetched": "2026-12-21T15:07:01.032237+00:00",
+  "fetched": "2026-12-22T17:45:51.318814+00:00",
   "genesis": null,
   "github": "https://github.com/DappOSDao/",
   "homepage": "https://dappos.com/",
@@ -1538,7 +1614,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/dappOS_com",
   "twitter_followers": null,
-  "watchers": 923
+  "watchers": 924
  },
  "daydreams": {
   "categories": [
@@ -1603,7 +1679,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x23a2847d772803f9efc64b4277b782b06296fe51",
-  "fetched": "2026-12-21T01:24:29.719174+00:00",
+  "fetched": "2026-12-22T17:45:41.701570+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://usedot.xyz",
@@ -1611,13 +1687,60 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/usedotai",
   "twitter_followers": null,
-  "watchers": 511
+  "watchers": 512
+ },
+ "doublezero": {
+  "categories": [
+   "Infrastructure",
+   "Solana Ecosystem",
+   "Binance Alpha Spotlight",
+   "CoinList Launchpad"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitget",
+   "Bitlo",
+   "Bitrue",
+   "Bittime",
+   "Bitunix",
+   "Bitvavo",
+   "BtcTurk | Kripto",
+   "Bybit"
+  ],
+  "cex_count": 32,
+  "chat": "https://doublezero.xyz/journal",
+  "commits_4w": null,
+  "description": "DoubleZero is a protocol that enables a global fiber network for high-performance data distribution. Powered by independent fiber contributors and coordinated onchain, it delivers low-latency networking and real-time market data for blockchains, prediction markets and other systems where milliseconds matter. Validators route traffic over a private fiber overlay with automatic fallback to the public internet, and DoubleZero Edge delivers real-time market data by multicast over dedicated fiber. 2Z is the network\u2019s native utility token, connecting the people who use the network with the people who build it.",
+  "dex": [
+   "Meteora DAMM V2",
+   "Raydium (CLMM)"
+  ],
+  "discord": "https://discord.com/invite/doublezerotech",
+  "explorer": "https://solscan.io/token/J6pQQ3FAcJQeWPPGppWRb4nM8jU3wLyYbRrLh7feMfvd",
+  "fetched": "2026-12-22T17:45:44.944469+00:00",
+  "genesis": null,
+  "github": "http://github.com/doublezerofoundation",
+  "homepage": "https://doublezero.xyz/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/doublezero",
+  "twitter_followers": null,
+  "watchers": 3199
  },
  "dowge": {
   "categories": [
@@ -1694,7 +1817,7 @@
   ],
   "discord": "https://discord.gg/dusk-official",
   "explorer": "https://apps.dusk.network/explorer/",
-  "fetched": "2026-12-21T15:09:33.272210+00:00",
+  "fetched": "2026-12-22T17:49:27.121893+00:00",
   "genesis": null,
   "github": "https://github.com/dusk-network/dusk-blockchain",
   "homepage": "https://dusk.network/",
@@ -1703,7 +1826,7 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/DuskNetwork/",
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/DuskNetwork",
   "telegram_users": null,
@@ -1770,7 +1893,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x04c46e830bb56ce22735d5d8fc9cb90309317d0f",
-  "fetched": "2026-12-21T15:09:23.649136+00:00",
+  "fetched": "2026-12-22T17:47:10.807661+00:00",
   "genesis": null,
   "github": "https://github.com/EkuboProtocol",
   "homepage": "https://app.ekubo.org/",
@@ -1785,7 +1908,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/EkuboProtocol",
   "twitter_followers": null,
-  "watchers": 1948
+  "watchers": 1949
  },
  "flock-2": {
   "categories": [
@@ -3428,11 +3551,12 @@
   "commits_4w": null,
   "description": "$LADYS coin has no association with Charlotte Fang or her creation Milady Maker. This token is simply paying homage to a meme we all love and recognize.\n\n$LADYS is a meme coin with no intrinsic value or expectation of financial return. There is no formal team or roadmap. the coin is completely useless and for entertainment purposes only.\n\nThe project was initiated on 05 May 2023 and the contract was deployed on 07 May 2023.\n\nThe project will be launching a dapp on the official website for all holders of PEPE tokens and Milady Maker NFTs to claim $LADYS.\n\n",
   "dex": [
-   "Uniswap V2 (Ethereum)"
+   "Uniswap V2 (Ethereum)",
+   "Uniswap V3 (Ethereum)"
   ],
   "discord": "https://discord.gg/6H5KGwGcKx",
   "explorer": "https://etherscan.io/token/0x12970e6868f88f6557b76120662c1b3e50a646bf",
-  "fetched": "2026-12-21T01:21:42.763783+00:00",
+  "fetched": "2026-12-22T17:47:04.351691+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://milady.gg",
@@ -3447,7 +3571,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/miladymemecoin",
   "twitter_followers": null,
-  "watchers": 26409
+  "watchers": 26407
  },
  "mira-3": {
   "categories": [
@@ -3533,7 +3657,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://suiscan.xyz/mainnet/coin/0x35169bc93e1fddfcf3a82a9eae726d349689ed59e4b065369af8789fe59f8608::mmt::MMT/txs",
-  "fetched": "2026-12-21T15:05:57.491009+00:00",
+  "fetched": "2026-12-22T17:46:54.550559+00:00",
   "genesis": null,
   "github": "https://github.com/mmt-finance/clmm-sdk",
   "homepage": "https://www.mmt.finance/",
@@ -3548,7 +3672,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/MMTFinance",
   "twitter_followers": null,
-  "watchers": 4386
+  "watchers": 4387
  },
  "moo-deng": {
   "categories": [
@@ -3622,15 +3746,15 @@
    "BingX",
    "BitKan",
    "Bitget",
-   "Bitkub",
    "Bitrue",
    "Bitunix",
    "BloFin",
    "CEX.IO",
    "Gate",
-   "GroveX"
+   "GroveX",
+   "HTX"
   ],
-  "cex_count": 23,
+  "cex_count": 22,
   "chat": null,
   "commits_4w": null,
   "description": "MyShell (http://myshell.ai/) is an AI consumer layer for everyone to build, share, and own AI agents. The team bridges AI and Blockchain through Agentic Frameworks, open-source models, and AI creator community. MyShell also provides users with AI-powered entertainment and utility while offering them shared ownership.\nTo learn more about MyShell, check the whitepaper (https://docs.myshell.ai/).\nMyShell leads in open-source AI with flagship models like MeloTTS (20M downloads in 2024) and OpenVoice (30K GitHub stars, top 0.03%). Both trended #1 on GitHub at launch.\nThe platform offers three modes for AI agent creation, catering to creators of different skill levels. ShellAgent is the most powerful and modular Agentic Framework.\nMyShell commercializes high-quality AI agents as investable assets for sustainable returns, benefiting both creators and investors.\nCurrently, 200K+ AI Agents are deployed on MyShell, with 170K active AI creators and 5M+ users.",
@@ -3639,7 +3763,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xf2c88757f8d03634671208935974B60a2a28Bdb3",
-  "fetched": "2026-12-20T18:28:45.178443+00:00",
+  "fetched": "2026-12-22T17:48:17.364792+00:00",
   "genesis": null,
   "github": "https://github.com/myshell-ai",
   "homepage": "https://myshell.ai/",
@@ -3654,7 +3778,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/myshell_ai",
   "twitter_followers": null,
-  "watchers": 3963
+  "watchers": 3964
  },
  "natix-network": {
   "categories": [
@@ -3676,12 +3800,11 @@
   "commits_4w": null,
   "description": "NATIX Network is a decentralized multi-camera data network that crowdsources real-world driving footage to power Physical AI, including autonomous driving and robotics. Built on Solana and operating across three continents, the network combines token incentives, computer vision, and proprietary edge infrastructure to collect, anonymize, and validate multi-camera street-level data at a scale and geographic diversity that traditional centralized fleets cannot match. Its flagship hardware product, VX360, taps into Tesla vehicles' built-in multi-camera systems to capture surrounding footage, which contributors can earn $NATIX tokens for. The data supports use cases ranging from world model training and end-to-end autonomous driving development to HD mapping and infrastructure monitoring.",
   "dex": [
-   "Meteora DAMM V2",
    "Orca"
   ],
   "discord": "https://discord.com/invite/natix-network-811964821000028160",
   "explorer": "https://solscan.io/token/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
-  "fetched": "2026-12-21T15:10:39.895188+00:00",
+  "fetched": "2026-12-22T17:49:30.332743+00:00",
   "genesis": null,
   "github": "https://github.com/natixnetwork",
   "homepage": "https://www.natix.network/",
@@ -3689,13 +3812,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/NATIXNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/NATIXNetwork",
   "twitter_followers": null,
-  "watchers": 8442
+  "watchers": 8459
  },
  "ninja-squad": {
   "categories": [
@@ -4063,7 +4186,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-12-21T15:09:26.852588+00:00",
+  "fetched": "2026-12-22T17:48:20.729081+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -4077,7 +4200,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16900
+  "watchers": 16898
  },
  "power-ledger": {
   "categories": [
@@ -4605,7 +4728,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xff8104251e7761163fac3211ef5583fb3f8583d6",
-  "fetched": "2026-12-21T15:10:43.110685+00:00",
+  "fetched": "2026-12-22T17:49:23.954071+00:00",
   "genesis": null,
   "github": "https://github.com/Reppo-Labs",
   "homepage": "https://reppo.xyz/",
@@ -4613,7 +4736,7 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
