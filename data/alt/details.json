@@ -904,7 +904,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-  "fetched": "2026-12-20T12:10:29.560489+00:00",
+  "fetched": "2026-12-23T13:43:47.762131+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://cartoon-money.com/",
@@ -912,13 +912,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/cartoonmoney_ai",
   "twitter_followers": null,
-  "watchers": 354
+  "watchers": 356
  },
  "carv": {
   "categories": [
@@ -1374,7 +1374,7 @@
    "Bitrue",
    "Bittime"
   ],
-  "cex_count": 38,
+  "cex_count": 37,
   "chat": null,
   "commits_4w": null,
   "description": "Convex is a protocol that simplifies Curve boosting experience in order to maximize yields. Convex allows Curve liquidity providers to earn trading fees and claim boosted CRV without locking CRV themselves. Liquidity providers can receive boosted CRV and liquidity mining rewards with minimal effort.\nIf you would like to stake CRV, Convex lets users receive trading fees as well as a share of boosted CRV received by liquidity providers. This allows for a better balance between liquidity providers and CRV stakers as well as better capital efficiency.\n\nCurve liquidity providers can deposit their LP tokens into Convex to maximize their CRV earnings with a more efficient boost.\n\nCurve DAO token stakers will be able to earn additional boosted CRV and CVX tokens through the protocol.\n\n",
@@ -1384,7 +1384,7 @@
   ],
   "discord": "https://discord.com/invite/WHwgFwRG6h",
   "explorer": "https://etherscan.io/token/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
-  "fetched": "2026-12-22T03:27:51.033847+00:00",
+  "fetched": "2026-12-23T13:45:01.378144+00:00",
   "genesis": null,
   "github": "https://github.com/convex-eth/platform",
   "homepage": "https://www.convexfinance.com/",
@@ -1398,7 +1398,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/convexfinance",
   "twitter_followers": null,
-  "watchers": 32797
+  "watchers": 32798
  },
  "cookie": {
   "categories": [
@@ -2954,9 +2954,10 @@
    "Binance",
    "KCEX",
    "LBank",
+   "Metric (BSC)",
    "Poloniex"
   ],
-  "cex_count": 4,
+  "cex_count": 5,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -2966,7 +2967,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xbe82f76637dba2c114c41df856c2c51e522e2cb8",
-  "fetched": "2026-12-22T11:12:38.169816+00:00",
+  "fetched": "2026-12-23T13:45:06.474714+00:00",
   "genesis": null,
   "github": null,
   "homepage": null,
@@ -3103,6 +3104,58 @@
   "twitter_followers": null,
   "watchers": 274
  },
+ "kava": {
+  "categories": [
+   "Smart Contract Platform",
+   "BNB Chain Ecosystem",
+   "Layer 1 (L1)",
+   "Binance Launchpad",
+   "DWF Labs Portfolio",
+   "Osmosis Ecosystem",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "Made in USA"
+  ],
+  "cex": [
+   "Binance",
+   "BingX",
+   "Bit2Me",
+   "Bitget",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "BtcTurk | Kripto",
+   "Bybit",
+   "CEX.IO",
+   "CoinUp.io",
+   "Coinbase Exchange"
+  ],
+  "cex_count": 26,
+  "chat": "http://bit.ly/33NRUzZ",
+  "commits_4w": null,
+  "description": "Kava is a cross-chain DeFi Hub for decentralized financial services and applications. The Kava DeFi Hub operates like a decentralized bank for digital assets connecting users with products like stablecoins, loans, and interest-bearing accounts so that they can do more and earn more with their digital assets.\n",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V4 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://www.mintscan.io/kava",
+  "fetched": "2026-12-23T13:45:13.358022+00:00",
+  "genesis": null,
+  "github": "https://github.com/Kava-Labs/kava",
+  "homepage": "https://www.kava.io/",
+  "platforms": [
+   "binance-smart-chain",
+   "osmosis"
+  ],
+  "reddit": "https://www.reddit.com/r/kava_platform/",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/kavalabs",
+  "telegram_users": null,
+  "twitter": "https://x.com/KAVA_CHAIN",
+  "twitter_followers": null,
+  "watchers": 62005
+ },
  "kishu-inu": {
   "categories": [
    "Meme",
@@ -3221,6 +3274,7 @@
    "Binance",
    "BingX",
    "Bit2Me",
+   "Bithumb",
    "Bitrue",
    "Bitvavo",
    "CoinUp.io",
@@ -3228,10 +3282,9 @@
    "DigiFinex",
    "Gate",
    "HTX",
-   "Hibt",
-   "Kraken"
+   "Hibt"
   ],
-  "cex_count": 20,
+  "cex_count": 21,
   "chat": null,
   "commits_4w": null,
   "description": "Lisk is building Modern Finance: one place for businesses to hold, move, invest, and control their money globally, across fiat and stablecoins. Finance and operations teams use Lisk to manage accounts, make payments and set approvals within a single workspace, so money stays visible and under control. Businesses can hold and move funds in fiat and stablecoins on the same platform, without stitching together separate tools for each. LSK is the loyalty token of Lisk, and businesses will be able to earn and spend LSK on the platform. The LSK token runs on Ethereum, which is its primary network.",
@@ -3240,7 +3293,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f",
-  "fetched": "2026-12-22T11:14:04.271072+00:00",
+  "fetched": "2026-12-23T13:43:54.257645+00:00",
   "genesis": null,
   "github": "https://github.com/LiskHQ/lisk-sdk",
   "homepage": "https://lisk.com",
@@ -3251,13 +3304,13 @@
    "hyperliquid"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Lisk",
   "twitter_followers": null,
-  "watchers": 30373
+  "watchers": 30372
  },
  "lista": {
   "categories": [
@@ -3394,7 +3447,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/address/0x7300B37DfdfAb110d83290A29DfB31B1740219fE",
-  "fetched": "2026-12-22T11:17:37.597801+00:00",
+  "fetched": "2026-12-23T13:45:16.595531+00:00",
   "genesis": null,
   "github": "https://github.com/moonwell-fi/mamo-contracts",
   "homepage": "https://mamo.bot",
@@ -3408,7 +3461,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/mamo",
   "twitter_followers": null,
-  "watchers": 3778
+  "watchers": 3779
  },
  "manyu-2": {
   "categories": [
@@ -3617,13 +3670,14 @@
   "dex": [
    "PancakeSwap V3 (BSC)",
    "Raydium (CLMM)",
+   "Sushiswap V3 (Stellar)",
    "Uniswap V3 (Arc)",
    "Uniswap V3 (Ethereum)",
    "Uniswap V4 (Arc)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2103E845C5E135493Bb6c2A4f0B8651956eA8682",
-  "fetched": "2026-12-20T12:11:39.178898+00:00",
+  "fetched": "2026-12-23T13:43:57.449630+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.matrixdock.com/xaum",
@@ -3640,7 +3694,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/matrixdock",
   "twitter_followers": null,
-  "watchers": 976
+  "watchers": 980
  },
  "memecoin-2": {
   "categories": [
@@ -3709,15 +3763,15 @@
    "BitGenie",
    "BitKan",
    "Bitget",
+   "Bithumb",
    "Bitunix",
    "Bybit",
    "Coinone",
    "Gate",
    "HTX",
-   "Hibt",
-   "Kraken"
+   "Hibt"
   ],
-  "cex_count": 19,
+  "cex_count": 20,
   "chat": null,
   "commits_4w": null,
   "description": "Merlin Chain serves as a Layer 2 solution for Bitcoin, incorporating essential components like ZK-Rollup networks, decentralized oracle networks, and fraud proofs within the Bitcoin chain. Its primary objective is to empower the native assets, protocols, and application ecosystem of Bitcoin Layer 1, facilitating ongoing innovation and maximizing asset potential on Layer 2 networks.\n",
@@ -3726,8 +3780,8 @@
    "PancakeSwap V3 (BSC)"
   ],
   "discord": "https://discord.com/invite/JYqDYMu76e",
-  "explorer": "https://etherscan.io/token/0x0f3a12b78fee11ee088e454a0547bdbc5a253a6d",
-  "fetched": "2026-12-22T11:16:31.102337+00:00",
+  "explorer": "https://etherscan.io/token/0xa0c56a8c0692bD10B3fA8f8bA79Cf5332B7107F9",
+  "fetched": "2026-12-23T13:45:10.102660+00:00",
   "genesis": null,
   "github": "https://github.com/MerlinLayer2",
   "homepage": "https://merlinchain.io/",
@@ -3737,13 +3791,13 @@
    "merlin-chain"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/merlin_chain",
   "telegram_users": null,
   "twitter": "https://x.com/MerlinLayer2",
   "twitter_followers": null,
-  "watchers": 9672
+  "watchers": 9670
  },
  "milady-meme-coin": {
   "categories": [
@@ -4032,47 +4086,6 @@
   "twitter": "https://x.com/NATIXNetwork",
   "twitter_followers": null,
   "watchers": 8459
- },
- "ninja-squad": {
-  "categories": [
-   "Solana Ecosystem",
-   "Meme",
-   "Arbitrum Ecosystem",
-   "Ethereum Ecosystem"
-  ],
-  "cex": [
-   "BingX",
-   "MEXC",
-   "Paribu"
-  ],
-  "cex_count": 3,
-  "chat": "https://ninjasquad.medium.com/",
-  "commits_4w": null,
-  "description": "Ninja Squad Token ($NST) is the native token of the Ninja Traders ecosystem, which provides access to Ninja Traders products developed for both beginner and advanced traders. With a rich history of delivering products and insightful content since our inception in 2017, the Ninja ecosystem continues to evolve and expand, embracing innovation and introducing new features. The key to gaining access to these products is as simple as holding $NST or owning a Ninja Squad NFT. By doing so, traders gain exclusive access to products designed to elevate their trading experience to a new level.\n\nIn brief, $NST holders have access to the following products;\n- Ninja Terminal grants access to a live cryptocurrency news feed where traders can connect with their API key to open and manage positions in real-time, ensuring users are not losing any precious second while trading live feed.\n- Ninja Tools enables users to monitor on-chain and futures data, long/short ratios, heat maps, wallet analyses, economic calendar, and more on a single screen. Additionally, the ability to set personalized alerts ensures that users stay ahead of the market.\n- Ninja Capital grants exclusive access to allocations from upcoming investor rounds of top projects. It's your chance to invest before anyone else with specially reserved spots for Ninja.\n- Mentorship grants access to intimate discussions with our professional analysis team. Engage in conversations, gain valuable insights, and refine your trading strategi",
-  "dex": [
-   "Meteora",
-   "Uniswap V3 (Arbitrum One)",
-   "Uniswap V4 (Arbitrum)"
-  ],
-  "discord": null,
-  "explorer": "https://etherscan.io/token/0x70bef3bb2f001da2fddb207dae696cd9faff3f5d",
-  "fetched": "2026-12-20T12:59:06.138664+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://ninjatraders.io/",
-  "platforms": [
-   "arbitrum-one",
-   "ethereum",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/ninjatraderstr",
-  "telegram_users": null,
-  "twitter": "https://x.com/ninjasquadnft",
-  "twitter_followers": null,
-  "watchers": 2898
  },
  "notcoin": {
   "categories": [
@@ -5077,7 +5090,7 @@
   ],
   "discord": "https://discord.com/invite/eDXSP9R",
   "explorer": "https://etherscan.io/token/0x9d65ff81a3c488d585bbfb0bfe3c7707c7917f54",
-  "fetched": "2026-12-22T11:14:01.037445+00:00",
+  "fetched": "2026-12-23T13:43:50.946998+00:00",
   "genesis": null,
   "github": "https://github.com/ssvlabs",
   "homepage": "https://ssv.network/",
@@ -5085,13 +5098,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 33.33,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/ssv_network",
   "twitter_followers": null,
-  "watchers": 10233
+  "watchers": 10234
  },
  "status": {
   "categories": [
@@ -5795,6 +5808,78 @@
   "twitter_followers": null,
   "watchers": 41645
  },
+ "woo-network": {
+  "categories": [
+   "Decentralized Exchange (DEX)",
+   "Exchange-based Tokens",
+   "Decentralized Finance (DeFi)",
+   "Automated Market Maker (AMM)",
+   "BNB Chain Ecosystem",
+   "Derivatives",
+   "Perpetuals",
+   "Centralized Exchange (CEX) Token",
+   "Solana Ecosystem",
+   "Avalanche Ecosystem",
+   "Polygon Ecosystem",
+   "Near Protocol Ecosystem",
+   "Fantom Ecosystem",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem",
+   "ZkSync Ecosystem",
+   "Mantle Ecosystem",
+   "Linea Ecosystem",
+   "Base Ecosystem",
+   "DragonFly Capital Portfolio",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "BTCC",
+   "BTSE",
+   "BVOX",
+   "Bancor (V2)",
+   "Biconomy.com",
+   "Binance",
+   "BitDelta",
+   "Bitget",
+   "Bithumb",
+   "Bitkub",
+   "Bitlo"
+  ],
+  "cex_count": 44,
+  "chat": null,
+  "commits_4w": null,
+  "description": "WOO is the native token of WOOFi, the onchain liquidity layer for RWAs and major crypto assets. WOOFi runs a PropAMM for swaps and earn vaults for yield, live on Base, BNB Chain, Robinhood Chain, Arbitrum, Avalanche, Optimism, and other major EVM chains. WOO returns value to holders through WARP, an AI-driven buyback protocol that uses WOOFi revenue to buy WOO.\n\nWOO also incubated Starchild, an agentic AI platform that is used for both crypto and general purpose applications. ",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Meteora",
+   "PancakeSwap (v2)",
+   "Quickswap",
+   "Sushiswap",
+   "Uniswap V2 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x4691937a7508860f876c9c0a2a617e7d9e945d4b",
+  "fetched": "2026-12-23T13:46:23.068241+00:00",
+  "genesis": null,
+  "github": "https://github.com/woonetwork",
+  "homepage": "https://woofi.com",
+  "platforms": [
+   "arbitrum-one",
+   "avalanche",
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/woo_english",
+  "telegram_users": null,
+  "twitter": "https://x.com/_WOOFi",
+  "twitter_followers": null,
+  "watchers": 62320
+ },
  "world-mobile-token": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -5884,7 +5969,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x70e8de73ce538da2beed35d14187f6959a8eca96",
-  "fetched": "2026-12-22T03:27:54.242633+00:00",
+  "fetched": "2026-12-23T13:46:26.296738+00:00",
   "genesis": null,
   "github": "https://github.com/Xfers/StraitsX-tokens/tree/master/Ethereum",
   "homepage": "https://www.straitsx.com/sg/xsgd",
@@ -6186,7 +6271,7 @@
   ],
   "discord": "https://discord.com/invite/fJM9cHuvvB",
   "explorer": "https://solscan.io/token/ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
-  "fetched": "2026-12-22T11:17:47.261313+00:00",
+  "fetched": "2026-12-23T13:46:19.807750+00:00",
   "genesis": null,
   "github": "https://github.com/Zebec-protocol",
   "homepage": "https://zebec.io/",
@@ -6200,7 +6285,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/Zebec_HQ",
   "twitter_followers": null,
-  "watchers": 21666
+  "watchers": 21664
  },
  "zentry": {
   "categories": [
