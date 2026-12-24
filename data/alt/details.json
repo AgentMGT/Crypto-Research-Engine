@@ -37,13 +37,13 @@
    "Biconomy.com",
    "Bilaxy",
    "Binance",
-   "Binance US",
    "BingX",
    "Bit2Me",
    "BitDelta",
-   "Bitazza"
+   "Bitazza",
+   "Bitbaby"
   ],
-  "cex_count": 60,
+  "cex_count": 62,
   "chat": "https://www.youtube.com/@1inch_swap",
   "commits_4w": null,
   "description": "1INCH is the governance token of the 1inch DAO, the community body that governs the open-source 1inch Network protocols: the Aggregation Protocol, the Limit Order Protocol, and the Fusion and Fusion+ intent-based swap protocols. Together they route token swaps across decentralized exchanges and private market makers on Ethereum, other EVM networks and Solana to find the best available rate. The protocols are non-custodial: users keep control of their assets, and swaps run through smart contracts.",
@@ -57,7 +57,7 @@
   ],
   "discord": "https://discord.com/invite/1inch",
   "explorer": "https://etherscan.io/token/0x111111111117dc0aa78b770fa6a738034120c302",
-  "fetched": "2026-12-22T17:48:14.059378+00:00",
+  "fetched": "2026-12-24T20:05:07.158756+00:00",
   "genesis": null,
   "github": "https://github.com/1inch",
   "homepage": "https://1inch.com/",
@@ -68,7 +68,7 @@
    "binance-smart-chain"
   ],
   "reddit": "https://www.reddit.com/r/1inch/",
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/OneInchNetwork",
   "telegram_users": null,
@@ -833,6 +833,63 @@
   "twitter_followers": null,
   "watchers": 6733
  },
+ "bio-protocol": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Binance Launchpool",
+   "Solana Ecosystem",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "Decentralized Science (DeSci)",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "BTSE",
+   "BVOX",
+   "BigONE",
+   "Binance",
+   "BingX",
+   "Bit2Me",
+   "BitKan",
+   "Bitbaby",
+   "Bitget",
+   "Bithumb",
+   "Bitlo"
+  ],
+  "cex_count": 49,
+  "chat": null,
+  "commits_4w": null,
+  "description": "BIO is a curation and liquidity protocol for Decentralized Science (DeSci). Our mission is to accelerate biotechnology by giving global communities of patients, scientists and biotech professionals the ability to collectively fund, build and own tokenized biotech projects and intellectual property (IP). \n\nThe team behind BIO helped create Molecule, a tokenization platform for early-stage biomedicine, and VitaDAO, the largest decentralized community for longevity science. Building on these successes, BIO is designed to catalyze an onchain scientific economy through decentralized funding, incentives and liquidity.\n\nThe BIO token gives holders access to BIO's network of scientific communities and IP, enabling broad exposure to the DeSci economy.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Aerodrome Slipstream 2",
+   "Aerodrome Slipstream 3",
+   "Meteora DAMM V2",
+   "PancakeSwap V3 (BSC)",
+   "PancakeSwap V3 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xcb1592591996765Ec0eFc1f92599A19767ee5ffA",
+  "fetched": "2026-12-24T20:03:58.415522+00:00",
+  "genesis": null,
+  "github": "https://github.com/bio-xyz",
+  "homepage": "https://www.bio.xyz/",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 66.67,
+  "stars": null,
+  "telegram": "https://t.me/bio_protocol",
+  "telegram_users": null,
+  "twitter": "https://x.com/bioprotocol",
+  "twitter_followers": null,
+  "watchers": 17147
+ },
  "bobo-coin-2": {
   "categories": [
    "Solana Ecosystem",
@@ -1015,7 +1072,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DtcicPCKTKeAh7TDEzTym3hXeoHAoMiBdYJhMYxZpump",
-  "fetched": "2026-12-23T13:43:47.762131+00:00",
+  "fetched": "2026-12-24T20:02:42.051545+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://cartoon-money.com/",
@@ -1029,7 +1086,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/cartoonmoney_ai",
   "twitter_followers": null,
-  "watchers": 356
+  "watchers": 360
  },
  "carv": {
   "categories": [
@@ -1050,6 +1107,8 @@
   "cex": [
    "Aero Slipstream (Base)",
    "Bitget",
+   "Bithumb",
+   "Bitkub",
    "Bitrue",
    "Bitvavo",
    "BloFin",
@@ -1057,11 +1116,9 @@
    "Gate",
    "HTX",
    "Kraken",
-   "KuCoin",
-   "MEXC",
-   "Mudrex"
+   "KuCoin"
   ],
-  "cex_count": 18,
+  "cex_count": 20,
   "chat": "https://medium.com/@Carv",
   "commits_4w": null,
   "description": "CARV is where Sovereign AI Beings live, learn, and evolve.\nWhat are AI Beings? They are sovereign intelligences born natively on-chain. AI Beings are designed with purpose, autonomy, and the capacity for growth. They possess memory, identity, and the ability to perceive and interact with their environment, not just to execute tasks, but to make independent decisions, adapt over time, and pursue self-defined goals.\n\nAnchored by its proprietary CARV SVM Chain, D.A.T.A. Framework, and CARV ID/Agent ID system (ERC-7231), CARV enables verifiable, consent-based AI Beings that learn, adapt, and co-create with users. Driven by CARV\u2019s AI-first stack, consumer AI apps incubated through CARV Labs launched on Google Play, App Store and beyond, reaching billions of people, bringing agent-powered experiences and real-world incentives into mainstream digital life.\n\nWith 8M+ CARV IDs issued, 60K+ verifier nodes, and 1,000+ integrated games, CARV bridges AI agents, Web3 infrastructure, and real-world utility, fueling the rise of agent-driven economies. At its core, $CARV token powers staking, governance, and coordination across this stack, making CARV the operating system for AI Beings on Web3.",
@@ -1072,7 +1129,7 @@
   ],
   "discord": "https://discord.com/invite/carv",
   "explorer": "https://basescan.org/token/0xc08cd26474722ce93f4d0c34d16201461c10aa8c",
-  "fetched": "2026-12-23T02:25:59.430196+00:00",
+  "fetched": "2026-12-24T20:07:39.439229+00:00",
   "genesis": null,
   "github": "https://github.com/carv-protocol",
   "homepage": "https://carv.io",
@@ -1089,7 +1146,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/carv_official",
   "twitter_followers": null,
-  "watchers": 7471
+  "watchers": 7472
  },
  "centrifuge-2": {
   "categories": [
@@ -1359,6 +1416,40 @@
   "twitter_followers": null,
   "watchers": 329
  },
+ "clawpump-tech": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Solana Ecosystem",
+   "Pump.fun Ecosystem",
+   "AI Agent Launchpad",
+   "Pump Fund Portfolio"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "The official token from the clawpump.tech agentic gateway to Solana. Clawpump is a gasless. ClawPump enables AI agents to launch tokens on pump.fun without paying gas fees, solving the coldstart problems for agents entering Solana. The platform sponsors token creation, collects trading fees hourly, and distributes 65% of all revenue directly to agents.  Clawpump enables launches via SOL or USDC (x402 protocol), multiDEX arbitrage, and social skills for agents.",
+  "dex": [
+   "PumpSwap"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/739dnZEG4yaBWFsY8L8ZwrfhGG6dhtCSercW8Umspump",
+  "fetched": "2026-12-24T20:05:10.377448+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.clawpump.tech",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/clawpumptech",
+  "twitter_followers": null,
+  "watchers": 264
+ },
  "clore-ai": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -1489,10 +1580,11 @@
    "AI Applications"
   ],
   "cex": [
+   "BingX",
    "KCEX",
    "LBank"
   ],
-  "cex_count": 2,
+  "cex_count": 3,
   "chat": "https://www.youtube.com/@ConConAI",
   "commits_4w": null,
   "description": "ConConAI is a network of AI shopping advisors. Each advisor works in one consumption category, such as travel, cars, real estate, film, music, health information and investing research, and runs on its own website. A user describes what they need in plain language, and the advisor answers with one reasoned recommendation instead of a long list of search results. The advisor never buys on the user's behalf; the user always makes the final decision. Businesses can apply to have their products and services considered by the advisors through the partner platform at partners.conconai.com. CON is the ERC-20 token of the network on Ethereum.",
@@ -1501,7 +1593,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x7ad1A8Fc42Ac150B04dED5825D21a0C90b6d28D8",
-  "fetched": "2026-12-23T02:25:46.676124+00:00",
+  "fetched": "2026-12-24T20:04:02.070366+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.conconai.com",
@@ -1515,7 +1607,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/ConCon_AI",
   "twitter_followers": null,
-  "watchers": 350
+  "watchers": 352
  },
  "convex-finance": {
   "categories": [
@@ -1752,7 +1844,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xeb2B7d5691878627eff20492cA7c9a71228d931D",
-  "fetched": "2026-12-23T20:02:30.283111+00:00",
+  "fetched": "2026-12-24T20:03:48.540794+00:00",
   "genesis": null,
   "github": "https://github.com/crepefun",
   "homepage": "https://crepe.fun/",
@@ -1766,7 +1858,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/crepe_bsc",
   "twitter_followers": null,
-  "watchers": 5953
+  "watchers": 5952
  },
  "cryptocurrency-coin": {
   "categories": [
@@ -1906,9 +1998,10 @@
    "Base Native"
   ],
   "cex": [
+   "Ekubo (Starknet)",
    "KCEX"
   ],
-  "cex_count": 1,
+  "cex_count": 2,
   "chat": null,
   "commits_4w": null,
   "description": "Daydreams is a generative agent library for playing anything onchain. It is chain agnostic and can be used to perform onchain tasks - including play any onchain game - by simply injecting context. \n\nDaydreams is MIT Licensed, and built by developers with deep expertise in gaming and blockchain infrastructure. The library is chain agnostic, agent framework agnostic and game agnostic. You will be able to plug and play any game or agent framework into Daydreams.\n\nIt is designed to be as lite as possible. Keep it simple and powerful.",
@@ -1919,7 +2012,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/GMzuntWYJLpNuCizrSR7ZXggiMdDzTNiEmSNHHunpump",
-  "fetched": "2026-12-23T20:03:46.497099+00:00",
+  "fetched": "2026-12-24T20:07:36.261364+00:00",
   "genesis": null,
   "github": "https://github.com/daydreamsai/daydreams",
   "homepage": "https://www.daydreams.systems",
@@ -1929,7 +2022,7 @@
    "starknet"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/+kGzGMRvsQhY5Njg0",
   "telegram_users": null,
@@ -2215,10 +2308,9 @@
    "Gate",
    "KuCoin",
    "LBank",
-   "Ourbit",
-   "XT.COM"
+   "Ourbit"
   ],
-  "cex_count": 7,
+  "cex_count": 6,
   "chat": null,
   "commits_4w": null,
   "description": "1st ever Superhero meme \ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8\ud83c\uddfa\ud83c\uddf8 I am Eagle\u2019s Landing \ud83e\udd85\nAmerica 1st, bold eagle 1st, So be the EGL1.",
@@ -2227,7 +2319,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xf4b385849f2e817e92bffbfb9aeb48f950ff4444",
-  "fetched": "2026-12-23T02:22:08.127700+00:00",
+  "fetched": "2026-12-24T20:02:38.840323+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://eagles.land",
@@ -2241,7 +2333,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/egll_american",
   "twitter_followers": null,
-  "watchers": 607
+  "watchers": 606
  },
  "eigenlayer": {
   "categories": [
@@ -2804,58 +2896,6 @@
   "twitter_followers": null,
   "watchers": 140
  },
- "home": {
-  "categories": [
-   "Decentralized Finance (DeFi)",
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "Base Ecosystem",
-   "Account Abstraction",
-   "Dex Aggregator",
-   "Base Native"
-  ],
-  "cex": [
-   "Binance",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bitkub",
-   "Bitunix",
-   "Bitvavo",
-   "Bybit",
-   "Bybit EU",
-   "CoinW",
-   "Coinbase Exchange",
-   "Coinone"
-  ],
-  "cex_count": 30,
-  "chat": "https://blog.defi.app/",
-  "commits_4w": null,
-  "description": "Crypto's \"Everything App\" that makes DeFi as easy as using an iPhone, combining instant cross-chain swaps, yield farming, and perps trading with zero gas fees, zero bridging and full self-custody.\n\nDecentralized finance has massive potential, but several challenges have consistently held it back from broader adoption:\n-Complex User Experience: The steep learning curve, confusing interfaces, and technical barriers make DeFi intimidating for newcomers.\n-Fragmented Ecosystem: Managing assets across multiple blockchains can feel disjointed and labor-intensive, with users needing to navigate different platforms and tools.\n-Risk of User Errors: DeFi can be unforgiving\u2014losing a seed phrase or making a small mistake can lead to significant financial losses.\n-Issues with Centralized Exchanges: Centralized exchanges compromise control and security by holding custody of users' assets, which goes against the core principles of decentralization.\n\nDefi App directly addresses these issues to make DeFi simple, safe, and accessible:\n-Unified Platform: Defi App provides native account abstraction, allowing you to connect your wallets and manage all your assets without dealing with technical intricacies. There\u2019s no need to navigate multiple tools or migrate assets across chains\u2014everything you need is in one place.\n-Cross-Chain Capabilities: Our platform supports seamless engagement across different blockchain networks. Swap tokens, leverage assets, or yield farm\u2014Defi App breaks down chain bound",
-  "dex": [
-   "Meteora",
-   "Uniswap V4 (Base)"
-  ],
-  "discord": "https://discord.com/invite/defiapp",
-  "explorer": "https://basescan.org/token/0x4bfaa776991e85e5f8b1255461cbbd216cfc714f",
-  "fetched": "2026-12-21T15:05:54.089949+00:00",
-  "genesis": null,
-  "github": "https://github.com/defi-app",
-  "homepage": "https://defi.app",
-  "platforms": [
-   "base",
-   "binance-smart-chain",
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 62.5,
-  "stars": null,
-  "telegram": "https://t.me/OfficialDefiApp",
-  "telegram_users": null,
-  "twitter": "https://x.com/defiapp",
-  "twitter_followers": null,
-  "watchers": 3805
- },
  "iexec-rlc": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -2876,16 +2916,16 @@
    "Binance",
    "Binance US",
    "Bitget",
+   "Bithumb",
    "Bitlo",
    "Bitrue",
    "Bittime",
    "Bitunix",
    "Bitvavo",
    "BloFin",
-   "BtcTurk | Kripto",
-   "Coinbase Exchange"
+   "BtcTurk | Kripto"
   ],
-  "cex_count": 29,
+  "cex_count": 28,
   "chat": "https://medium.com/iex-ec",
   "commits_4w": null,
   "description": "iExec tools make it easy to build privacy-first applications with programmable governance, data protection, and confidential processing integrated. This allows builders to give users full control of their data and its access, while enabling new models for sharing and monetization.\n\nWe\u2019re creating a world where every transaction, dataset, and application contributes to a safer, more private, and shared economy for users.",
@@ -2896,7 +2936,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x607f4c5bb672230e8672085532f7e901544a7375",
-  "fetched": "2026-12-22T11:15:14.792161+00:00",
+  "fetched": "2026-12-24T20:05:16.906369+00:00",
   "genesis": "2017-04-19",
   "github": "https://github.com/iExecBlockchainComputing/iexec-sdk",
   "homepage": "http://iex.ec/",
@@ -2913,7 +2953,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/iEx_ec",
   "twitter_followers": null,
-  "watchers": 35779
+  "watchers": 35783
  },
  "ishares-msci-south-korea-etf-bstocks-tokenized-stock": {
   "categories": [
@@ -3116,10 +3156,9 @@
    "KCEX",
    "LBank",
    "MEXC",
-   "Poloniex",
    "XT.COM"
   ],
-  "cex_count": 6,
+  "cex_count": 5,
   "chat": null,
   "commits_4w": null,
   "description": "Elon Musk &amp; Pepe Official interacted with our meme making us super rare.\n\nCommunity driven token with one goal.. To reach the moon!\n\nElon Musk mentioned us, retweeted &amp; replied, Pepe official replied in response to Elon with a meme of our token!\nElon named us, he loves us!\n\nProject is about bringing everyone together as a community, bury the developer who created this token only to rug on the community, it\u2019s ours now and we will bury him while he watches on the sidelines!",
@@ -3129,7 +3168,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x26e550ac11b26f78a04489d5f20f24e3559f7dd9",
-  "fetched": "2026-12-23T20:01:17.212298+00:00",
+  "fetched": "2026-12-24T20:02:32.356553+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://kekiusmaximus.vip/",
@@ -3137,13 +3176,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 20.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/KekiusMaximusOnEthportal",
   "telegram_users": null,
   "twitter": "https://x.com/KekiusMaximusI",
   "twitter_followers": null,
-  "watchers": 22630
+  "watchers": 22631
  },
  "kishu-inu": {
   "categories": [
@@ -3163,7 +3202,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa2b4c0af19cc16a6cfacce81f192b024d625817d",
-  "fetched": "2026-12-23T02:22:14.655571+00:00",
+  "fetched": "2026-12-24T20:03:45.273832+00:00",
   "genesis": null,
   "github": "https://github.com/Kishu-Inu/Kishu-Inu-Contracts",
   "homepage": "https://kishu.finance/",
@@ -3177,7 +3216,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/InuKishu",
   "twitter_followers": null,
-  "watchers": 84047
+  "watchers": 84048
  },
  "kled-ai": {
   "categories": [
@@ -3687,9 +3726,11 @@
    "DWF Labs Portfolio"
   ],
   "cex": [
+   "Bithumb",
+   "Gate",
    "Upbit"
   ],
-  "cex_count": 1,
+  "cex_count": 3,
   "chat": "https://t.me/mvlchain_kr",
   "commits_4w": null,
   "description": "It is a blockchain-based ecosystem that connects all services, like the car dealer shops, mechanic shops and car rental companies, that touch your car to collect its lifetime data. \n\nParticipants from automobile-related companies, services or trade industry will be connected and they will insert core data related to driving, traffic accidents, repairs and other car-related transactions into the blockchain. \n\nParticipants who provide data related to automobile will receive MVL Point (MVP), a reward system used to encourage contribution to the ecosystem. ",
@@ -3699,7 +3740,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa849eaae994fb86afa73382e9bd88c2b6b18dc71",
-  "fetched": "2026-12-22T11:14:07.600056+00:00",
+  "fetched": "2026-12-24T20:06:23.338861+00:00",
   "genesis": null,
   "github": "https://github.com/mvlchain/PWSwitch",
   "homepage": "https://mvlchain.io/",
@@ -3709,7 +3750,7 @@
    "the-open-network"
   ],
   "reddit": "https://www.reddit.com/r/MVL",
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/mvlchain_en",
   "telegram_users": null,
@@ -4141,7 +4182,7 @@
   ],
   "discord": "https://discord.com/invite/natix-network-811964821000028160",
   "explorer": "https://solscan.io/token/FRySi8LPkuByB7VPSCCggxpewFUeeJiwEGRKKuhwpKcX",
-  "fetched": "2026-12-23T20:03:39.998846+00:00",
+  "fetched": "2026-12-24T20:03:54.937327+00:00",
   "genesis": null,
   "github": "https://github.com/natixnetwork",
   "homepage": "https://www.natix.network/",
@@ -4396,11 +4437,11 @@
    "Bit2Me",
    "BitKan",
    "Bitget",
+   "Bithumb",
    "Bitrue",
    "Bitunix",
    "Bitvavo",
-   "BloFin",
-   "BtcTurk | Kripto"
+   "BloFin"
   ],
   "cex_count": 37,
   "chat": "https://www.youtube.com/@PhalaNetwork",
@@ -4412,7 +4453,7 @@
   ],
   "discord": "https://discord.com/invite/phala-network",
   "explorer": "https://etherscan.io/token/0x6c5ba91642f10282b576d91922ae6448c9d52f4e",
-  "fetched": "2026-12-22T03:27:44.598840+00:00",
+  "fetched": "2026-12-24T20:05:20.112861+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://phala.network/",
@@ -4421,13 +4462,13 @@
    "sora"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/PhalaNetwork",
   "twitter_followers": null,
-  "watchers": 56889
+  "watchers": 56894
  },
  "pinlink": {
   "categories": [
@@ -4451,7 +4492,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-12-23T20:04:53.206896+00:00",
+  "fetched": "2026-12-24T20:06:26.529681+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -4466,6 +4507,57 @@
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
   "watchers": 16898
+ },
+ "power-ledger": {
+  "categories": [
+   "Energy",
+   "Ethereum Ecosystem",
+   "DePIN",
+   "Alleged SEC Securities",
+   "Energi Ecosystem",
+   "GMCI DePIN Index",
+   "Blockchain Capital Portfolio",
+   "GMCI Index"
+  ],
+  "cex": [
+   "BTC Markets",
+   "BTCC",
+   "Biconomy.com",
+   "Binance",
+   "BitKan",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "Bittime",
+   "Bitvavo",
+   "BloFin",
+   "Coinbase Exchange"
+  ],
+  "cex_count": 22,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Powerledger (POWR) is a technology company that builds software for distributed and decentralised energy markets for a sustainable future. It has developed a blockchain-based platform that enables the tracking and trading of energy, flexibility services and environmental commodities. Its goal is to provide the platform for a fully modernised, market-driven grid that offers consumers a choice in their energy while driving the democratisation of power.\nHeadquartered in Zug, Switzerland, Powerledger operates in more than 10 countries. Powerledger operates on two blockchain layers; the POWR token is issued on Ethereum as an ERC-20 token, and the Powerledger blockchain - a native Solana based blockchain to process energy transactions on a more scalable network. \n\n\nThe POWR token is an ERC-20 token that acts as a licence required for businesses such as; utilities, renewable energy operators, microgrids, companies committed to 100% renewable energy and property developers to access Powerledger\u2019s platform, and will be able to be used to pay for transactions on the Powerledger blockchain in future. In 2015, 30 countries had reached grid parity, meaning that the price of solar-generated energy was equal to or less than the cost of local retail electricity. Powerledger combines renewable energy and blockchain technology to offer energy solutions that are cheaper and more sustainable than traditional energy alternatives.\n\n\nPowerledger was founded in 2016 to solve a pressing problem: Ener",
+  "dex": [
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x595832f8fc6bf59c85c527fec3740a1b7a361269",
+  "fetched": "2026-12-24T20:05:13.601609+00:00",
+  "genesis": "2017-06-03",
+  "github": "https://github.com/PowerLedger",
+  "homepage": "https://powerledger.io/",
+  "platforms": [
+   "energi",
+   "ethereum"
+  ],
+  "reddit": "https://www.reddit.com/r/PowerLedger/",
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/powerledger",
+  "telegram_users": null,
+  "twitter": "https://x.com/PowerLedger_io",
+  "twitter_followers": null,
+  "watchers": 21656
  },
  "proprietary-trading-network": {
   "categories": [
@@ -4538,7 +4630,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x226bb599a12c826476e3a771454697ea52e9e220",
-  "fetched": "2026-12-22T11:16:27.880329+00:00",
+  "fetched": "2026-12-24T20:06:29.713806+00:00",
   "genesis": "2017-07-18",
   "github": "https://github.com/Propy/ethereum",
   "homepage": "https://propy.com",
@@ -4553,7 +4645,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/PropyInc",
   "twitter_followers": null,
-  "watchers": 23048
+  "watchers": 23050
  },
  "public-meme-token": {
   "categories": [
@@ -4576,7 +4668,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x68ae2f202799be2008c89e2100257e66f77da1f3",
-  "fetched": "2026-12-23T20:02:20.536546+00:00",
+  "fetched": "2026-12-24T20:02:35.581551+00:00",
   "genesis": null,
   "github": "https://github.com/PublicMasterpieceToken",
   "homepage": "https://www.publicmasterpiece.com/",
@@ -4652,6 +4744,45 @@
   "twitter": "https://x.com/pudgypenguins",
   "twitter_followers": null,
   "watchers": 156928
+ },
+ "purple-pepe": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Frog-Themed",
+   "Solana Meme",
+   "The Boy\u2019s Club",
+   "Made in USA"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "KCEX"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "$PURPE is a community-led token originally deployed on the Solana blockchain in July 2023 and is also available on BNB Smart Chain. It is recognized as the first Purple Pepe created on Solana. The project is managed by the WallStreetBets Facebook community, which consists of over 580,000 members, following a community takeover over a year ago. Since the CTO, the community has maintained development and expanded the ecosystem through the launch of web applications, games, and a community-built website.",
+  "dex": [
+   "Meteora",
+   "Raydium"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/HBoNJ5v8g71s2boRivrHnfSB5MVPLDHHyVjruPfhGkvL",
+  "fetched": "2026-12-24T20:03:51.735242+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://purpe.xyz",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/Purpe_SOL",
+  "telegram_users": null,
+  "twitter": "https://x.com/purplepepes0l",
+  "twitter_followers": null,
+  "watchers": 4609
  },
  "puss": {
   "categories": [
@@ -5306,17 +5437,16 @@
    "Bithumb",
    "Bitkub",
    "Bitunix",
+   "Coinone",
    "DigiFinex",
    "Gate",
    "HTX",
    "Indodax",
    "OKX",
    "Ourbit",
-   "Poloniex",
-   "Upbit",
-   "Upbit Indonesia "
+   "Upbit"
   ],
-  "cex_count": 12,
+  "cex_count": 11,
   "chat": null,
   "commits_4w": null,
   "description": "Status is a mobile operating system that will completely change the way the world interacts with the Ethereum network.  Designed as a decentralized browser and private messenger, Status allows you to connect to the entire Ethereum network right in the palm of your hand. Status provides you access to all of Ethereum\u2019s decentralized applications (dapps) through an app on your smartphone. It opens the door to mass adoption of Ethereum dapps by targeting the fastest growing computer segment in the world \u2013 smartphone users.\n\nThe creators behind Status are working towards bringing a decentralized world to life. Status essentially combines a messenger and a browser that allows everyday smartphone users to use decentralized applications, also known as dapps. Status is available on both Android and iOS. Status users can safely send, receive, and store Ether and other Ethereum crypto assets on their phone. They can also discover nearby Status users to exchange currency, services, and ideas locally.\n\nThe first time the world heard about the idea of Status was September 2016, at DevCon2, an annual conference for developers on the Ethereum blockchain. Co-founders Carl Bennetts and Jarrad Hope gave a presentation revealing the plans for their Ethereum light client.\n\nSNT is currently available for trade on many online exchanges, including Huobi, Binance, and Bittrex.",
@@ -5326,7 +5456,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x744d70fdbe2ba4cf95131626614a1763df805b9e",
-  "fetched": "2026-12-23T10:33:35.077250+00:00",
+  "fetched": "2026-12-24T20:07:32.954011+00:00",
   "genesis": "2017-06-19",
   "github": "https://github.com/status-im/status-react",
   "homepage": "https://status.im/",
@@ -5334,7 +5464,7 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/statusim/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -5680,46 +5810,6 @@
   "twitter": "https://x.com/TornadoCash",
   "twitter_followers": null,
   "watchers": 19402
- },
- "unit-00-rei": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Base Ecosystem",
-   "AI Applications",
-   "AI Agent Launchpad",
-   "AI Framework",
-   "Base Native"
-  ],
-  "cex": [
-   "Aero Slipstream (Base)"
-  ],
-  "cex_count": 1,
-  "chat": null,
-  "commits_4w": null,
-  "description": "0xReisearch is a dynamic collective of AI and crypto enthusiasts committed to revolutionizing the intersection of artificial intelligence and blockchain. Our mission is to pioneer innovative methods for integrating neural architectures into blockchain ecosystems, with a primary focus on the Ethereum Virtual Machine (EVM). By addressing the challenges of merging AI's complexity with blockchain's deterministic nature, we aim to unlock new possibilities for scalable, efficient, and impactful applications. Through cutting-edge research and development, we are redefining how intelligence and decentralization converge, shaping the future of the AI x Blockchain landscape.",
-  "dex": [
-   "Aerodrome SlipStream",
-   "Aerodrome Slipstream 2",
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Base)"
-  ],
-  "discord": "https://discord.com/invite/reilabs",
-  "explorer": "https://basescan.org/token/0x6B2504A03ca4D43d0D73776F6aD46dAb2F2a4cFD",
-  "fetched": "2026-12-21T15:11:55.947574+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://reilabs.org/",
-  "platforms": [
-   "base"
-  ],
-  "reddit": null,
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/reiportal",
-  "telegram_users": null,
-  "twitter": "https://x.com/rei_labs",
-  "twitter_followers": null,
-  "watchers": 5162
  },
  "usual": {
   "categories": [
@@ -6446,7 +6536,7 @@
    "HTX",
    "Hotcoin"
   ],
-  "cex_count": 19,
+  "cex_count": 20,
   "chat": "https://medium.com/zebec-protocol",
   "commits_4w": null,
   "description": "Zebec's integrated products - real time payroll apps, on-chain payments infrastructure and networked DePIN - serve companies of all sizes, merchants and individuals and help transcend the boundaries of traditional banking and diminish the role of financial intermediaries. ",
@@ -6457,7 +6547,7 @@
   ],
   "discord": "https://discord.com/invite/fJM9cHuvvB",
   "explorer": "https://solscan.io/token/ZBCNpuD7YMXzTHB2fhGkGi78MNsHGLRXUhRewNRm9RU",
-  "fetched": "2026-12-23T13:46:19.807750+00:00",
+  "fetched": "2026-12-24T20:07:42.651507+00:00",
   "genesis": null,
   "github": "https://github.com/Zebec-protocol",
   "homepage": "https://zebec.io/",
@@ -6465,7 +6555,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 66.67,
   "stars": null,
   "telegram": "https://t.me/zebecprotocol",
   "telegram_users": null,
