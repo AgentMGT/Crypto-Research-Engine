@@ -321,16 +321,16 @@
    "BYDFi",
    "Biconomy.com",
    "Binance",
-   "Binance US",
    "BingX",
    "Bit2Me",
    "BitKan",
    "Bitkub",
    "Bitlo",
    "Bitrue",
-   "Bittime"
+   "Bittime",
+   "Bitunix"
   ],
-  "cex_count": 40,
+  "cex_count": 38,
   "chat": null,
   "commits_4w": null,
   "description": "AIXBT is an AI agent and driven crypto market intelligence platform designed to provide token holders with a strategic edge in the rapidly evolving crypto space. Leveraging advanced narrative detection and alpha-focused analysis, AIXBT automates the process of tracking and interpreting market trends, helping users gain actionable insights. This project emphasizes integrating various data sources and platforms for comprehensive analysis and decision-making.",
@@ -344,7 +344,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
-  "fetched": "2026-12-23T02:22:04.861616+00:00",
+  "fetched": "2026-12-24T06:20:18.365478+00:00",
   "genesis": null,
   "github": "https://github.com/aixbt",
   "homepage": "https://aixbt.tech",
@@ -354,13 +354,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/aixbtportal",
   "telegram_users": null,
   "twitter": "https://x.com/aixbt_agent",
   "twitter_followers": null,
-  "watchers": 38424
+  "watchers": 38419
  },
  "altura": {
   "categories": [
@@ -2075,7 +2075,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DQnkBM4eYYMnVE8Qy2K3BB7uts1fh2EwBVktEz6jpump",
-  "fetched": "2026-12-21T22:57:21.460720+00:00",
+  "fetched": "2026-12-24T06:20:15.030358+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.dji6930.com/",
@@ -2083,7 +2083,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/DOWGEPortal",
   "telegram_users": null,
@@ -3012,9 +3012,9 @@
    "BitDelta",
    "BitKan",
    "Bitget",
-   "Bitkub"
+   "Bithumb"
   ],
-  "cex_count": 67,
+  "cex_count": 65,
   "chat": "https://www.youtube.com/@jitosolana",
   "commits_4w": null,
   "description": "JTO is the governance token of the Jito Network. Jito Network is a major contributor to the Solana ecosystem through its JitoSOL liquid staking pool, and its collection of MEV products. Users can exchange their SOL for JitoSOL. In return, holders maintain SOL\u2019s liquidity and DeFi opportunities while earning yield from staking. JitoSOL uniquely provides its holders with additional rewards from transaction revenue associated with MEV extraction on Solana. Maximum extractable value (MEV) describes profit opportunities attributable to the specific order of transaction execution. For example, a large swap on Orca can lower the pool\u2019s price below that of Raydium or Serum. Traders will race to profit from that price difference and this arbitrage is considered MEV. The Jito Foundation was created to minimize the negative impacts of MEV, equitably distribute the profits and increase transparency. Jito published an open source validator client designed to create a competitive market for MEV extraction. The client enables auctions within each block for the opportunity to capture that block\u2019s MEV. Traders submit bids, and the highest bidders within each block can harvest available MEV.",
@@ -3025,7 +3025,7 @@
   ],
   "discord": "https://discord.gg/jtxcommunity",
   "explorer": "https://solscan.io/token/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
-  "fetched": "2026-12-23T02:20:58.490135+00:00",
+  "fetched": "2026-12-24T06:18:04.406258+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.jito.network/",
@@ -3033,13 +3033,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 33.33,
   "stars": null,
   "telegram": "https://t.me/jtx_trade",
   "telegram_users": null,
   "twitter": "https://x.com/jito",
   "twitter_followers": null,
-  "watchers": 37719
+  "watchers": 37762
  },
  "jobcoin-2": {
   "categories": [
@@ -3789,16 +3789,17 @@
    "Bitkub",
    "Bitlo"
   ],
-  "cex_count": 52,
+  "cex_count": 51,
   "chat": null,
   "commits_4w": null,
   "description": "",
   "dex": [
-   "Uniswap V3 (Ethereum)"
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
   ],
   "discord": "https://discord.gg/memeland",
   "explorer": "https://etherscan.io/token/0xb131f4a55907b10d1f0a50d8ab8fa09ec342cd74",
-  "fetched": "2026-12-21T22:57:31.095486+00:00",
+  "fetched": "2026-12-24T06:19:07.820473+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.memecoin.org/",
@@ -3806,13 +3807,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/memecoin",
   "twitter_followers": null,
-  "watchers": 158041
+  "watchers": 158046
  },
  "merlin-chain": {
   "categories": [
@@ -4196,6 +4197,42 @@
   "twitter": "https://x.com/ninjasquadnft",
   "twitter_followers": null,
   "watchers": 2897
+ },
+ "nodle-network": {
+  "categories": [
+   "Ethereum Ecosystem",
+   "ZkSync Ecosystem",
+   "DePIN"
+  ],
+  "cex": [
+   "Gate",
+   "Koi Finance"
+  ],
+  "cex_count": 2,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Nodle Network connects the physical world to Web3 by using smartphones as edge nodes. The edge nodes read devices and sensors in the physical world using Bluetooth Low Energy (BLE) and connect that information to the blockchain. Creating a geolocation-based layer one that can be used by many unique applications built for the hyper-connected, mobile-oriented world we live in, including real-time asset tracking. Nodle creates an economic model that is secure, private, and scalable. Anyone with a smartphone can join the network in return for Nodle Cash tokens ($NODL).",
+  "dex": [
+   "SyncSwap"
+  ],
+  "discord": "https://discord.gg/HT7uhSP6N6",
+  "explorer": "https://explorer.zksync.io/address/0xbd4372e44c5ee654dd838304006e1f0f69983154",
+  "fetched": "2026-12-24T06:20:21.602492+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.nodle.com/",
+  "platforms": [
+   "ethereum",
+   "zksync"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/nodlecommunity ",
+  "telegram_users": null,
+  "twitter": "https://x.com/NodleNetwork",
+  "twitter_followers": null,
+  "watchers": 13836
  },
  "notcoin": {
   "categories": [
@@ -5005,7 +5042,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/9mNjA6BizTwpvd4DS3o7BjwZ6aPM9DC2jLHS7JFGbonk",
-  "fetched": "2026-12-23T02:22:11.301783+00:00",
+  "fetched": "2026-12-24T06:20:11.649872+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://scamcoin.lol",
