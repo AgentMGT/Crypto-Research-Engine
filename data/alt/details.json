@@ -90,18 +90,18 @@
   "cex": [
    "Biconomy.com",
    "Binance",
-   "Binance US",
    "Bitrue",
    "Bittime",
    "Gate",
-   "HTX",
    "Kraken",
    "KuCoin",
    "MEXC",
    "Mudrex",
-   "TokoCrypto"
+   "Toobit",
+   "WEEX",
+   "WhiteBIT"
   ],
-  "cex_count": 15,
+  "cex_count": 12,
   "chat": null,
   "commits_4w": null,
   "description": "heyAura is a personal AI agent, helping users optimize their portfolio by generating yield, identifying opportunities, and automatically claiming airdrops. It gathers real-time data by analyzing onchain activity, assessing risk tolerance, and considering current market conditions and trends to deliver the most suitable suggestions. heyAura can even execute strategies on smart accounts by taking into account the user risk tolerance level.",
@@ -113,7 +113,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xade00c28244d5ce17d72e40330b1c318cd12b7c3",
-  "fetched": "2026-12-22T11:15:11.464017+00:00",
+  "fetched": "2026-12-24T02:42:25.461867+00:00",
   "genesis": "2017-07-01",
   "github": "https://github.com/heyauradev",
   "homepage": "https://www.heyaura.com/",
@@ -129,7 +129,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/heyAura",
   "twitter_followers": null,
-  "watchers": 9355
+  "watchers": 9356
  },
  "aeon-2": {
   "categories": [
@@ -436,7 +436,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
-  "fetched": "2026-12-23T02:20:52.020626+00:00",
+  "fetched": "2026-12-24T02:38:48.492295+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.stonkfun.xyz/token/HcRLc9VDgjLeK154xDawfb1dmVJ98DoSqcwTHGqiDeJR",
@@ -444,13 +444,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 2235
+  "watchers": 2260
  },
  "anvil": {
   "categories": [
@@ -469,7 +469,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xaeeaa594e7dc112d67b8547fe9767a02c15b5597",
-  "fetched": "2026-12-23T02:24:33.918694+00:00",
+  "fetched": "2026-12-24T02:40:12.564373+00:00",
   "genesis": null,
   "github": "https://github.com/AcronymFoundation",
   "homepage": "https://www.anvil.xyz",
@@ -477,7 +477,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -548,15 +548,15 @@
    "Coinbase Exchange",
    "Crypto.com Exchange",
    "Gate",
-   "HTX",
    "KuCoin",
    "MEXC",
    "Mudrex",
    "Near Intents",
    "Rhea Finance",
-   "Trisolaris"
+   "Trisolaris",
+   "WhiteBIT"
   ],
-  "cex_count": 13,
+  "cex_count": 12,
   "chat": null,
   "commits_4w": null,
   "description": "Aurora is an EVM built on the NEAR Protocol, delivering a turn-key solution for developers to operate their apps on an Ethereum-compatible, high-throughput, scalable and future-safe platform, with low transaction costs for their users.",
@@ -565,7 +565,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-23T02:24:30.737689+00:00",
+  "fetched": "2026-12-24T02:41:15.794229+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -575,13 +575,13 @@
    "near-protocol"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/auroraisnear",
   "telegram_users": null,
   "twitter": "https://x.com/auroraisnear",
   "twitter_followers": null,
-  "watchers": 23715
+  "watchers": 23716
  },
  "ava-ai": {
   "categories": [
@@ -1045,6 +1045,7 @@
    "Biconomy.com",
    "Binance",
    "BingX",
+   "Bithumb",
    "Bitkub",
    "Bitunix",
    "Bitvavo",
@@ -1052,10 +1053,9 @@
    "Bybit",
    "Byte Exchange",
    "Coinbase Exchange",
-   "Coinone",
-   "Coinstore"
+   "Coinone"
   ],
-  "cex_count": 29,
+  "cex_count": 30,
   "chat": null,
   "commits_4w": null,
   "description": "",
@@ -1065,7 +1065,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xcccccccccc33d538dbc2ee4feab0a7a1ff4e8a94",
-  "fetched": "2026-12-21T09:20:31.269224+00:00",
+  "fetched": "2026-12-24T02:40:01.919666+00:00",
   "genesis": null,
   "github": "https://github.com/centrifuge/",
   "homepage": "https://centrifuge.io/",
@@ -1079,7 +1079,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/centrifuge",
   "twitter_followers": null,
-  "watchers": 7615
+  "watchers": 7610
  },
  "chainflip": {
   "categories": [
@@ -3652,7 +3652,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xfe189e97832da1573e4e4ff034f4ffc3a15c7777#transactions",
-  "fetched": "2026-12-22T20:30:07.387394+00:00",
+  "fetched": "2026-12-24T02:38:51.710894+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.marscoinbnb.com/",
@@ -3660,13 +3660,13 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/MarsCoin7777",
   "twitter_followers": null,
-  "watchers": 2420
+  "watchers": 2424
  },
  "mass-vehicle-ledger": {
   "categories": [
@@ -4156,6 +4156,47 @@
   "twitter_followers": null,
   "watchers": 8468
  },
+ "ninja-squad": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [
+   "BingX",
+   "MEXC",
+   "Paribu"
+  ],
+  "cex_count": 3,
+  "chat": "https://ninjasquad.medium.com/",
+  "commits_4w": null,
+  "description": "Ninja Squad Token ($NST) is the native token of the Ninja Traders ecosystem, which provides access to Ninja Traders products developed for both beginner and advanced traders. With a rich history of delivering products and insightful content since our inception in 2017, the Ninja ecosystem continues to evolve and expand, embracing innovation and introducing new features. The key to gaining access to these products is as simple as holding $NST or owning a Ninja Squad NFT. By doing so, traders gain exclusive access to products designed to elevate their trading experience to a new level.\n\nIn brief, $NST holders have access to the following products;\n- Ninja Terminal grants access to a live cryptocurrency news feed where traders can connect with their API key to open and manage positions in real-time, ensuring users are not losing any precious second while trading live feed.\n- Ninja Tools enables users to monitor on-chain and futures data, long/short ratios, heat maps, wallet analyses, economic calendar, and more on a single screen. Additionally, the ability to set personalized alerts ensures that users stay ahead of the market.\n- Ninja Capital grants exclusive access to allocations from upcoming investor rounds of top projects. It's your chance to invest before anyone else with specially reserved spots for Ninja.\n- Mentorship grants access to intimate discussions with our professional analysis team. Engage in conversations, gain valuable insights, and refine your trading strategi",
+  "dex": [
+   "Meteora",
+   "Uniswap V3 (Arbitrum One)",
+   "Uniswap V4 (Arbitrum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x70bef3bb2f001da2fddb207dae696cd9faff3f5d",
+  "fetched": "2026-12-24T02:38:45.329782+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://ninjatraders.io/",
+  "platforms": [
+   "arbitrum-one",
+   "ethereum",
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/ninjatraderstr",
+  "telegram_users": null,
+  "twitter": "https://x.com/ninjasquadnft",
+  "twitter_followers": null,
+  "watchers": 2897
+ },
  "notcoin": {
   "categories": [
    "Gaming (GameFi)",
@@ -4272,7 +4313,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-23T02:25:56.296471+00:00",
+  "fetched": "2026-12-24T02:39:54.961954+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -4289,7 +4330,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114945
+  "watchers": 114947
  },
  "pha": {
   "categories": [
@@ -4578,43 +4619,6 @@
   "twitter_followers": null,
   "watchers": 156930
  },
- "pumpcade": {
-  "categories": [
-   "Solana Ecosystem",
-   "Pump.fun Ecosystem",
-   "Pump Fund Portfolio"
-  ],
-  "cex": [
-   "KCEX",
-   "LBank",
-   "XT.COM"
-  ],
-  "cex_count": 3,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Pumpcade is building the next generation of predictions markets. We enable real time fast paced predictions markets that are embedded into livestreaming platforms. These markets are pre-defined and resolve automatically via the Pumpcade backend. Creating markets is simple and can be done in a single click. Predicting on active markets is done anywhere there's a livestream chat. Pumpcade allows streamers to overlay the markets, or have markets automatically embedded onto the page via the extension.",
-  "dex": [
-   "Meteora",
-   "PumpSwap"
-  ],
-  "discord": null,
-  "explorer": "https://solscan.io/token/Gyk8SCVBJ1rHcxhSEE6p6fh9ZcxZhS9JFRSAWZXaBGBF",
-  "fetched": "2026-12-21T01:31:34.779366+00:00",
-  "genesis": null,
-  "github": null,
-  "homepage": "https://pumpca.de/",
-  "platforms": [
-   "solana"
-  ],
-  "reddit": null,
-  "sentiment_up": 0.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/pumpcade",
-  "twitter_followers": null,
-  "watchers": 887
- },
  "puss": {
   "categories": [
    "Meme",
@@ -4752,14 +4756,14 @@
    "BingX",
    "BitKan",
    "Bitget",
+   "Bithumb",
    "Bitkub",
    "Bitlo",
    "Bitrue",
    "Bittime",
-   "Bitunix",
-   "Bitvavo"
+   "Bitunix"
   ],
-  "cex_count": 31,
+  "cex_count": 35,
   "chat": null,
   "commits_4w": null,
   "description": "Renzo Finance is a blockchain technology company building the tools and infrastructure needed to make professional-grade yield strategies accessible onchain.\n\nRenzo takes strategies that have traditionally required professional trading desks and complex infrastructure and makes them easier to access and automate. The strategies operate directly inside accounts users already own and control. Users keep control of their assets and positions, and Renzo never pools or takes custody of their funds.\n\nThe debut product is Renzo Basis, a delta-neutral strategy running on Hyperliquid. It buys spot and shorts an equal-sized perpetual on the same asset, so price moves on the two legs offset each other. Yield comes from the funding rate that leveraged longs pay shorts, settled hourly. BTC and HYPE are the first markets, with additional markets added over time.",
@@ -4770,7 +4774,7 @@
   ],
   "discord": "https://discord.gg/renzoprotocol",
   "explorer": "https://etherscan.io/token/0x3b50805453023a91a8bf641e279401a0b23fa6f9",
-  "fetched": "2026-12-23T02:23:24.204549+00:00",
+  "fetched": "2026-12-24T02:42:28.618345+00:00",
   "genesis": null,
   "github": "https://github.com/Renzo-Protocol",
   "homepage": "https://www.renzofinance.com/",
@@ -4780,7 +4784,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -4850,24 +4854,24 @@
    "Bit2Me",
    "BitDelta",
    "Bitget",
-   "Bitkub",
-   "Bitlo"
+   "Bithumb",
+   "Bitkub"
   ],
-  "cex_count": 48,
+  "cex_count": 51,
   "chat": "https://www.youtube.com/@reserveprotocol",
   "commits_4w": null,
   "description": "What Is Reserve Rights (RSR)?\n\nReserve Rights (RSR) is an ERC-20 token that serves two main purposes for the Reserve protocol: overcollateralization of Reserve stablecoins (RTokens) through staking and governing them through proposing &amp; voting on changes to their configuration.\n\nThe Reserve Rights (RSR) token was launched in May 2019 following a successful initial exchange offering IEO on the Huobi Prime platform.\n\n\nWhat is Reserve Rights (RSR) used for?\n\nBesides being the governance token for Reserve stablecoins (RTokens), by which changes to RTokens can be proposed &amp; voted for with RSR, Reserve Rights exists as a backstop to make Reserve stablecoin (RToken) holders whole in the unlikely event of a collateral token default. In order for RSR holders to provide this overcollateralization, they can decide to stake on any one RToken, or divide their RSR tokens by staking on multiple RTokens. RSR holders can also decide not to stake their RSR at all.\n\nIn return for providing this first-loss capital, RSR stakers can expect to receive a portion of the revenue the RToken they stake on makes. As a general rule, RSR stakers can expect higher returns (APYs) the bigger the market cap of the RToken they stake on becomes.\n\nIn contrast with the \u201cstaking\u201d you see in a lot of other projects these days, RSR staking is built to last. In Reserve\u2019s model, late participants do not pay for early participants, nor is a trust in staking of other parties required.\n\nFor more detailed informati",
   "dex": [
    "Aerodrome (Base)",
    "Aerodrome SlipStream",
-   "Curve (Arbitrum)",
    "Curve (Ethereum)",
    "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Base)"
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Ethereum)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-12-23T02:23:21.042086+00:00",
+  "fetched": "2026-12-24T02:41:18.990678+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -4878,13 +4882,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/reservecurrency",
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90680
+  "watchers": 90679
  },
  "resistance-dog": {
   "categories": [
@@ -4946,10 +4950,10 @@
    "Bilaxy",
    "Binance",
    "Bit2Me",
+   "Bithumb",
    "Bitkub",
    "Bitlo",
-   "Bitrue",
-   "Bittime"
+   "Bitrue"
   ],
   "cex_count": 39,
   "chat": null,
@@ -4963,7 +4967,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-23T02:23:27.533147+00:00",
+  "fetched": "2026-12-24T02:40:06.000137+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5585,7 +5589,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x27f6c8289550fCE67f6B50BeD1F519966aFE5287",
-  "fetched": "2026-12-21T15:10:52.678938+00:00",
+  "fetched": "2026-12-24T02:42:31.787454+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.tokenisedgbp.com",
@@ -5602,7 +5606,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tokenGBP",
   "twitter_followers": null,
-  "watchers": 352
+  "watchers": 353
  },
  "tornado-cash": {
   "categories": [
@@ -5626,7 +5630,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x77777feddddffc19ff86db637967013e6c6a116c",
-  "fetched": "2026-12-22T13:59:54.967981+00:00",
+  "fetched": "2026-12-24T02:40:09.345440+00:00",
   "genesis": null,
   "github": "https://github.com/tornadocash",
   "homepage": "https://tornadocash.eth.limo",
@@ -5635,7 +5639,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/TornadoCashOfficialDAO",
   "telegram_users": null,
@@ -5710,7 +5714,7 @@
    "BloFin",
    "CEX.IO"
   ],
-  "cex_count": 28,
+  "cex_count": 27,
   "chat": "https://blog.usual.money/",
   "commits_4w": null,
   "description": "",
@@ -5720,7 +5724,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-23T02:22:17.779564+00:00",
+  "fetched": "2026-12-24T02:39:58.177001+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -5730,13 +5734,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 23497
+  "watchers": 23495
  },
  "velvet": {
   "categories": [
@@ -6206,7 +6210,7 @@
   ],
   "discord": "https://discord.gg/officialxyo",
   "explorer": "https://etherscan.io/token/0x55296f69f40ea6d20e478533c15a6b08b654e758",
-  "fetched": "2026-12-22T11:17:40.817252+00:00",
+  "fetched": "2026-12-24T02:41:22.182079+00:00",
   "genesis": null,
   "github": "https://github.com/XYOracleNetwork/api-archivist-nodejs",
   "homepage": "https://xyo.network/",
@@ -6214,13 +6218,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/XYONetwork/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/official_xyo",
   "telegram_users": null,
   "twitter": "https://x.com/officialxyo",
   "twitter_followers": null,
-  "watchers": 38896
+  "watchers": 38899
  },
  "yearn-finance": {
   "categories": [
