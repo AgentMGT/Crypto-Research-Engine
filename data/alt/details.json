@@ -275,14 +275,14 @@
    "BloFin",
    "CEX.IO",
    "CoinW",
-   "Crypto.com Exchange",
    "Gate",
    "HTX",
    "KCEX",
    "Kraken",
-   "LBank"
+   "LBank",
+   "MEXC"
   ],
-  "cex_count": 16,
+  "cex_count": 14,
   "chat": null,
   "commits_4w": null,
   "description": "we're here to make you take the red pill. then, the blue pill.",
@@ -293,7 +293,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-  "fetched": "2026-12-22T20:32:34.100581+00:00",
+  "fetched": "2026-12-25T03:13:05.759463+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.arc.fun/",
@@ -307,7 +307,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/arcdotfun",
   "twitter_followers": null,
-  "watchers": 14057
+  "watchers": 14056
  },
  "airtor-protocol": {
   "categories": [
@@ -616,7 +616,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-24T02:41:15.794229+00:00",
+  "fetched": "2026-12-25T03:11:52.433482+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -964,7 +964,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4nV5gNwwP68zUDat26ySChREqVaQaLudfJBkSgEzpump",
-  "fetched": "2026-12-24T01:30:37.994464+00:00",
+  "fetched": "2026-12-25T03:10:39.358179+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://bobothebear.io",
@@ -972,7 +972,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -1015,7 +1015,7 @@
   ],
   "discord": "https://discord.com/invite/bsquarednetwork",
   "explorer": "https://bscscan.com/token/0x783c3f003f172c6Ac5AC700218a357d2D66Ee2a2",
-  "fetched": "2026-12-23T20:04:56.452508+00:00",
+  "fetched": "2026-12-25T03:12:02.400496+00:00",
   "genesis": null,
   "github": "https://github.com/b2network/",
   "homepage": "https://www.bsquared.network/",
@@ -1029,7 +1029,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/BsquaredNetwork",
   "twitter_followers": null,
-  "watchers": 1552
+  "watchers": 1555
  },
  "burn-lucky-sheep": {
   "categories": [
@@ -1451,7 +1451,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM#metadata",
-  "fetched": "2026-12-23T20:03:36.789852+00:00",
+  "fetched": "2026-12-25T03:10:36.129787+00:00",
   "genesis": null,
   "github": "https://github.com/claudia-onchain",
   "homepage": "https://claudia.gallery/",
@@ -1459,7 +1459,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -5202,7 +5202,7 @@
    "Bittime",
    "Bitunix"
   ],
-  "cex_count": 35,
+  "cex_count": 32,
   "chat": null,
   "commits_4w": null,
   "description": "Renzo Finance is a blockchain technology company building the tools and infrastructure needed to make professional-grade yield strategies accessible onchain.\n\nRenzo takes strategies that have traditionally required professional trading desks and complex infrastructure and makes them easier to access and automate. The strategies operate directly inside accounts users already own and control. Users keep control of their assets and positions, and Renzo never pools or takes custody of their funds.\n\nThe debut product is Renzo Basis, a delta-neutral strategy running on Hyperliquid. It buys spot and shorts an equal-sized perpetual on the same asset, so price moves on the two legs offset each other. Yield comes from the funding rate that leveraged longs pay shorts, settled hourly. BTC and HYPE are the first markets, with additional markets added over time.",
@@ -5213,7 +5213,7 @@
   ],
   "discord": "https://discord.gg/renzoprotocol",
   "explorer": "https://etherscan.io/token/0x3b50805453023a91a8bf641e279401a0b23fa6f9",
-  "fetched": "2026-12-24T02:42:28.618345+00:00",
+  "fetched": "2026-12-25T03:11:55.737246+00:00",
   "genesis": null,
   "github": "https://github.com/Renzo-Protocol",
   "homepage": "https://www.renzofinance.com/",
@@ -5223,7 +5223,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -5394,7 +5394,7 @@
    "Bitlo",
    "Bitrue"
   ],
-  "cex_count": 39,
+  "cex_count": 38,
   "chat": null,
   "commits_4w": null,
   "description": "Rocket Pool is Ethereum\u2019s most decentralised liquid staking protocol.\nLiquid stakers can participate by depositing as little as 0.01 ETH to receive the rETH liquid staking token.\nRocket Pool is a fully non-custodial solution, and its node operators are economically-aligned to perform well for stakers. Joining as a node operator is fully permissionless and requires just 16 ETH (instead of the usual 32). A boosted ROI is provided from both operator commission plus RPL rewards. The Rocket Pool team have been in the staking space since its inception in 2016, which gives them a pedigree and track record without peer.",
@@ -5406,7 +5406,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-24T02:40:06.000137+00:00",
+  "fetched": "2026-12-25T03:11:49.180241+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5416,13 +5416,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25859
+  "watchers": 25857
  },
  "scamcoin": {
   "categories": [
@@ -6122,7 +6122,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x77777feddddffc19ff86db637967013e6c6a116c",
-  "fetched": "2026-12-24T02:40:09.345440+00:00",
+  "fetched": "2026-12-25T03:11:45.921253+00:00",
   "genesis": null,
   "github": "https://github.com/tornadocash",
   "homepage": "https://tornadocash.eth.limo",
@@ -6131,7 +6131,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/TornadoCashOfficialDAO",
   "telegram_users": null,
@@ -6214,7 +6214,7 @@
    "BloFin",
    "CEX.IO"
   ],
-  "cex_count": 27,
+  "cex_count": 28,
   "chat": "https://blog.usual.money/",
   "commits_4w": null,
   "description": "",
@@ -6224,7 +6224,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-24T02:39:58.177001+00:00",
+  "fetched": "2026-12-25T03:10:42.596704+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -6234,7 +6234,7 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -6710,7 +6710,7 @@
   ],
   "discord": "https://discord.gg/officialxyo",
   "explorer": "https://etherscan.io/token/0x55296f69f40ea6d20e478533c15a6b08b654e758",
-  "fetched": "2026-12-24T02:41:22.182079+00:00",
+  "fetched": "2026-12-25T03:11:58.961075+00:00",
   "genesis": null,
   "github": "https://github.com/XYOracleNetwork/api-archivist-nodejs",
   "homepage": "https://xyo.network/",
@@ -6718,13 +6718,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/XYONetwork/",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/official_xyo",
   "telegram_users": null,
   "twitter": "https://x.com/officialxyo",
   "twitter_followers": null,
-  "watchers": 38899
+  "watchers": 38900
  },
  "yearn-finance": {
   "categories": [
