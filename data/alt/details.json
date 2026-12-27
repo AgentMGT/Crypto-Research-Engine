@@ -350,14 +350,14 @@
    "BloFin",
    "CEX.IO",
    "CoinW",
-   "Crypto.com Exchange",
    "Gate",
    "HTX",
    "KCEX",
    "Kraken",
-   "LBank"
+   "LBank",
+   "MEXC"
   ],
-  "cex_count": 15,
+  "cex_count": 14,
   "chat": null,
   "commits_4w": null,
   "description": "we're here to make you take the red pill. then, the blue pill.",
@@ -368,7 +368,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-  "fetched": "2026-12-26T10:31:07.894498+00:00",
+  "fetched": "2026-12-27T13:18:07.126822+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.arc.fun/",
@@ -376,13 +376,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/+CI-vivonuApiZWQ0",
   "telegram_users": null,
   "twitter": "https://x.com/arcdotfun",
   "twitter_followers": null,
-  "watchers": 14058
+  "watchers": 14065
  },
  "aioz-network": {
   "categories": [
@@ -895,6 +895,62 @@
   "twitter": "https://x.com/BabyDoge",
   "twitter_followers": null,
   "watchers": 206192
+ },
+ "bankercoin-2": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "AI Agents",
+   "AI Applications",
+   "Clanker Ecosystem",
+   "DeFAI",
+   "x402 Ecosystem",
+   "Base Native",
+   "Robinhood Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Biconomy.com",
+   "BingX",
+   "BloFin",
+   "Coinbase Exchange",
+   "Gate",
+   "Hibt",
+   "Hydrex Integral",
+   "KCEX",
+   "Kraken",
+   "LBank",
+   "MEXC"
+  ],
+  "cex_count": 15,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Bankr is an advanced AI agent focused on simplifying the process of buying and selling digital assets. Bankr was the first AI agent on Farcaster to help you quickly buy all your favorites coins directly in the social. BankrCoin is the official coin of the agent and was deployed by Bankr itself directly in the Farcaster social feed. Fees from swaps go to support BankrCoin. Bankr is available on Farcaster and will soon be launching a private terminal, token recs, and limit orders on Base.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V2 (Base)",
+   "Uniswap V3 (Base)",
+   "Uniswap V3 (Robinhood)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/address/0x22aF33FE49fD1Fa80c7149773dDe5890D3c76F3b",
+  "fetched": "2026-12-27T13:17:40.272072+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://bankr.bot",
+  "platforms": [
+   "base",
+   "robinhood"
+  ],
+  "reddit": null,
+  "sentiment_up": 33.33,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/bankrbot",
+  "twitter_followers": null,
+  "watchers": 9132
  },
  "barking-puppy": {
   "categories": [
@@ -1505,7 +1561,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://taostats.io/subnets/64/chart",
-  "fetched": "2026-12-26T10:31:04.685011+00:00",
+  "fetched": "2026-12-27T13:17:37.024425+00:00",
   "genesis": null,
   "github": "https://github.com/rayonlabs/chutes",
   "homepage": "https://chutes.ai/",
@@ -1513,13 +1569,13 @@
    "bittensor"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/chutes_ai",
   "twitter_followers": null,
-  "watchers": 2133
+  "watchers": 2135
  },
  "citrea": {
   "categories": [
@@ -1834,13 +1890,14 @@
    "Made in USA"
   ],
   "cex": [
+   "Balancer V2 (Avalanche)",
    "Crypto.com Exchange",
    "Gate",
    "HTX",
    "Kraken",
    "KuCoin"
   ],
-  "cex_count": 5,
+  "cex_count": 6,
   "chat": null,
   "commits_4w": null,
   "description": "We are the #1 meme coin on AVAX. Founded by well respected members of the community. They took no distribution and put the entire supply of the coin with 150 avax in initial liquidity. The contract has been fully renounced and liquidity burned. ",
@@ -1850,7 +1907,7 @@
   ],
   "discord": "https://discord.gg/5Nde2b9B3m",
   "explorer": "https://snowtrace.io/token/0x420fca0121dc28039145009570975747295f2329?chainid=43114",
-  "fetched": "2026-12-26T10:29:42.379621+00:00",
+  "fetched": "2026-12-27T13:13:04.942665+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.coqinu.com/",
@@ -1864,7 +1921,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/coqinuavax",
   "twitter_followers": null,
-  "watchers": 52858
+  "watchers": 52857
  },
  "cow-protocol": {
   "categories": [
@@ -2019,10 +2076,9 @@
    "Pump.fun Ecosystem"
   ],
   "cex": [
-   "Biconomy.com",
-   "Gate"
+   "Biconomy.com"
   ],
-  "cex_count": 2,
+  "cex_count": 1,
   "chat": null,
   "commits_4w": null,
   "description": "DADDY KNOWS BEST, AND EVERY $MOTHER NEEDS A $DADDY In a chain full of $MOTHER loving betas,\na father figures emerges.... $DADDY is home kids.\n\nESCAPING THE MATRIX\nImagine thinking you have any sort of net worth, living in a fantasy, while owning 0 $DADDY. Buy $DADDY and learn how to escape the matrix today.\n\nCHOOSE YOUR PATH\nTWO PATHS LIE BEFORE YOU\n\n1- Follow the poor beta 9 to 5 university route, investing years and significant crypto into a traditional blue chip, only to join the ranks of countless graduates. (Remain a poor Jeet)\n\n2- Buy a few $DADDY coins, and enjoy your profits and hot yachty babes fast-tracking your phantom wallet to 1 million solana.",
@@ -2031,7 +2087,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/4Cnk9EPnW5ixfLZatCPJjDB1PUtcRpVVgTQukm9epump",
-  "fetched": "2026-12-26T02:24:16.300522+00:00",
+  "fetched": "2026-12-27T13:13:08.242539+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://daddysuniversity.com/",
@@ -2039,7 +2095,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/daddytatecto",
   "telegram_users": null,
@@ -2328,7 +2384,7 @@
    "BloFin",
    "CEX.IO"
   ],
-  "cex_count": 27,
+  "cex_count": 26,
   "chat": null,
   "commits_4w": null,
   "description": "Dusk is a public, permissionless Layer 1 blockchain purpose-built for regulated financial markets. It enables the native issuance, trading, and settlement of real-world assets (RWAs) in full compliance with EU regulations such as MiFID II, MiCA, and the DLT Pilot Regime. Through strategic partnerships - including with NPEX, a Dutch MTF-regulated exchange, and Quantoz, a MiCA-compliant EMI issuing EURQ\u2014Dusk facilitates the creation of secondary markets for digital securities. With privacy-preserving smart contracts, zero-knowledge compliance infrastructure, and institutional custody solutions like Dusk Vault, Dusk provides the complete stack for compliant on-chain finance in Europe.",
@@ -2340,7 +2396,7 @@
   ],
   "discord": "https://discord.gg/dusk-official",
   "explorer": "https://apps.dusk.network/explorer/",
-  "fetched": "2026-12-26T10:32:14.279468+00:00",
+  "fetched": "2026-12-27T13:21:27.398023+00:00",
   "genesis": null,
   "github": "https://github.com/dusk-network/dusk-blockchain",
   "homepage": "https://dusk.network/",
@@ -2355,7 +2411,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/DuskFoundation",
   "twitter_followers": null,
-  "watchers": 32072
+  "watchers": 32073
  },
  "egl1": {
   "categories": [
@@ -2653,6 +2709,64 @@
   "twitter_followers": null,
   "watchers": 1428
  },
+ "forta": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Polygon Ecosystem",
+   "Arbitrum Ecosystem",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "Coinbase Ventures Portfolio",
+   "Cybersecurity",
+   "Andreessen Horowitz (a16z) Portfolio",
+   "Blockchain Capital Portfolio"
+  ],
+  "cex": [
+   "Binance US",
+   "Bithumb",
+   "Bitkub",
+   "Bitunix",
+   "Bybit",
+   "Coinbase Exchange",
+   "Gate",
+   "KCEX",
+   "KuCoin",
+   "MEXC",
+   "Mudrex",
+   "Upbit"
+  ],
+  "cex_count": 12,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Forta (FORT) is the leading decentralized security solution for Web3, backed by major players like Coinbase and a16z, providing AI-powered real-time threat prevention for DeFi.\n\nForta Firewall, its flagship product, is the first AI-powered on-chain security and compliance solution that proactively blocks harmful activity while allowing legitimate transactions to proceed uninterrupted. This \u201csecurity by default\u201d approach protects user funds without compromising usability.\n\nUnlike traditional security solutions that react after an attack, Forta Firewall stops malicious transactions before execution at the RPC level.",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V3 (Polygon)",
+   "Uniswap V4 (Arbitrum)",
+   "Uniswap V4 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://explorer.forta.network/",
+  "fetched": "2026-12-27T13:16:30.375999+00:00",
+  "genesis": null,
+  "github": "https://github.com/forta-network",
+  "homepage": "https://forta.org/",
+  "platforms": [
+   "arbitrum-one",
+   "base",
+   "ethereum",
+   "polygon-pos"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/FortaNetwork",
+  "twitter_followers": null,
+  "watchers": 7726
+ },
  "four": {
   "categories": [
    "Gaming (GameFi)",
@@ -2842,7 +2956,7 @@
   ],
   "discord": "https://discord.gg/geodnet",
   "explorer": "https://polygonscan.com/token/0xac0f66379a6d7801d7726d5a943356a172549adb",
-  "fetched": "2026-12-25T02:36:47.112839+00:00",
+  "fetched": "2026-12-27T13:19:10.554027+00:00",
   "genesis": null,
   "github": "https://github.com/geodnet",
   "homepage": "https://geodnet.com/",
@@ -2851,13 +2965,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 75.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/geodnet",
   "telegram_users": null,
   "twitter": "https://x.com/GEODNET",
   "twitter_followers": null,
-  "watchers": 10104
+  "watchers": 10120
  },
  "golden-butterfly-sacred-armor": {
   "categories": [
@@ -3327,7 +3441,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
-  "fetched": "2026-12-26T10:30:58.341454+00:00",
+  "fetched": "2026-12-27T13:15:26.687048+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.kled.ai/",
@@ -3335,13 +3449,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/useKled",
   "twitter_followers": null,
-  "watchers": 2016
+  "watchers": 2018
  },
  "knots": {
   "categories": [
@@ -3378,6 +3492,60 @@
   "twitter": "https://x.com/KnotsOnStonk",
   "twitter_followers": null,
   "watchers": 472
+ },
+ "limewire-token": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Music",
+   "SocialFi",
+   "NFT",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "DePIN",
+   "Base Ecosystem",
+   "Base Native"
+  ],
+  "cex": [
+   "Bit2Me",
+   "Bitget",
+   "Bitvavo",
+   "Bybit",
+   "Crypto.com Exchange",
+   "Gate",
+   "Kraken",
+   "KuCoin",
+   "MEXC",
+   "Mudrex",
+   "Niza.io"
+  ],
+  "cex_count": 11,
+  "chat": null,
+  "commits_4w": null,
+  "description": "The iconic file-sharing platform from the 2000s made a major comeback in 2022, evolving into a cutting-edge ecosystem driven by AI and blockchain technology. The new LimeWire allows millions of users and businesses to securely create, upload, and share files of any size across all devices.\n\nThe LimeWire Token (LMWR) is the utility token at the heart of the LimeWire file-sharing and AI ecosystem. It serves as a payment and reward method on the LimeWire platform and powers the LimeWire Network, a leading decentralized storage network with enterprise-grade performance and full S3 compatibility.",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V2 (Ethereum)",
+   "Uniswap V3 (Ethereum)"
+  ],
+  "discord": "https://lmwr.co/discord",
+  "explorer": "https://etherscan.io/token/0x628a3b2e302c7e896acc432d2d0dd22b6cb9bc88",
+  "fetched": "2026-12-27T13:11:34.979558+00:00",
+  "genesis": null,
+  "github": "https://github.com/LimeWireOfficial",
+  "homepage": "https://limewire.com/u/home",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/limewire",
+  "telegram_users": null,
+  "twitter": "https://x.com/limewire",
+  "twitter_followers": null,
+  "watchers": 15698
  },
  "lisk": {
   "categories": [
@@ -3490,7 +3658,6 @@
   "cex": [
    "BVOX",
    "Binance",
-   "Binance US",
    "BitKan",
    "Bithumb",
    "Bitkub",
@@ -3499,9 +3666,10 @@
    "Bittime",
    "Bitunix",
    "Bitvavo",
-   "BtcTurk | Kripto"
+   "BtcTurk | Kripto",
+   "Bybit"
   ],
-  "cex_count": 35,
+  "cex_count": 36,
   "chat": null,
   "commits_4w": null,
   "description": "What is Magic?\n\nMAGIC is the native token of Treasure. Treasure creates AI-powered entertainment experiences using MAGIC.",
@@ -3515,7 +3683,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342",
-  "fetched": "2026-12-26T13:01:42.945742+00:00",
+  "fetched": "2026-12-27T13:20:17.559093+00:00",
   "genesis": null,
   "github": "https://github.com/TreasureProject",
   "homepage": "https://treasure.lol/",
@@ -3525,13 +3693,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 38897
+  "watchers": 38899
  },
  "magma-finance": {
   "categories": [
@@ -3679,7 +3847,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
-  "fetched": "2026-12-26T10:29:39.230949+00:00",
+  "fetched": "2026-12-27T13:12:38.252049+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://manyushiba.com/",
@@ -3693,7 +3861,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/RealManyu",
   "twitter_followers": null,
-  "watchers": 6852
+  "watchers": 6854
  },
  "marlin": {
   "categories": [
@@ -3727,7 +3895,7 @@
   ],
   "discord": "https://discord.gg/pdQZyyy",
   "explorer": "https://etherscan.io/token/0x57b946008913b82e4df85f501cbaed910e58d26c",
-  "fetched": "2026-12-26T10:30:55.114627+00:00",
+  "fetched": "2026-12-27T13:20:20.756163+00:00",
   "genesis": null,
   "github": "https://github.com/marlinprotocol/OpenWeaver",
   "homepage": "https://www.marlin.org/",
@@ -3742,7 +3910,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/marlinprotocol",
   "twitter_followers": null,
-  "watchers": 31910
+  "watchers": 31911
  },
  "marscoin-4": {
   "categories": [
@@ -4486,7 +4654,7 @@
   ],
   "discord": "https://discord.com/invite/nosana-ai",
   "explorer": "https://explorer.solana.com/address/nosxbvoacttydlvky6csb4ac8jcdqkkaawytx2zmoo7",
-  "fetched": "2026-12-25T02:41:37.849176+00:00",
+  "fetched": "2026-12-27T13:16:33.608245+00:00",
   "genesis": null,
   "github": "https://github.com/nosana-ci",
   "homepage": "https://nosana.io/",
@@ -4494,13 +4662,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/NosanaCI",
   "telegram_users": null,
   "twitter": "https://x.com/nosana_ai",
   "twitter_followers": null,
-  "watchers": 26448
+  "watchers": 26458
  },
  "notcoin": {
   "categories": [
@@ -5322,7 +5490,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xff8104251e7761163fac3211ef5583fb3f8583d6",
-  "fetched": "2026-12-26T10:31:01.537119+00:00",
+  "fetched": "2026-12-27T13:18:03.936314+00:00",
   "genesis": null,
   "github": "https://github.com/Reppo-Labs",
   "homepage": "https://reppo.xyz/",
@@ -5330,13 +5498,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Reppo",
   "twitter_followers": null,
-  "watchers": 1283
+  "watchers": 1288
  },
  "reserve-rights-token": {
   "categories": [
@@ -5371,14 +5539,14 @@
   "dex": [
    "Aerodrome (Base)",
    "Aerodrome SlipStream",
+   "Curve (Arbitrum)",
    "Curve (Ethereum)",
    "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (Base)",
-   "Uniswap V3 (Ethereum)"
+   "Uniswap V3 (Base)"
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-12-26T10:32:11.076807+00:00",
+  "fetched": "2026-12-27T13:19:13.901951+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -5389,13 +5557,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/reservecurrency",
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90673
+  "watchers": 90672
  },
  "resistance-dog": {
   "categories": [
@@ -5431,6 +5599,57 @@
   "twitter": "https://x.com/redotoken",
   "twitter_followers": null,
   "watchers": 12900
+ },
+ "robo-token-2": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "Base Ecosystem",
+   "Virtuals Protocol Ecosystem",
+   "Binance Alpha Spotlight",
+   "Robotics"
+  ],
+  "cex": [
+   "BTSE",
+   "Binance",
+   "BingX",
+   "Bitget",
+   "Bithumb",
+   "Bitkub",
+   "BloFin",
+   "Bybit",
+   "Bybit EU",
+   "Coinbase Exchange",
+   "Crypto.com Exchange",
+   "Gate"
+  ],
+  "cex_count": 22,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Fabric Protocol is a global open network supported by the non-profit Fabric Foundation, enabling the construction, governance, and collaborative evolution of general-purpose robots through verifiable computing and agent-native infrastructure. The protocol coordinates data, computation, and regulation via a public ledger, combining modular infrastructure to facilitate safe human-machine collaboration.",
+  "dex": [
+   "Uniswap V3 (Base)"
+  ],
+  "discord": "https://discord.com/invite/fabricfnd",
+  "explorer": "https://etherscan.io/token/0x32b4d049fe4c888d2b92eecaf729f44df6b1f36e",
+  "fetched": "2026-12-27T13:21:24.176101+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://fabric.foundation/",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/FabricFND",
+  "twitter_followers": null,
+  "watchers": 2762
  },
  "rocket-pool": {
   "categories": [
@@ -5685,7 +5904,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xa314a620827b87a08ec21941ada465066585b5b8",
-  "fetched": "2026-12-26T13:00:23.010301+00:00",
+  "fetched": "2026-12-27T13:12:41.477517+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://snowmoon.pro/",
@@ -5777,7 +5996,7 @@
   ],
   "discord": null,
   "explorer": "https://orbmarkets.io/token/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-  "fetched": "2026-12-26T13:02:55.861013+00:00",
+  "fetched": "2026-12-27T13:14:14.994989+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://backpack.exchange/stocks/SPCX",
@@ -5791,7 +6010,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 670
+  "watchers": 669
  },
  "spacex-robinhood-tokenized-stock": {
   "categories": [
@@ -6310,7 +6529,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xA1313eb9f3A445606D9583bcAc3ebeB56a858279",
-  "fetched": "2026-12-25T19:54:27.217832+00:00",
+  "fetched": "2026-12-27T13:15:23.411903+00:00",
   "genesis": null,
   "github": "https://github.com/src-company/tacit",
   "homepage": "https://tacit.finance",
@@ -6324,7 +6543,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tacitfi",
   "twitter_followers": null,
-  "watchers": 569
+  "watchers": 571
  },
  "tau-fa": {
   "categories": [
@@ -6834,7 +7053,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9ac9468e7e3e1d194080827226b45d0b892c77fd",
-  "fetched": "2026-12-26T10:29:45.535113+00:00",
+  "fetched": "2026-12-27T13:14:11.735345+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://yeememe.com/",
