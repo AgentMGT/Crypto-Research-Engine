@@ -350,14 +350,14 @@
    "BloFin",
    "CEX.IO",
    "CoinW",
+   "Crypto.com Exchange",
    "Gate",
    "HTX",
    "KCEX",
    "Kraken",
-   "LBank",
-   "MEXC"
+   "LBank"
   ],
-  "cex_count": 14,
+  "cex_count": 15,
   "chat": null,
   "commits_4w": null,
   "description": "we're here to make you take the red pill. then, the blue pill.",
@@ -368,7 +368,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/61V8vBaqAGMpgDQi4JcAwo1dmBGHsyhzodcPqnEVpump",
-  "fetched": "2026-12-27T13:18:07.126822+00:00",
+  "fetched": "2026-12-28T16:35:22.509359+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.arc.fun/",
@@ -382,7 +382,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/arcdotfun",
   "twitter_followers": null,
-  "watchers": 14065
+  "watchers": 14061
  },
  "aioz-network": {
   "categories": [
@@ -1511,7 +1511,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://taostats.io/subnets/64/chart",
-  "fetched": "2026-12-27T13:17:37.024425+00:00",
+  "fetched": "2026-12-28T16:34:12.771487+00:00",
   "genesis": null,
   "github": "https://github.com/rayonlabs/chutes",
   "homepage": "https://chutes.ai/",
@@ -1519,13 +1519,13 @@
    "bittensor"
   ],
   "reddit": null,
-  "sentiment_up": 50.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/chutes_ai",
   "twitter_followers": null,
-  "watchers": 2135
+  "watchers": 2139
  },
  "citrea": {
   "categories": [
@@ -2128,6 +2128,47 @@
   "twitter_followers": null,
   "watchers": 37772
  },
+ "diem": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Base Ecosystem",
+   "Base Native",
+   "Venice Ecosystem"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Aero Volatile (Base)",
+   "Coinbase Exchange"
+  ],
+  "cex_count": 3,
+  "chat": "https://www.youtube.com/@askvenice",
+  "commits_4w": null,
+  "description": "DIEM transforms AI compute from a service you rent into an onchain asset you own: tokenized intelligence. Each Diem token represents $1 per day of Venice API capacity that never expires and never changes value. \nDIEM are ERC20 tokens on Base and can be transferred, traded, and staked. DIEM can only be minted by locking staked VVV (sVVV), making DIEM and VVV a foundational assets for onchain AI.\nTokenizing intelligence with DIEM creates new possibilities:\n\nDevelopers/agents: 1 DIEM = $1/day Venice API access, forever\nVVV holders: Monetize unused compute as DIEM \u2192 earn yield \u2192 buy back later to unlock VVV\nApps: Fixed AI costs, guaranteed capacity, no variable API bills\nOnchain economy: Agents own their intelligence, DeFi collateralizes compute\n\nMinting DIEM with VVV creates a brand-new onchain building block for AI \u2013 programmable, composable compute\n",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "Aerodrome Slipstream 3",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": null,
+  "explorer": "https://basescan.org/address/0xf4d97f2da56e8c3098f3a8d538db630a2606a024",
+  "fetched": "2026-12-28T16:34:15.970261+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://venice.ai",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 50.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/AskVenice",
+  "twitter_followers": null,
+  "watchers": 1528
+ },
  "dmt-nat": {
   "categories": [
    "Ethereum Ecosystem",
@@ -2217,7 +2258,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DQnkBM4eYYMnVE8Qy2K3BB7uts1fh2EwBVktEz6jpump",
-  "fetched": "2026-12-27T01:34:52.205924+00:00",
+  "fetched": "2026-12-28T16:32:49.827406+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.dji6930.com/",
@@ -2225,7 +2266,7 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/DOWGEPortal",
   "telegram_users": null,
@@ -2258,7 +2299,7 @@
    "BloFin",
    "CEX.IO"
   ],
-  "cex_count": 26,
+  "cex_count": 28,
   "chat": null,
   "commits_4w": null,
   "description": "Dusk is a public, permissionless Layer 1 blockchain purpose-built for regulated financial markets. It enables the native issuance, trading, and settlement of real-world assets (RWAs) in full compliance with EU regulations such as MiFID II, MiCA, and the DLT Pilot Regime. Through strategic partnerships - including with NPEX, a Dutch MTF-regulated exchange, and Quantoz, a MiCA-compliant EMI issuing EURQ\u2014Dusk facilitates the creation of secondary markets for digital securities. With privacy-preserving smart contracts, zero-knowledge compliance infrastructure, and institutional custody solutions like Dusk Vault, Dusk provides the complete stack for compliant on-chain finance in Europe.",
@@ -2266,11 +2307,12 @@
    "PancakeSwap (v2)",
    "PancakeSwap V1 (BSC)",
    "PancakeSwap V3 (BSC)",
-   "Uniswap V3 (Ethereum)"
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Ethereum)"
   ],
   "discord": "https://discord.gg/dusk-official",
   "explorer": "https://apps.dusk.network/explorer/",
-  "fetched": "2026-12-27T13:21:27.398023+00:00",
+  "fetched": "2026-12-28T16:36:41.789198+00:00",
   "genesis": null,
   "github": "https://github.com/dusk-network/dusk-blockchain",
   "homepage": "https://dusk.network/",
@@ -2279,13 +2321,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/DuskNetwork/",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/DuskNetwork",
   "telegram_users": null,
   "twitter": "https://x.com/DuskFoundation",
   "twitter_followers": null,
-  "watchers": 32073
+  "watchers": 32075
  },
  "egl1": {
   "categories": [
@@ -2441,13 +2483,13 @@
    "Bitvavo",
    "Coinbase Exchange",
    "Crypto.com Exchange",
+   "Gemini",
    "HTX",
    "Hibt",
    "KCEX",
-   "Kraken",
-   "KuCoin"
+   "Kraken"
   ],
-  "cex_count": 21,
+  "cex_count": 22,
   "chat": null,
   "commits_4w": null,
   "description": "The ability to lend and borrow assets efficiently is a crucial feature of any financial system. In the world of traditional finance, this process is typically facilitated by trusted and permissioned third-parties such as banks, who connect people with a surplus of money to those who need access to it in the short term. In the world of decentralised finance (DeFi), trusted and permissioned third-parties are no longer needed; banks have been replaced by trustless and permissionless lending protocols running on the blockchain (1).\nAmong the first-generation of DeFi lending protocols are Compound (2) and Aave (3). These protocols provide users with access to lending and borrowing capabilities for a handful of the most liquid ERC20 tokens. However, these protocols were not designed to handle the risks associated with lending and borrowing illiquid or volatile assets and have therefore relied on a permissioned listing system to protect their users from the risks associated with such assets.\nConsequently, there remains significant unmet demand for lending and borrowing the long tail of crypto assets. On the lending side, users want to deposit tokens to earn yield and take leveraged long positions. On the borrowing side, users want to reduce their exposure to volatility and take leveraged short positions. Here, we present Euler: a permissionless lending protocol custom-built with an array of new features to help users lend and borrow more types of tokens than ever before.",
@@ -2458,7 +2500,7 @@
   ],
   "discord": "https://discord.com/invite/CdG97VSYGk",
   "explorer": "https://etherscan.io/token/0xd9fcd98c322942075a5c3860693e9f4f03aae07b",
-  "fetched": "2026-12-27T01:38:37.754421+00:00",
+  "fetched": "2026-12-28T16:36:32.166126+00:00",
   "genesis": null,
   "github": "https://github.com/euler-xyz",
   "homepage": "https://www.euler.finance/",
@@ -2469,13 +2511,13 @@
    "berachain"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/eulerfinance_official",
   "telegram_users": null,
   "twitter": "https://x.com/eulerfinance",
   "twitter_followers": null,
-  "watchers": 7094
+  "watchers": 7095
  },
  "flock-2": {
   "categories": [
@@ -3231,6 +3273,58 @@
   "twitter_followers": null,
   "watchers": 35783
  },
+ "impossible-cloud-network-token": {
+  "categories": [
+   "Infrastructure",
+   "Storage",
+   "Ethereum Ecosystem",
+   "DePIN",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "Base Native"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "BigONE",
+   "BingX",
+   "Bitget",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "Bitvavo",
+   "Bybit",
+   "Bybit EU",
+   "Coinbase Exchange",
+   "Gate"
+  ],
+  "cex_count": 19,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Impossible Cloud Network (ICN) is a decentralized infrastructure protocol that provides enterprise-grade cloud services including storage, compute, and networking. Built as a multi-service DePIN platform, ICN enables hardware providers to contribute resources and service providers to access them using the native token ICNT. The network supports real-world enterprise use cases and is designed to offer high performance, security, and censorship resistance. ICNT is used for collateral by node operators, access to resources by service providers, and staking by the community to secure and participate in the protocol.",
+  "dex": [
+   "PancakeSwap V3 (Base)",
+   "Uniswap V3 (Base)",
+   "Uniswap V4 (Base)"
+  ],
+  "discord": "https://discord.com/invite/icn-protocol",
+  "explorer": "https://etherscan.io/token/0xe5e0b73380181273abCfD88695F52C4D0C825661",
+  "fetched": "2026-12-28T16:32:46.471498+00:00",
+  "genesis": null,
+  "github": "https://github.com/ICN-Protocol",
+  "homepage": "https://www.icn.global/",
+  "platforms": [
+   "base",
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/ICN_Protocol",
+  "telegram_users": null,
+  "twitter": "https://x.com/ICN_Protocol",
+  "twitter_followers": null,
+  "watchers": 2533
+ },
  "ishares-msci-south-korea-etf-bstocks-tokenized-stock": {
   "categories": [
    "Tokenized Assets",
@@ -3381,7 +3475,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
-  "fetched": "2026-12-27T13:15:26.687048+00:00",
+  "fetched": "2026-12-28T16:35:19.264422+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.kled.ai/",
@@ -3395,7 +3489,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/useKled",
   "twitter_followers": null,
-  "watchers": 2018
+  "watchers": 2017
  },
  "limewire-token": {
   "categories": [
@@ -3576,6 +3670,7 @@
   "cex": [
    "BVOX",
    "Binance",
+   "Binance US",
    "BitKan",
    "Bithumb",
    "Bitkub",
@@ -3584,10 +3679,9 @@
    "Bittime",
    "Bitunix",
    "Bitvavo",
-   "BtcTurk | Kripto",
-   "Bybit"
+   "BtcTurk | Kripto"
   ],
-  "cex_count": 36,
+  "cex_count": 37,
   "chat": null,
   "commits_4w": null,
   "description": "What is Magic?\n\nMAGIC is the native token of Treasure. Treasure creates AI-powered entertainment experiences using MAGIC.",
@@ -3601,7 +3695,7 @@
   ],
   "discord": null,
   "explorer": "https://arbiscan.io/token/0x539bde0d7dbd336b79148aa742883198bbf60342",
-  "fetched": "2026-12-27T13:20:17.559093+00:00",
+  "fetched": "2026-12-28T16:37:51.627873+00:00",
   "genesis": null,
   "github": "https://github.com/TreasureProject",
   "homepage": "https://treasure.lol/",
@@ -3611,13 +3705,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 38899
+  "watchers": 38897
  },
  "magma-finance": {
   "categories": [
@@ -3765,7 +3859,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x95af4af910c28e8ece4512bfe46f1f33687424ce",
-  "fetched": "2026-12-27T13:12:38.252049+00:00",
+  "fetched": "2026-12-28T16:33:59.455925+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://manyushiba.com/",
@@ -3779,7 +3873,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/RealManyu",
   "twitter_followers": null,
-  "watchers": 6854
+  "watchers": 6852
  },
  "marlin": {
   "categories": [
@@ -3813,7 +3907,7 @@
   ],
   "discord": "https://discord.gg/pdQZyyy",
   "explorer": "https://etherscan.io/token/0x57b946008913b82e4df85f501cbaed910e58d26c",
-  "fetched": "2026-12-27T13:20:20.756163+00:00",
+  "fetched": "2026-12-28T16:34:09.517415+00:00",
   "genesis": null,
   "github": "https://github.com/marlinprotocol/OpenWeaver",
   "homepage": "https://www.marlin.org/",
@@ -3828,7 +3922,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/marlinprotocol",
   "twitter_followers": null,
-  "watchers": 31911
+  "watchers": 31910
  },
  "marscoin-4": {
   "categories": [
@@ -5204,7 +5298,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Gyk8SCVBJ1rHcxhSEE6p6fh9ZcxZhS9JFRSAWZXaBGBF",
-  "fetched": "2026-12-27T01:38:31.321184+00:00",
+  "fetched": "2026-12-28T16:36:28.943332+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pumpca.de/",
@@ -5422,7 +5516,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0xff8104251e7761163fac3211ef5583fb3f8583d6",
-  "fetched": "2026-12-27T13:18:03.936314+00:00",
+  "fetched": "2026-12-28T16:35:25.677549+00:00",
   "genesis": null,
   "github": "https://github.com/Reppo-Labs",
   "homepage": "https://reppo.xyz/",
@@ -5430,13 +5524,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Reppo",
   "twitter_followers": null,
-  "watchers": 1288
+  "watchers": 1289
  },
  "reserve-rights-token": {
   "categories": [
@@ -5464,7 +5558,7 @@
    "Bithumb",
    "Bitkub"
   ],
-  "cex_count": 50,
+  "cex_count": 51,
   "chat": "https://www.youtube.com/@reserveprotocol",
   "commits_4w": null,
   "description": "What Is Reserve Rights (RSR)?\n\nReserve Rights (RSR) is an ERC-20 token that serves two main purposes for the Reserve protocol: overcollateralization of Reserve stablecoins (RTokens) through staking and governing them through proposing &amp; voting on changes to their configuration.\n\nThe Reserve Rights (RSR) token was launched in May 2019 following a successful initial exchange offering IEO on the Huobi Prime platform.\n\n\nWhat is Reserve Rights (RSR) used for?\n\nBesides being the governance token for Reserve stablecoins (RTokens), by which changes to RTokens can be proposed &amp; voted for with RSR, Reserve Rights exists as a backstop to make Reserve stablecoin (RToken) holders whole in the unlikely event of a collateral token default. In order for RSR holders to provide this overcollateralization, they can decide to stake on any one RToken, or divide their RSR tokens by staking on multiple RTokens. RSR holders can also decide not to stake their RSR at all.\n\nIn return for providing this first-loss capital, RSR stakers can expect to receive a portion of the revenue the RToken they stake on makes. As a general rule, RSR stakers can expect higher returns (APYs) the bigger the market cap of the RToken they stake on becomes.\n\nIn contrast with the \u201cstaking\u201d you see in a lot of other projects these days, RSR staking is built to last. In Reserve\u2019s model, late participants do not pay for early participants, nor is a trust in staking of other parties required.\n\nFor more detailed informati",
@@ -5478,7 +5572,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x320623b8e4ff03373931769a31fc52a4e78b5d70",
-  "fetched": "2026-12-27T13:19:13.901951+00:00",
+  "fetched": "2026-12-28T16:36:38.568373+00:00",
   "genesis": null,
   "github": "https://github.com/reserve-protocol/rsr",
   "homepage": "https://reserve.org/",
@@ -5489,13 +5583,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/reservecurrency",
   "telegram_users": null,
   "twitter": "https://x.com/reserveprotocol",
   "twitter_followers": null,
-  "watchers": 90672
+  "watchers": 90677
  },
  "resistance-dog": {
   "categories": [
@@ -5882,7 +5976,7 @@
   ],
   "discord": null,
   "explorer": "https://orbmarkets.io/token/SPCXxcqXj6e5dJDVNovHN8744zkbhM2bYudU45BimGb",
-  "fetched": "2026-12-27T13:14:14.994989+00:00",
+  "fetched": "2026-12-28T16:37:48.418386+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://backpack.exchange/stocks/SPCX",
@@ -6247,7 +6341,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-  "fetched": "2026-12-27T09:51:13.101647+00:00",
+  "fetched": "2026-12-28T16:34:03.084503+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.stonkfun.xyz/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
@@ -6261,7 +6355,7 @@
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 842
+  "watchers": 840
  },
  "surplus-intelligence": {
   "categories": [
@@ -6331,7 +6425,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/account/74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
-  "fetched": "2026-12-26T13:03:02.255387+00:00",
+  "fetched": "2026-12-28T16:37:44.999608+00:00",
   "genesis": null,
   "github": "https://github.com/kyegomez/swarms",
   "homepage": "https://swarms.world/",
@@ -6345,7 +6439,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/swarms_corp",
   "twitter_followers": null,
-  "watchers": 7501
+  "watchers": 7503
  },
  "syrup": {
   "categories": [
@@ -6418,7 +6512,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xA1313eb9f3A445606D9583bcAc3ebeB56a858279",
-  "fetched": "2026-12-27T13:15:23.411903+00:00",
+  "fetched": "2026-12-28T16:34:06.315242+00:00",
   "genesis": null,
   "github": "https://github.com/src-company/tacit",
   "homepage": "https://tacit.finance",
@@ -6432,7 +6526,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/tacitfi",
   "twitter_followers": null,
-  "watchers": 571
+  "watchers": 572
  },
  "tau-fa": {
   "categories": [
@@ -6464,6 +6558,54 @@
   "twitter": "https://x.com/MinpentaiGameFi",
   "twitter_followers": null,
   "watchers": 327
+ },
+ "test-3": {
+  "categories": [
+   "BNB Chain Ecosystem",
+   "Meme",
+   "Binance Alpha Spotlight",
+   "Four.meme Ecosystem (BNB Memes)"
+  ],
+  "cex": [
+   "BTCC",
+   "BTSE",
+   "Binance",
+   "BingX",
+   "BitKan",
+   "Bitrue",
+   "Bitunix",
+   "CoinUp.io",
+   "Coinstore",
+   "DigiFinex",
+   "Gate",
+   "GroveX"
+  ],
+  "cex_count": 19,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Say \"Hello\" to , Test Token, deployed by Binance on four.meme!\n\nThis innovative memecoin is designed to captivate the crypto community with its unique features and promising potential.\n\nTest Token is set to make waves in the crypto market.\n\nGet ready to embark on an exciting journey with Test Token, and be part of the future of decentralized finance and meme culture.\n\nDev's previous project hit 100b",
+  "dex": [
+   "PancakeSwap (v2)",
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V4 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
+  "fetched": "2026-12-28T16:32:56.238423+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://testtoken.vip/",
+  "platforms": [
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/Testonbsc",
+  "telegram_users": null,
+  "twitter": "https://x.com/TestonBSC",
+  "twitter_followers": null,
+  "watchers": 3156
  },
  "tornado-cash": {
   "categories": [
@@ -6577,12 +6719,11 @@
   "dex": [
    "Aerodrome SlipStream",
    "Aerodrome Slipstream 2",
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Base)"
+   "Uniswap V3 (Base)"
   ],
   "discord": "https://discord.com/invite/reilabs",
   "explorer": "https://basescan.org/token/0x6B2504A03ca4D43d0D73776F6aD46dAb2F2a4cFD",
-  "fetched": "2026-12-26T13:01:49.488617+00:00",
+  "fetched": "2026-12-28T16:36:35.333996+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://reilabs.org/",
@@ -6596,7 +6737,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/rei_labs",
   "twitter_followers": null,
-  "watchers": 5164
+  "watchers": 5168
  },
  "usual": {
   "categories": [
@@ -7020,7 +7161,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x9ac9468e7e3e1d194080827226b45d0b892c77fd",
-  "fetched": "2026-12-27T13:14:11.735345+00:00",
+  "fetched": "2026-12-28T16:32:53.054877+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://yeememe.com/",
