@@ -642,15 +642,15 @@
    "Coinbase Exchange",
    "Crypto.com Exchange",
    "Gate",
+   "HTX",
    "KuCoin",
    "MEXC",
    "Mudrex",
    "Near Intents",
    "Rhea Finance",
-   "Trisolaris",
-   "WhiteBIT"
+   "Trisolaris"
   ],
-  "cex_count": 12,
+  "cex_count": 13,
   "chat": null,
   "commits_4w": null,
   "description": "Aurora is an EVM built on the NEAR Protocol, delivering a turn-key solution for developers to operate their apps on an Ethereum-compatible, high-throughput, scalable and future-safe platform, with low transaction costs for their users.",
@@ -659,7 +659,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-28T12:50:16.547637+00:00",
+  "fetched": "2026-12-29T15:04:15.826304+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -669,7 +669,7 @@
    "near-protocol"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/auroraisnear",
   "telegram_users": null,
@@ -1149,7 +1149,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/Cm6fNnMk7NfzStP9CZpsQA2v3jjzbcYGAxdJySmHpump",
-  "fetched": "2026-12-28T12:47:44.551364+00:00",
+  "fetched": "2026-12-29T15:01:46.857028+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.buttcoinfoundation.org/",
@@ -1443,7 +1443,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM#metadata",
-  "fetched": "2026-12-28T12:47:47.715989+00:00",
+  "fetched": "2026-12-29T15:02:50.051530+00:00",
   "genesis": null,
   "github": "https://github.com/claudia-onchain",
   "homepage": "https://claudia.gallery/",
@@ -1457,7 +1457,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/SolClaudia_",
   "twitter_followers": null,
-  "watchers": 328
+  "watchers": 326
  },
  "clore-ai": {
   "categories": [
@@ -1491,55 +1491,50 @@
   "twitter_followers": null,
   "watchers": 23122
  },
- "concierge-io": {
+ "codatta": {
   "categories": [
-   "Tourism",
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Energi Ecosystem",
-   "YZi Labs (Prev. Binance Labs) Portfolio"
+   "Artificial Intelligence (AI)",
+   "Big Data",
+   "BNB Chain Ecosystem",
+   "OKX Ventures Portfolio",
+   "Binance Alpha Spotlight"
   ],
   "cex": [
-   "Binance",
-   "Bitget",
-   "Bithumb",
-   "Bitkub",
-   "Bitrue",
-   "Bitvavo",
-   "BloFin",
-   "Bybit",
    "Gate",
-   "HTX",
    "KCEX",
-   "Koinpark"
+   "Kraken",
+   "KuCoin",
+   "LBank",
+   "MEXC",
+   "Ourbit",
+   "Toobit",
+   "Webot"
   ],
-  "cex_count": 24,
-  "chat": "https://t.me/s/travala",
+  "cex_count": 9,
+  "chat": null,
   "commits_4w": null,
-  "description": "What is the project about? AVA plans to tokenise the concept of loyalty reward programs using blockchain technology. The AVA token functions as the key to accessing web3 loyalty programs and provides perks to end users, such as AVA payment discounts, AVA loyalty rewards, gated access benefits, and more. Launched in 2017, the AVA Foundation says their overarching mission is to create a decentralised and self-sufficient blockchain-based loyalty ecosystem with AVA at its core. What\u2019s next for your project? AVA is a web3 loyalty program token designed for projects across all industries. From discounts to loyalty rewards, AVA powers blockchain-based loyalty programs via a plug-and-play approach. What can your token be used for? Travel Bookings: AVA can be used to book more than 3 million travel products on Travala, including hotels, homes, flights, and activities in over 230 countries. Discounts &amp; Rewards: Travel bookings paid with AVA receive a discount of up to 3% on the total booking price, as well as a cashback of up to 2% in AVA. Loyalty Program: AVA unlocks further benefits via the Smart Loyalty Program, which provides users with discounts of up to 10% on travel bookings. Travel NFTs: AVA paired with Travel Tiger NFTs unlocks the Diamond membership, with exclusive benefits such as Travel Credits, Airport Lounges, VIP Concierge, and Travel Drops (unique travel experience giveaways). Open Passport: With AVA, users can access the Open Passport to collect digital NFT stamps ",
+  "description": "XnY Protocol is an on-chain layer that records contributions to datasets, makes ownership divisible, and distributes revenue as royalties to holders of ownership shares. Contributions are sealed as fingerprints bound to the contributor\u2019s identity, assembled into dataset versions, and revenue paid for those versions is distributed to whoever holds the ownership fractions. The protocol turns data contributions into royalties by creating a transparent, verifiable record of who contributed what, enabling contributors to retain rights and receive ongoing compensation as the data is used to train and test AI systems.",
   "dex": [
-   "Raydium",
-   "Uniswap V3 (Ethereum)"
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V3 (BSC)"
   ],
   "discord": null,
-  "explorer": "https://etherscan.io/token/0xa6c0c097741d55ecd9a3a7def3a8253fd022ceb9",
-  "fetched": "2026-12-26T13:01:52.638925+00:00",
+  "explorer": "https://bscscan.com/token/0xE3225e11Cab122F1a126A28997788E5230838ab9",
+  "fetched": "2026-12-29T15:05:28.499805+00:00",
   "genesis": null,
-  "github": "https://github.com/AVA-Foundation",
-  "homepage": "https://www.travala.com",
+  "github": "https://github.com/humanbased-ai",
+  "homepage": "https://xny.ai",
   "platforms": [
-   "energi",
-   "ethereum",
-   "solana"
+   "binance-smart-chain"
   ],
-  "reddit": "https://www.reddit.com/r/Travala",
-  "sentiment_up": 0.0,
+  "reddit": null,
+  "sentiment_up": null,
   "stars": null,
-  "telegram": "https://t.me/avafoundation",
+  "telegram": "https://t.me/codatta_io",
   "telegram_users": null,
-  "twitter": "https://x.com/AVAFoundation",
+  "twitter": "https://x.com/xnyai_hq",
   "twitter_followers": null,
-  "watchers": 27681
+  "watchers": 1965
  },
  "convex-finance": {
   "categories": [
@@ -1566,7 +1561,7 @@
    "Bitrue",
    "Bittime"
   ],
-  "cex_count": 37,
+  "cex_count": 39,
   "chat": null,
   "commits_4w": null,
   "description": "Convex is a protocol that simplifies Curve boosting experience in order to maximize yields. Convex allows Curve liquidity providers to earn trading fees and claim boosted CRV without locking CRV themselves. Liquidity providers can receive boosted CRV and liquidity mining rewards with minimal effort.\nIf you would like to stake CRV, Convex lets users receive trading fees as well as a share of boosted CRV received by liquidity providers. This allows for a better balance between liquidity providers and CRV stakers as well as better capital efficiency.\n\nCurve liquidity providers can deposit their LP tokens into Convex to maximize their CRV earnings with a more efficient boost.\n\nCurve DAO token stakers will be able to earn additional boosted CRV and CVX tokens through the protocol.\n\n",
@@ -1576,7 +1571,7 @@
   ],
   "discord": "https://discord.com/invite/WHwgFwRG6h",
   "explorer": "https://etherscan.io/token/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
-  "fetched": "2026-12-28T04:30:16.879232+00:00",
+  "fetched": "2026-12-29T15:02:59.534843+00:00",
   "genesis": null,
   "github": "https://github.com/convex-eth/platform",
   "homepage": "https://www.convexfinance.com/",
@@ -1584,13 +1579,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/convexEthChat",
   "telegram_users": null,
   "twitter": "https://x.com/convexfinance",
   "twitter_followers": null,
-  "watchers": 32799
+  "watchers": 32797
  },
  "cookie": {
   "categories": [
@@ -2749,12 +2744,11 @@
   "commits_4w": null,
   "description": "Crypto's \"Everything App\" that makes DeFi as easy as using an iPhone, combining instant cross-chain swaps, yield farming, and perps trading with zero gas fees, zero bridging and full self-custody.\n\nDecentralized finance has massive potential, but several challenges have consistently held it back from broader adoption:\n-Complex User Experience: The steep learning curve, confusing interfaces, and technical barriers make DeFi intimidating for newcomers.\n-Fragmented Ecosystem: Managing assets across multiple blockchains can feel disjointed and labor-intensive, with users needing to navigate different platforms and tools.\n-Risk of User Errors: DeFi can be unforgiving\u2014losing a seed phrase or making a small mistake can lead to significant financial losses.\n-Issues with Centralized Exchanges: Centralized exchanges compromise control and security by holding custody of users' assets, which goes against the core principles of decentralization.\n\nDefi App directly addresses these issues to make DeFi simple, safe, and accessible:\n-Unified Platform: Defi App provides native account abstraction, allowing you to connect your wallets and manage all your assets without dealing with technical intricacies. There\u2019s no need to navigate multiple tools or migrate assets across chains\u2014everything you need is in one place.\n-Cross-Chain Capabilities: Our platform supports seamless engagement across different blockchain networks. Swap tokens, leverage assets, or yield farm\u2014Defi App breaks down chain bound",
   "dex": [
-   "Meteora",
-   "Uniswap V4 (BSC)"
+   "Meteora"
   ],
   "discord": "https://discord.com/invite/defiapp",
   "explorer": "https://basescan.org/token/0x4bfaa776991e85e5f8b1255461cbbd216cfc714f",
-  "fetched": "2026-12-28T12:46:38.137201+00:00",
+  "fetched": "2026-12-29T15:01:43.653573+00:00",
   "genesis": null,
   "github": "https://github.com/defi-app",
   "homepage": "https://defi.app",
@@ -2764,13 +2758,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 54.55,
+  "sentiment_up": 50.0,
   "stars": null,
   "telegram": "https://t.me/OfficialDefiApp",
   "telegram_users": null,
   "twitter": "https://x.com/defiapp",
   "twitter_followers": null,
-  "watchers": 4015
+  "watchers": 4133
  },
  "hot-cherry": {
   "categories": [
@@ -2862,6 +2856,37 @@
   "twitter": "https://x.com/iEx_ec",
   "twitter_followers": null,
   "watchers": 35783
+ },
+ "illuminaticoin": {
+  "categories": [
+   "Meme",
+   "Ethereum Ecosystem"
+  ],
+  "cex": [],
+  "cex_count": 0,
+  "chat": null,
+  "commits_4w": null,
+  "description": "NATI is a memecoin launched on Ethereum. The cryptocurrency was created as a tribute to the Illuminati conspiracy theory meme.",
+  "dex": [
+   "Uniswap V2 (Ethereum)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x0b9ae6b1d4f0eeed904d1cef68b9bd47499f3fff",
+  "fetched": "2026-12-29T15:02:53.214705+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://illuminaticoin.io",
+  "platforms": [
+   "ethereum"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/naticoinchannel",
+  "telegram_users": null,
+  "twitter": null,
+  "twitter_followers": null,
+  "watchers": 754
  },
  "imo": {
   "categories": [
@@ -2995,58 +3020,6 @@
   "twitter": null,
   "twitter_followers": null,
   "watchers": 31
- },
- "kava": {
-  "categories": [
-   "Smart Contract Platform",
-   "BNB Chain Ecosystem",
-   "Layer 1 (L1)",
-   "Binance Launchpad",
-   "DWF Labs Portfolio",
-   "Osmosis Ecosystem",
-   "YZi Labs (Prev. Binance Labs) Portfolio",
-   "Made in USA"
-  ],
-  "cex": [
-   "Binance",
-   "Binance US",
-   "BingX",
-   "Bit2Me",
-   "Bitget",
-   "Bithumb",
-   "Bitkub",
-   "Bitrue",
-   "BtcTurk | Kripto",
-   "Bybit",
-   "CEX.IO",
-   "CoinUp.io"
-  ],
-  "cex_count": 29,
-  "chat": "http://bit.ly/33NRUzZ",
-  "commits_4w": null,
-  "description": "Kava is a cross-chain DeFi Hub for decentralized financial services and applications. The Kava DeFi Hub operates like a decentralized bank for digital assets connecting users with products like stablecoins, loans, and interest-bearing accounts so that they can do more and earn more with their digital assets.\n",
-  "dex": [
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V4 (BSC)"
-  ],
-  "discord": null,
-  "explorer": "https://www.mintscan.io/kava",
-  "fetched": "2026-12-26T13:00:36.588180+00:00",
-  "genesis": null,
-  "github": "https://github.com/Kava-Labs/kava",
-  "homepage": "https://www.kava.io/",
-  "platforms": [
-   "binance-smart-chain",
-   "osmosis"
-  ],
-  "reddit": "https://www.reddit.com/r/kava_platform/",
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/kavalabs",
-  "telegram_users": null,
-  "twitter": "https://x.com/KAVA_CHAIN",
-  "twitter_followers": null,
-  "watchers": 62006
  },
  "kishu-inu": {
   "categories": [
@@ -3545,7 +3518,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xfe189e97832da1573e4e4ff034f4ffc3a15c7777#transactions",
-  "fetched": "2026-12-27T18:59:29.190410+00:00",
+  "fetched": "2026-12-29T15:02:56.364574+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.marscoinbnb.com/",
@@ -3559,7 +3532,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/MarsCoin7777",
   "twitter_followers": null,
-  "watchers": 2427
+  "watchers": 2430
  },
  "mask-network": {
   "categories": [
@@ -3902,68 +3875,6 @@
   "twitter": "https://x.com/miranetwork",
   "twitter_followers": null,
   "watchers": 2410
- },
- "movement": {
-  "categories": [
-   "Infrastructure",
-   "Smart Contract Platform",
-   "Layer 1 (L1)",
-   "Ethereum Ecosystem",
-   "Zero Knowledge (ZK)",
-   "Base Ecosystem",
-   "Modular Blockchain",
-   "YZi Labs (Prev. Binance Labs) Portfolio",
-   "Hyperliquid Ecosystem",
-   "OKX Ventures Portfolio",
-   "Binance HODLer Airdrops",
-   "World Liberty Financial Portfolio",
-   "Made in USA",
-   "HyperEVM Ecosystem",
-   "Movement Ecosystem",
-   "Base Native"
-  ],
-  "cex": [
-   "Azbit",
-   "BTCC",
-   "Biconomy.com",
-   "Binance",
-   "BingX",
-   "BitKan",
-   "Bitbaby",
-   "Bitget",
-   "Bithumb",
-   "Bitlo",
-   "Bitrue",
-   "Bittime"
-  ],
-  "cex_count": 46,
-  "chat": "https://www.movementnetwork.xyz/blog",
-  "commits_4w": null,
-  "description": "Movement Network is a secure and scalable blockchain designed to make Move programming accessible to developers everywhere. With high-performance execution and security, Movement delivers the infrastructure for the next generation of decentralized applications and unleashes opportunity and financial empowerment for anyone, anywhere.\n\n$MOVE is the native token of Movement Network, for transaction fees and staking to secure the network. The Movement M1 (Layer 1) Network is powered by the Move programming language, unleashing opportunity, accessibility, and financial empowerment for anyone, anywhere.",
-  "dex": [
-   "Uniswap V3 (Ethereum)",
-   "Uniswap V4 (Ethereum)"
-  ],
-  "discord": "https://discord.gg/moveindustries",
-  "explorer": "https://etherscan.io/token/0x3073f7aAA4DB83f95e9FFf17424F71D4751a3073",
-  "fetched": "2026-12-26T12:59:19.099510+00:00",
-  "genesis": null,
-  "github": "https://github.com/movementlabsxyz/",
-  "homepage": "https://www.movementnetwork.xyz/",
-  "platforms": [
-   "base",
-   "ethereum",
-   "hyperevm",
-   "hyperliquid"
-  ],
-  "reddit": null,
-  "sentiment_up": 50.0,
-  "stars": null,
-  "telegram": "https://t.me/MoveindustriesAnn",
-  "telegram_users": null,
-  "twitter": "https://x.com/movementfdn",
-  "twitter_followers": null,
-  "watchers": 24004
  },
  "myshell": {
   "categories": [
@@ -4492,7 +4403,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-28T12:49:00.432296+00:00",
+  "fetched": "2026-12-29T15:04:09.352160+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -4503,13 +4414,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.comhttps://www.reddit.com/r/OVR_AR_Platform/",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/OVRtheReality",
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114961
+  "watchers": 114959
  },
  "paal-ai": {
   "categories": [
@@ -4712,7 +4623,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-12-28T12:49:03.631467+00:00",
+  "fetched": "2026-12-29T15:03:02.864672+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -4726,7 +4637,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16900
+  "watchers": 16901
  },
  "power-ledger": {
   "categories": [
@@ -4972,7 +4883,7 @@
   ],
   "discord": "https://discord.com/invite/pEHCdjEJQc",
   "explorer": "https://etherscan.io/token/0xaaa9214f675316182eaa21c85f0ca99160cc3aaa",
-  "fetched": "2026-12-28T02:22:13.506293+00:00",
+  "fetched": "2026-12-29T15:04:18.970798+00:00",
   "genesis": null,
   "github": "https://github.com/qanplatform/qanx-token",
   "homepage": "https://www.qanplatform.com/",
@@ -4981,13 +4892,13 @@
    "ethereum"
   ],
   "reddit": "https://www.reddit.com/r/QANplatform/",
-  "sentiment_up": 100.0,
+  "sentiment_up": 87.5,
   "stars": null,
   "telegram": "https://t.me/QANplatform",
   "telegram_users": null,
   "twitter": "https://x.com/QANplatform",
   "twitter_followers": null,
-  "watchers": 21310
+  "watchers": 21312
  },
  "railgun": {
   "categories": [
@@ -5310,7 +5221,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-28T12:48:57.262405+00:00",
+  "fetched": "2026-12-29T15:03:06.055108+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5320,7 +5231,7 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -5789,14 +5700,13 @@
   "description": "",
   "dex": [
    "Meteora",
-   "Meteora DLMM Pro",
    "Orca",
    "Raydium",
    "Raydium (CLMM)"
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
-  "fetched": "2026-12-27T19:00:45.722820+00:00",
+  "fetched": "2026-12-29T15:05:22.147504+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.stonkfun.xyz/",
@@ -5810,7 +5720,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/LaunchOnSF",
   "twitter_followers": null,
-  "watchers": 7327
+  "watchers": 7333
  },
  "strategy-inc-robinhood-tokenized-stock": {
   "categories": [
@@ -6392,7 +6302,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-28T12:49:10.039897+00:00",
+  "fetched": "2026-12-29T15:04:12.586266+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -6402,13 +6312,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 23500
+  "watchers": 23503
  },
  "utya": {
   "categories": [
@@ -6444,6 +6354,63 @@
   "twitter": "https://x.com/TonUtyacoin",
   "twitter_followers": null,
   "watchers": 2019
+ },
+ "velvet": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Decentralized Finance (DeFi)",
+   "BNB Chain Ecosystem",
+   "Base Ecosystem",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "AI Applications",
+   "DeFAI",
+   "Binance Wallet IDO",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Biconomy.com",
+   "BingX",
+   "Bitget",
+   "Bittime",
+   "Bitunix",
+   "DigiFinex",
+   "Gate",
+   "Hibt",
+   "KCEX",
+   "Koinpark",
+   "Kraken"
+  ],
+  "cex_count": 20,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Velvet Capital is a social trading terminal for non-custodial crypto trading \u2014 spot, perpetual futures (perps) and yield strategies on Robinhood Chain, Solana, Base, BNB Chain, Ethereum, Hyperliquid, Ink, Monad, Sonic and other chains. Its social layer includes a wallet tracker for following top traders and smart-money flows, alongside AI trading agent for token research and onchain analysis. Trades route through aggregated DEX liquidity with MEV protection and advanced order types (limit orders, TP/SL), executing from users' own wallets. ",
+  "dex": [
+   "Aerodrome (Base)",
+   "Aerodrome SlipStream",
+   "PancakeSwap V3 (BSC)",
+   "PancakeSwap V3 (Base)",
+   "Uniswap V3 (BSC)",
+   "Uniswap V4 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0x8b194370825E37b33373e74A41009161808C1488",
+  "fetched": "2026-12-29T15:01:40.483011+00:00",
+  "genesis": null,
+  "github": "https://github.com/Velvet-Capital",
+  "homepage": "https://www.velvet.capital/",
+  "platforms": [
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/velvetcapital",
+  "telegram_users": null,
+  "twitter": "https://x.com/velvet_capital",
+  "twitter_followers": null,
+  "watchers": 4888
  },
  "venus": {
   "categories": [
@@ -6505,58 +6472,6 @@
   "twitter": "https://x.com/VenusProtocol",
   "twitter_followers": null,
   "watchers": 30116
- },
- "wayfinder": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "Ethereum Ecosystem",
-   "Base Ecosystem",
-   "AI Agents",
-   "Binance Alpha Spotlight",
-   "DeFAI",
-   "Base Native"
-  ],
-  "cex": [
-   "BTSE",
-   "BVOX",
-   "Biconomy.com",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bithumb",
-   "Bitkub",
-   "Bitrue",
-   "Bittime",
-   "Bitvavo",
-   "BloFin"
-  ],
-  "cex_count": 25,
-  "chat": null,
-  "commits_4w": null,
-  "description": "Wayfinder is a non-custodial AI agent for crypto trading. From one chat or trading UI, users trade spot on 13 EVM chains plus Solana, Hyperliquid perps and Polymarket, with limit, stop and TP/SL orders across all. The agent researches markets, scores market-moving posts on X (Signals), screens new tokens (Trenches), runs scheduled jobs and strategies, and is accessible by SMS.",
-  "dex": [
-   "Aerodrome SlipStream",
-   "Uniswap V3 (Base)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": "https://discord.com/invite/aiwayfinder",
-  "explorer": "https://etherscan.io/token/0x28d38dF637dB75533bD3F71426F3410a82041544",
-  "fetched": "2026-12-26T13:00:33.411598+00:00",
-  "genesis": null,
-  "github": "https://github.com/WayfinderFoundation",
-  "homepage": "https://www.wayfinder.ai/",
-  "platforms": [
-   "base",
-   "ethereum"
-  ],
-  "reddit": null,
-  "sentiment_up": 0.0,
-  "stars": null,
-  "telegram": null,
-  "telegram_users": null,
-  "twitter": "https://x.com/AIWayfinder",
-  "twitter_followers": null,
-  "watchers": 3980
  },
  "woo-network": {
   "categories": [
@@ -6775,7 +6690,7 @@
   ],
   "discord": "https://discord.gg/officialxyo",
   "explorer": "https://etherscan.io/token/0x55296f69f40ea6d20e478533c15a6b08b654e758",
-  "fetched": "2026-12-28T12:47:54.065906+00:00",
+  "fetched": "2026-12-29T15:05:25.352946+00:00",
   "genesis": null,
   "github": "https://github.com/XYOracleNetwork/api-archivist-nodejs",
   "homepage": "https://xyo.network/",
@@ -6789,7 +6704,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/officialxyo",
   "twitter_followers": null,
-  "watchers": 38902
+  "watchers": 38906
  },
  "yee-token": {
   "categories": [
