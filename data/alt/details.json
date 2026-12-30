@@ -642,15 +642,15 @@
    "Coinbase Exchange",
    "Crypto.com Exchange",
    "Gate",
-   "HTX",
    "KuCoin",
    "MEXC",
    "Mudrex",
    "Near Intents",
    "Rhea Finance",
-   "Trisolaris"
+   "Trisolaris",
+   "WhiteBIT"
   ],
-  "cex_count": 13,
+  "cex_count": 12,
   "chat": null,
   "commits_4w": null,
   "description": "Aurora is an EVM built on the NEAR Protocol, delivering a turn-key solution for developers to operate their apps on an Ethereum-compatible, high-throughput, scalable and future-safe platform, with low transaction costs for their users.",
@@ -659,7 +659,7 @@
   ],
   "discord": "https://discord.gg/dEFJBz8HQV",
   "explorer": "https://etherscan.io/token/0xaaaaaa20d9e0e2461697782ef11675f668207961",
-  "fetched": "2026-12-29T15:04:15.826304+00:00",
+  "fetched": "2026-12-30T16:19:27.343037+00:00",
   "genesis": null,
   "github": "https://github.com/aurora-is-near/aurora-engine",
   "homepage": "https://aurora.dev/",
@@ -669,13 +669,13 @@
    "near-protocol"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/auroraisnear",
   "telegram_users": null,
   "twitter": "https://x.com/auroraisnear",
   "twitter_followers": null,
-  "watchers": 23719
+  "watchers": 23717
  },
  "autonomi": {
   "categories": [
@@ -1031,7 +1031,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xcb1592591996765Ec0eFc1f92599A19767ee5ffA",
-  "fetched": "2026-12-29T12:27:56.772032+00:00",
+  "fetched": "2026-12-30T16:22:07.688939+00:00",
   "genesis": null,
   "github": "https://github.com/bio-xyz",
   "homepage": "https://www.bio.xyz/",
@@ -1048,7 +1048,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/bioprotocol",
   "twitter_followers": null,
-  "watchers": 17154
+  "watchers": 17162
  },
  "bobo-coin-2": {
   "categories": [
@@ -1503,7 +1503,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM#metadata",
-  "fetched": "2026-12-29T15:02:50.051530+00:00",
+  "fetched": "2026-12-30T16:16:06.840590+00:00",
   "genesis": null,
   "github": "https://github.com/claudia-onchain",
   "homepage": "https://claudia.gallery/",
@@ -1517,7 +1517,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/SolClaudia_",
   "twitter_followers": null,
-  "watchers": 326
+  "watchers": 327
  },
  "clore-ai": {
   "categories": [
@@ -1621,7 +1621,7 @@
    "Bitrue",
    "Bittime"
   ],
-  "cex_count": 39,
+  "cex_count": 37,
   "chat": null,
   "commits_4w": null,
   "description": "Convex is a protocol that simplifies Curve boosting experience in order to maximize yields. Convex allows Curve liquidity providers to earn trading fees and claim boosted CRV without locking CRV themselves. Liquidity providers can receive boosted CRV and liquidity mining rewards with minimal effort.\nIf you would like to stake CRV, Convex lets users receive trading fees as well as a share of boosted CRV received by liquidity providers. This allows for a better balance between liquidity providers and CRV stakers as well as better capital efficiency.\n\nCurve liquidity providers can deposit their LP tokens into Convex to maximize their CRV earnings with a more efficient boost.\n\nCurve DAO token stakers will be able to earn additional boosted CRV and CVX tokens through the protocol.\n\n",
@@ -1631,7 +1631,7 @@
   ],
   "discord": "https://discord.com/invite/WHwgFwRG6h",
   "explorer": "https://etherscan.io/token/0x4e3fbd56cd56c3e72c1403e103b45db9da5b9d2b",
-  "fetched": "2026-12-29T15:02:59.534843+00:00",
+  "fetched": "2026-12-30T16:14:37.063625+00:00",
   "genesis": null,
   "github": "https://github.com/convex-eth/platform",
   "homepage": "https://www.convexfinance.com/",
@@ -1639,13 +1639,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/convexEthChat",
   "telegram_users": null,
   "twitter": "https://x.com/convexfinance",
   "twitter_followers": null,
-  "watchers": 32797
+  "watchers": 32800
  },
  "cookie": {
   "categories": [
@@ -3027,6 +3027,58 @@
   "twitter_followers": null,
   "watchers": 31
  },
+ "kgen": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Decentralized Identifier (DID)",
+   "Aptos Ecosystem",
+   "Base Ecosystem",
+   "Binance Alpha Spotlight",
+   "Robotics"
+  ],
+  "cex": [
+   "Bitget",
+   "Bithumb",
+   "Gate",
+   "Hyperion",
+   "Kraken",
+   "KuCoin",
+   "LBank",
+   "MEXC",
+   "Ourbit",
+   "Toobit",
+   "XT.COM"
+  ],
+  "cex_count": 11,
+  "chat": "https://www.youtube.com/@KGEN_IO",
+  "commits_4w": null,
+  "description": "About KGeN\n\nKGeN is building the largest verified human data layer for Physical AI and Robotics. Its data is source-first: 80M+ verified contributors across 60+ countries capture multimodal data (sight, sound, motion and touch) firsthand, in the diverse, real environments robots have to work in. It isn't scraped, synthetic or resold. $KGEN links its growing revenue to automatic, verifiable on-chain supply reduction.\n\nBacked by Accel, Prosus Ventures, Jump Capital, Aptos Foundation, and Polygon.",
+  "dex": [
+   "Aerodrome (Base)",
+   "Pancakeswap Infinity CLMM (BSC)",
+   "Uniswap V3 (BSC)"
+  ],
+  "discord": null,
+  "explorer": "https://bscscan.com/token/0xF3d5b4c34Ed623478cc5141861776E6cf7AE3A1E",
+  "fetched": "2026-12-30T16:20:37.260277+00:00",
+  "genesis": null,
+  "github": "https://github.com/kgen-protocol",
+  "homepage": "https://kgen.io/",
+  "platforms": [
+   "aptos",
+   "base",
+   "binance-smart-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": 66.67,
+  "stars": null,
+  "telegram": "https://t.me/KGeN_Ann",
+  "telegram_users": null,
+  "twitter": "https://x.com/KGeN_IO",
+  "twitter_followers": null,
+  "watchers": 2648
+ },
  "kishu-inu": {
   "categories": [
    "Meme",
@@ -3098,6 +3150,42 @@
   "twitter": "https://x.com/useKled",
   "twitter_followers": null,
   "watchers": 2017
+ },
+ "knots": {
+  "categories": [
+   "Solana Ecosystem",
+   "Meme",
+   "Solana Meme",
+   "StonkFun Ecosystem"
+  ],
+  "cex": [
+   "Poloniex"
+  ],
+  "cex_count": 1,
+  "chat": null,
+  "commits_4w": null,
+  "description": "STONK backwards is KNOTS\n\nThey are in a constant symbiosis and feed on each other\n\nHolding $KNOTS earns you $STONK rewards from a 3% transfer tax\n\nEvery time $KNOTS moves, part of the transaction fee goes back to $KNOTS holders in $STONK.\n\nInstead of another Memecoin that needs a 14 page explanation for why it exists, the two memes are directly connected through the token mechanics.\n\nSometimes the best ideas are the ones you understand immediately.",
+  "dex": [
+   "Meteora",
+   "Raydium"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/8RVBk8vxLiUHueLUW1f4izFVqN3nWippLhkohKg6EGkS",
+  "fetched": "2026-12-30T16:15:43.548650+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.knotsstonk.com/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/knotsstonk",
+  "telegram_users": null,
+  "twitter": "https://x.com/KnotsOnStonk",
+  "twitter_followers": null,
+  "watchers": 471
  },
  "liquity": {
   "categories": [
@@ -3512,7 +3600,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0xfe189e97832da1573e4e4ff034f4ffc3a15c7777#transactions",
-  "fetched": "2026-12-29T15:02:56.364574+00:00",
+  "fetched": "2026-12-30T16:16:10.144724+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.marscoinbnb.com/",
@@ -3520,7 +3608,7 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
@@ -4433,7 +4521,7 @@
   ],
   "discord": "https://discord.com/invite/PBcECmFQYZ",
   "explorer": "https://etherscan.io/token/0x21bfbda47a0b4b5b1248c767ee49f7caa9b23697",
-  "fetched": "2026-12-29T15:04:09.352160+00:00",
+  "fetched": "2026-12-30T16:18:20.577855+00:00",
   "genesis": null,
   "github": "https://github.com/OVR-Platform/unity-sdk",
   "homepage": "https://www.overthereality.ai/",
@@ -4450,7 +4538,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
-  "watchers": 114959
+  "watchers": 114960
  },
  "paal-ai": {
   "categories": [
@@ -4653,7 +4741,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x2e44f3f609ff5aa4819b323fd74690f07c3607c4",
-  "fetched": "2026-12-29T15:03:02.864672+00:00",
+  "fetched": "2026-12-30T16:17:17.094951+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://pinlink.ai/",
@@ -4661,13 +4749,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/pinlinkai",
   "twitter_followers": null,
-  "watchers": 16901
+  "watchers": 16900
  },
  "power-ledger": {
   "categories": [
@@ -4956,7 +5044,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xe76c6c83af64e4c60245d8c7de953df673a7a33d",
-  "fetched": "2026-12-29T04:18:51.972471+00:00",
+  "fetched": "2026-12-30T16:15:40.340138+00:00",
   "genesis": null,
   "github": "https://github.com/Railgun-Privacy/",
   "homepage": "https://railgun.org",
@@ -4964,13 +5052,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 60.0,
+  "sentiment_up": 66.67,
   "stars": null,
   "telegram": "https://t.me/railgunproject",
   "telegram_users": null,
   "twitter": "https://x.com/railgun_project",
   "twitter_followers": null,
-  "watchers": 19654
+  "watchers": 19657
  },
  "redstone-oracles": {
   "categories": [
@@ -5251,7 +5339,7 @@
   ],
   "discord": "https://discordapp.com/invite/tCRG54c",
   "explorer": "https://etherscan.io/token/0xd33526068d116ce69f19a9ee46f0bd304f21a51f",
-  "fetched": "2026-12-29T15:03:06.055108+00:00",
+  "fetched": "2026-12-30T16:17:13.851887+00:00",
   "genesis": null,
   "github": "https://github.com/rocket-pool/rocketpool",
   "homepage": "https://www.rocketpool.net",
@@ -5261,13 +5349,13 @@
    "polygon-pos"
   ],
   "reddit": "https://www.reddit.com/r/rocketpool",
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/Rocket_Pool",
   "twitter_followers": null,
-  "watchers": 25853
+  "watchers": 25852
  },
  "safepal": {
   "categories": [
@@ -6267,7 +6355,7 @@
   ],
   "discord": "https://discord.com/invite/reilabs",
   "explorer": "https://basescan.org/token/0x6B2504A03ca4D43d0D73776F6aD46dAb2F2a4cFD",
-  "fetched": "2026-12-28T16:36:35.333996+00:00",
+  "fetched": "2026-12-30T16:21:00.678186+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://reilabs.org/",
@@ -6281,7 +6369,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/rei_labs",
   "twitter_followers": null,
-  "watchers": 5168
+  "watchers": 5169
  },
  "usual": {
   "categories": [
@@ -6320,7 +6408,7 @@
   ],
   "discord": "https://discord.usual.money/",
   "explorer": "https://etherscan.io/token/0xc4441c2be5d8fa8126822b9929ca0b81ea0de38e",
-  "fetched": "2026-12-29T15:04:12.586266+00:00",
+  "fetched": "2026-12-30T16:19:30.562860+00:00",
   "genesis": null,
   "github": "https://github.com/usual-dao",
   "homepage": "https://usual.money/",
@@ -6330,13 +6418,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": null,
   "twitter_followers": null,
-  "watchers": 23503
+  "watchers": 23502
  },
  "utya": {
   "categories": [
@@ -6650,7 +6738,7 @@
   ],
   "discord": "https://discord.com/invite/Qg54MMMmjG",
   "explorer": "https://basescan.org/token/0x3e31966d4f81C72D2a55310A6365A56A4393E98D",
-  "fetched": "2026-12-29T12:30:29.312334+00:00",
+  "fetched": "2026-12-30T16:20:34.037033+00:00",
   "genesis": null,
   "github": "https://github.com/worldmobilegroup",
   "homepage": "https://www.worldmobilechain.com",
@@ -6661,13 +6749,13 @@
    "cardano"
   ],
   "reddit": "https://www.reddit.com/r/WorldMobileToken/",
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/WorldMobileTeam",
   "telegram_users": null,
   "twitter": "https://x.com/wmchain",
   "twitter_followers": null,
-  "watchers": 18129
+  "watchers": 18132
  },
  "xsgd": {
   "categories": [
@@ -6704,7 +6792,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x70e8de73ce538da2beed35d14187f6959a8eca96",
-  "fetched": "2026-12-29T00:54:01.390478+00:00",
+  "fetched": "2026-12-30T16:21:03.999835+00:00",
   "genesis": null,
   "github": "https://github.com/Xfers/StraitsX-tokens/tree/master/Ethereum",
   "homepage": "https://www.straitsx.com/sg/xsgd",
@@ -6760,7 +6848,7 @@
   ],
   "discord": "https://discord.gg/officialxyo",
   "explorer": "https://etherscan.io/token/0x55296f69f40ea6d20e478533c15a6b08b654e758",
-  "fetched": "2026-12-29T15:05:25.352946+00:00",
+  "fetched": "2026-12-30T16:18:23.864238+00:00",
   "genesis": null,
   "github": "https://github.com/XYOracleNetwork/api-archivist-nodejs",
   "homepage": "https://xyo.network/",
@@ -6774,7 +6862,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/officialxyo",
   "twitter_followers": null,
-  "watchers": 38906
+  "watchers": 38907
  },
  "yee-token": {
   "categories": [
