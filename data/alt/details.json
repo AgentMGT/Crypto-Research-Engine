@@ -1,81 +1,4 @@
 {
- "1inch": {
-  "categories": [
-   "Decentralized Exchange (DEX)",
-   "Exchange-based Tokens",
-   "Decentralized Finance (DeFi)",
-   "Automated Market Maker (AMM)",
-   "BNB Chain Ecosystem",
-   "Avalanche Ecosystem",
-   "Arbitrum Ecosystem",
-   "Ethereum Ecosystem",
-   "Optimism Ecosystem",
-   "ZkSync Ecosystem",
-   "Linea Ecosystem",
-   "Base Ecosystem",
-   "FTX Holdings",
-   "Alameda Research Portfolio",
-   "DragonFly Capital Portfolio",
-   "Pantera Capital Portfolio",
-   "YZi Labs (Prev. Binance Labs) Portfolio",
-   "GMCI DeFi Index",
-   "Galaxy Digital Portfolio",
-   "Blockchain Capital Portfolio",
-   "Dex Aggregator",
-   "GMCI Index",
-   "Unichain Ecosystem",
-   "Coinbase 50 Index",
-   "Governance",
-   "Base Native",
-   "Robinhood Ecosystem"
-  ],
-  "cex": [
-   "Azbit",
-   "BTCC",
-   "BTSE",
-   "BYDFi",
-   "Biconomy.com",
-   "Bilaxy",
-   "Binance",
-   "BingX",
-   "Bit2Me",
-   "BitDelta",
-   "Bitazza",
-   "Bitbaby"
-  ],
-  "cex_count": 62,
-  "chat": "https://www.youtube.com/@1inch_swap",
-  "commits_4w": null,
-  "description": "1INCH is the governance token of the 1inch DAO, the community body that governs the open-source 1inch Network protocols: the Aggregation Protocol, the Limit Order Protocol, and the Fusion and Fusion+ intent-based swap protocols. Together they route token swaps across decentralized exchanges and private market makers on Ethereum, other EVM networks and Solana to find the best available rate. The protocols are non-custodial: users keep control of their assets, and swaps run through smart contracts.",
-  "dex": [
-   "PancakeSwap (v2)",
-   "PancakeSwap V3 (BSC)",
-   "Uniswap V2 (Ethereum)",
-   "Uniswap V3 (BSC)",
-   "Uniswap V3 (Base)",
-   "Uniswap V3 (Ethereum)"
-  ],
-  "discord": "https://discord.com/invite/1inch",
-  "explorer": "https://etherscan.io/token/0x111111111117dc0aa78b770fa6a738034120c302",
-  "fetched": "2026-12-30T09:01:24.513541+00:00",
-  "genesis": null,
-  "github": "https://github.com/1inch",
-  "homepage": "https://1inch.com/",
-  "platforms": [
-   "arbitrum-one",
-   "avalanche",
-   "base",
-   "binance-smart-chain"
-  ],
-  "reddit": "https://www.reddit.com/r/1inch/",
-  "sentiment_up": null,
-  "stars": null,
-  "telegram": "https://t.me/OneInchNetwork",
-  "telegram_users": null,
-  "twitter": "https://x.com/1inch",
-  "twitter_followers": null,
-  "watchers": 118422
- },
  "8-bit-coin": {
   "categories": [
    "Solana Ecosystem",
@@ -168,6 +91,61 @@
   "twitter_followers": null,
   "watchers": 4579
  },
+ "adex": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "BNB Chain Ecosystem",
+   "Ethereum Ecosystem",
+   "AI Agents",
+   "AI Applications",
+   "DeFAI",
+   "x402 Ecosystem",
+   "Robinhood Ecosystem"
+  ],
+  "cex": [
+   "Biconomy.com",
+   "Binance",
+   "Binance US",
+   "Bitrue",
+   "Bittime",
+   "Gate",
+   "Kraken",
+   "KuCoin",
+   "MEXC",
+   "Mudrex",
+   "TokoCrypto",
+   "Toobit"
+  ],
+  "cex_count": 14,
+  "chat": null,
+  "commits_4w": null,
+  "description": "heyAura is a personal AI agent, helping users optimize their portfolio by generating yield, identifying opportunities, and automatically claiming airdrops. It gathers real-time data by analyzing onchain activity, assessing risk tolerance, and considering current market conditions and trends to deliver the most suitable suggestions. heyAura can even execute strategies on smart accounts by taking into account the user risk tolerance level.",
+  "dex": [
+   "PancakeSwap (v2)",
+   "Uniswap V2 (Ethereum)",
+   "Uniswap V4 (Ethereum)",
+   "Uniswap V4 (Robinhood)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0xade00c28244d5ce17d72e40330b1c318cd12b7c3",
+  "fetched": "2027-01-02T10:40:38.178449+00:00",
+  "genesis": "2017-07-01",
+  "github": "https://github.com/heyauradev",
+  "homepage": "https://www.heyaura.com/",
+  "platforms": [
+   "binance-smart-chain",
+   "ethereum",
+   "robinhood"
+  ],
+  "reddit": "https://www.reddit.com/r/AdEx",
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": "https://t.me/+Oki8IRbVXVlmNTQ0",
+  "telegram_users": null,
+  "twitter": "https://x.com/heyAura",
+  "twitter_followers": null,
+  "watchers": 9356
+ },
  "aeon-2": {
   "categories": [
    "Artificial Intelligence (AI)",
@@ -247,7 +225,7 @@
   ],
   "discord": "https://discord.gg/aerodrome",
   "explorer": "https://basescan.org/token/0x940181a94a35a4569e4529a3cdfb74e38fd98631",
-  "fetched": "2027-01-01T10:26:06.673703+00:00",
+  "fetched": "2027-01-02T10:40:44.535028+00:00",
   "genesis": null,
   "github": "https://github.com/aerodrome-finance",
   "homepage": "https://aerodrome.finance/",
@@ -255,13 +233,13 @@
    "base"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/aerodromefi",
   "twitter_followers": null,
-  "watchers": 87185
+  "watchers": 87184
  },
  "aethir": {
   "categories": [
@@ -440,16 +418,16 @@
    "BYDFi",
    "Biconomy.com",
    "Binance",
-   "Binance US",
    "BingX",
    "Bit2Me",
    "BitKan",
    "Bitkub",
    "Bitlo",
    "Bitrue",
-   "Bittime"
+   "Bittime",
+   "Bitunix"
   ],
-  "cex_count": 39,
+  "cex_count": 38,
   "chat": null,
   "commits_4w": null,
   "description": "AIXBT is an AI agent and driven crypto market intelligence platform designed to provide token holders with a strategic edge in the rapidly evolving crypto space. Leveraging advanced narrative detection and alpha-focused analysis, AIXBT automates the process of tracking and interpreting market trends, helping users gain actionable insights. This project emphasizes integrating various data sources and platforms for comprehensive analysis and decision-making.",
@@ -463,7 +441,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x4f9fd6be4a90f2620860d680c0d4d5fb53d1a825",
-  "fetched": "2027-01-01T10:27:09.965921+00:00",
+  "fetched": "2027-01-02T10:41:54.244500+00:00",
   "genesis": null,
   "github": "https://github.com/aixbt",
   "homepage": "https://aixbt.tech",
@@ -479,7 +457,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/aixbt_agent",
   "twitter_followers": null,
-  "watchers": 38420
+  "watchers": 38419
  },
  "altura": {
   "categories": [
@@ -732,6 +710,57 @@
   "twitter": "https://x.com/WithAutonomi",
   "twitter_followers": null,
   "watchers": 845
+ },
+ "avantis": {
+  "categories": [
+   "Decentralized Finance (DeFi)",
+   "Derivatives",
+   "Perpetuals",
+   "Base Ecosystem",
+   "Binance HODLer Airdrops",
+   "Binance Alpha Spotlight",
+   "Made in USA",
+   "Base Native"
+  ],
+  "cex": [
+   "Aero Slipstream (Base)",
+   "Biconomy.com",
+   "Binance",
+   "Binance US",
+   "BitKan",
+   "Bitget",
+   "Bithumb",
+   "Bitkub",
+   "Bitrue",
+   "Bitstamp by Robinhood",
+   "Bitunix",
+   "Bitvavo"
+  ],
+  "cex_count": 43,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Veranta is the largest RWA perps DEX in DeFi, built on and backed by Base. Veranta allows users to trade crypto and real-world assets (RWAs), including FX, commodities, indices, and equities. Backed by Pantera and Coinbase, Veranta is the largest DEX on Base by volumes, and brings institutional-grade products to DeFi, letting users trade with up to 500x leverage in a transparent, permissionless environment.\n\nVeranta is best known for Upside Perps - a first-of-its-kind primitive where traders only pay fees if they profit. They've also brought leveraged RWAs onchain. ",
+  "dex": [
+   "Aerodrome SlipStream",
+   "Uniswap V3 (Base)"
+  ],
+  "discord": "https://discord.gg/veranta",
+  "explorer": "https://basescan.org/token/0x696F9436B67233384889472Cd7cD58A6fB5DF4f1",
+  "fetched": "2027-01-02T10:44:26.778225+00:00",
+  "genesis": null,
+  "github": "https://github.com/Avantis-Labs/avantis_trader_sdk",
+  "homepage": "https://www.veranta.xyz",
+  "platforms": [
+   "base"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/verantaxyz",
+  "twitter_followers": null,
+  "watchers": 16830
  },
  "banana-gun": {
   "categories": [
@@ -1049,7 +1078,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0xcb1592591996765Ec0eFc1f92599A19767ee5ffA",
-  "fetched": "2027-01-01T10:29:32.537575+00:00",
+  "fetched": "2027-01-02T10:42:04.250386+00:00",
   "genesis": null,
   "github": "https://github.com/bio-xyz",
   "homepage": "https://www.bio.xyz/",
@@ -1060,13 +1089,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": "https://t.me/bio_protocol",
   "telegram_users": null,
   "twitter": "https://x.com/bioprotocol",
   "twitter_followers": null,
-  "watchers": 17164
+  "watchers": 17167
  },
  "bluzelle": {
   "categories": [
@@ -1223,7 +1252,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x72eff1574f9042adaea5a9832a182735fcd97777#transactions",
-  "fetched": "2026-12-31T16:52:22.286836+00:00",
+  "fetched": "2027-01-02T10:40:47.734315+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://flap.sh/bnb/0x72EfF1574f9042ADaeA5A9832A182735fcD97777",
@@ -1231,7 +1260,7 @@
    "binance-smart-chain"
   ],
   "reddit": null,
-  "sentiment_up": null,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/LuckySheep2027",
   "telegram_users": null,
@@ -1471,7 +1500,7 @@
   "dex": [],
   "discord": null,
   "explorer": "https://taostats.io/subnets/64/chart",
-  "fetched": "2027-01-01T02:50:16.466656+00:00",
+  "fetched": "2027-01-02T10:45:33.366328+00:00",
   "genesis": null,
   "github": "https://github.com/rayonlabs/chutes",
   "homepage": "https://chutes.ai/",
@@ -1485,7 +1514,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/chutes_ai",
   "twitter_followers": null,
-  "watchers": 2145
+  "watchers": 2151
  },
  "claudia-2": {
   "categories": [
@@ -1970,7 +1999,7 @@
   ],
   "discord": null,
   "explorer": "https://basescan.org/token/0x23a2847d772803f9efc64b4277b782b06296fe51",
-  "fetched": "2027-01-01T02:48:58.428999+00:00",
+  "fetched": "2027-01-02T10:40:35.034549+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://usedot.xyz",
@@ -1984,7 +2013,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/usedotai",
   "twitter_followers": null,
-  "watchers": 559
+  "watchers": 564
  },
  "doublezero": {
   "categories": [
@@ -2292,67 +2321,6 @@
   "twitter": "https://x.com/fegtoken",
   "twitter_followers": null,
   "watchers": 54900
- },
- "flock-2": {
-  "categories": [
-   "Artificial Intelligence (AI)",
-   "BNB Chain Ecosystem",
-   "Solana Ecosystem",
-   "Ethereum Ecosystem",
-   "Base Ecosystem",
-   "AI Applications",
-   "Binance Alpha Spotlight",
-   "HyperEVM Ecosystem",
-   "x402 Ecosystem",
-   "Base Native",
-   "Robinhood Ecosystem"
-  ],
-  "cex": [
-   "Biconomy.com",
-   "BingX",
-   "BitKan",
-   "Bitget",
-   "Bithumb",
-   "Bitkub",
-   "Bitrue",
-   "Bitvavo",
-   "BloFin",
-   "Bybit",
-   "Coinbase Exchange",
-   "Gate"
-  ],
-  "cex_count": 23,
-  "chat": "https://flock-io.medium.com/",
-  "commits_4w": null,
-  "description": "FLock.io is a decentralised AI model training and validation network. It breaks down the walled gardens of model creation and development from the few tech companies by making compute, data contribution, and training composable. The team consists of cutting-edge researchers, including several CS PhDs from the University of Oxford. It is backed by leading investors: DCG, Lightspeed Faction, Volt, Tagus, OKX Ventures, etc.",
-  "dex": [
-   "Aerodrome (Base)",
-   "Pancakeswap Infinity CLMM (BSC)",
-   "Raydium (CLMM)",
-   "Uniswap V3 (Base)",
-   "Uniswap V4 (Ethereum)",
-   "Uniswap V4 (Robinhood)"
-  ],
-  "discord": null,
-  "explorer": "https://basescan.org/token/0x5aB3D4c385B400F3aBB49e80DE2fAF6a88A7B691",
-  "fetched": "2026-12-30T09:03:57.090816+00:00",
-  "genesis": null,
-  "github": "https://github.com/FLock-io",
-  "homepage": "https://flock.io/",
-  "platforms": [
-   "base",
-   "binance-smart-chain",
-   "ethereum",
-   "hyperevm"
-  ],
-  "reddit": null,
-  "sentiment_up": 100.0,
-  "stars": null,
-  "telegram": "https://t.me/flock_io_community",
-  "telegram_users": null,
-  "twitter": "https://x.com/flock_io",
-  "twitter_followers": null,
-  "watchers": 5168
  },
  "forta": {
   "categories": [
@@ -2941,7 +2909,7 @@
    "Coinbase Exchange",
    "Gate"
   ],
-  "cex_count": 20,
+  "cex_count": 21,
   "chat": null,
   "commits_4w": null,
   "description": "Impossible Cloud Network (ICN) is a decentralized infrastructure protocol that provides enterprise-grade cloud services including storage, compute, and networking. Built as a multi-service DePIN platform, ICN enables hardware providers to contribute resources and service providers to access them using the native token ICNT. The network supports real-world enterprise use cases and is designed to offer high performance, security, and censorship resistance. ICNT is used for collateral by node operators, access to resources by service providers, and staking by the community to secure and participate in the protocol.",
@@ -2952,7 +2920,7 @@
   ],
   "discord": "https://discord.com/invite/icn-protocol",
   "explorer": "https://etherscan.io/token/0xe5e0b73380181273abCfD88695F52C4D0C825661",
-  "fetched": "2027-01-01T01:14:01.991287+00:00",
+  "fetched": "2027-01-02T10:44:23.571010+00:00",
   "genesis": null,
   "github": "https://github.com/ICN-Protocol",
   "homepage": "https://www.icn.global/",
@@ -2961,13 +2929,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/ICN_Protocol",
   "telegram_users": null,
   "twitter": "https://x.com/ICN_Protocol",
   "twitter_followers": null,
-  "watchers": 2642
+  "watchers": 2643
  },
  "intuition": {
   "categories": [
@@ -3090,7 +3058,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/1zJX5gRnjLgmTpq5sVwkq69mNDQkCemqoasyjaPW6jm",
-  "fetched": "2027-01-01T02:49:05.065592+00:00",
+  "fetched": "2027-01-02T10:42:00.945799+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://www.kled.ai/",
@@ -3098,13 +3066,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 33.33,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/useKled",
   "twitter_followers": null,
-  "watchers": 2020
+  "watchers": 2021
  },
  "knots": {
   "categories": [
@@ -3256,7 +3224,7 @@
   ],
   "discord": null,
   "explorer": "https://etherscan.io/token/0x6033f7f88332b8db6ad452b7c6d5bb643990ae3f",
-  "fetched": "2027-01-01T10:29:38.914685+00:00",
+  "fetched": "2027-01-02T10:43:10.654229+00:00",
   "genesis": null,
   "github": "https://github.com/LiskHQ/lisk-sdk",
   "homepage": "https://lisk.com",
@@ -3273,7 +3241,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/Lisk",
   "twitter_followers": null,
-  "watchers": 30364
+  "watchers": 30367
  },
  "magic": {
   "categories": [
@@ -3552,6 +3520,65 @@
   "twitter": "https://x.com/mvlchain",
   "twitter_followers": null,
   "watchers": 2975
+ },
+ "matrixdock-gold": {
+  "categories": [
+   "Tokenized Assets",
+   "Tokenized Gold",
+   "Solana Ecosystem",
+   "Polygon Ecosystem",
+   "Ethereum Ecosystem",
+   "Sui Ecosystem",
+   "Real World Assets (RWA)",
+   "Tron Ecosystem",
+   "Tokenized Commodities",
+   "Stellar Ecosystem",
+   "Hyperliquid Ecosystem",
+   "HyperEVM Ecosystem",
+   "Plume Network Ecosystem",
+   "HashKey Chain Ecosystem",
+   "Matrixdock Ecosystem",
+   "Arc Ecosystem"
+  ],
+  "cex": [
+   "Aquarius",
+   "Bluefin",
+   "KuCoin",
+   "Momentum",
+   "Rooster Protocol"
+  ],
+  "cex_count": 5,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Matrixdock Gold token XAUm is an ERC-20 and BEP-20 token backed 1:1 by 1 troy ounce of fine weight, high-grade gold certified by the LBMA (London Bullion Market Association). Each token represents physical gold securely stored in reputable, high-security vaults. The total supply of XAUm will always match the underlying gold holdings, ensuring transparency and trustworthiness for investors and users.",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Raydium (CLMM)",
+   "Sushiswap V3 (Stellar)",
+   "Uniswap V3 (Arc)",
+   "Uniswap V3 (Ethereum)",
+   "Uniswap V4 (Arc)"
+  ],
+  "discord": null,
+  "explorer": "https://etherscan.io/token/0x2103E845C5E135493Bb6c2A4f0B8651956eA8682",
+  "fetched": "2027-01-02T10:43:17.168786+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.matrixdock.com/xaum",
+  "platforms": [
+   "arc",
+   "binance-smart-chain",
+   "ethereum",
+   "hashkey-chain"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/matrixdock",
+  "twitter_followers": null,
+  "watchers": 988
  },
  "merlin-chain": {
   "categories": [
@@ -3895,13 +3922,13 @@
    "Bithumb",
    "Bitvavo",
    "BtcTurk | Kripto",
-   "Coinone",
    "Gate",
    "HTX",
    "KCEX",
-   "Kraken"
+   "Kraken",
+   "KuCoin"
   ],
-  "cex_count": 19,
+  "cex_count": 18,
   "chat": "https://medium.com/@Nillion_Network",
   "commits_4w": null,
   "description": "Nillion is a decentralized network for Encrypted Markets. Instead of broadcasting an instruction before it executes, a user seals it to a condition and posts it onchain, where it stays unreadable, to other traders, to agents, and to the network itself, until that condition is met. At that moment a threshold of independent nodes unlocks it and it executes automatically. Covenants is the primitive that makes this possible, bringing privacy to the parts of a market that have always run in the open: the order, the strategy, and the logic behind them.\n\n$NIL is the native utility token of the network that is used for:\n\n* Protocol fees for creating and resolving Covenants\n* Staking to operate a node and secure the network\n* Rewards paid to nodes that monitor conditions and settle results\n\n\nCovenants is the protocol powering Encrypted Markets:\n\n* Condition-gated instructions sealed onchain, revealed and executed only when live data feeds meet the condition\n\n\n$NIL also enables access to Nillion's established privacy infrastructure:\n\n* nilDB: an encrypted database with data split across multiple nodes, where calculations can still be performed on data while in encrypted form\n* nilAI: AI-focused privacy technologies including AI Virtual Machine (AIVM), nada-AI, and nilTEE",
@@ -3910,7 +3937,7 @@
   ],
   "discord": "https://discord.gg/nillionnetwork",
   "explorer": "https://etherscan.io/token/0x7cf9a80db3b29ee8efe3710aadb7b95270572d47",
-  "fetched": "2026-12-31T02:45:59.870109+00:00",
+  "fetched": "2027-01-02T10:44:30.060094+00:00",
   "genesis": null,
   "github": "https://github.com/NillionNetwork",
   "homepage": "https://nillion.com/",
@@ -3918,13 +3945,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 100.0,
+  "sentiment_up": null,
   "stars": null,
   "telegram": "https://t.me/nillionnetwork",
   "telegram_users": null,
   "twitter": "https://x.com/nillion",
   "twitter_followers": null,
-  "watchers": 8358
+  "watchers": 8357
  },
  "ninja-squad": {
   "categories": [
@@ -4026,7 +4053,7 @@
   ],
   "discord": "https://discord.com/invite/nosana-ai",
   "explorer": "https://explorer.solana.com/address/nosxbvoacttydlvky6csb4ac8jcdqkkaawytx2zmoo7",
-  "fetched": "2027-01-01T01:12:42.516789+00:00",
+  "fetched": "2027-01-02T10:44:20.420664+00:00",
   "genesis": null,
   "github": "https://github.com/nosana-ci",
   "homepage": "https://nosana.io/",
@@ -4034,13 +4061,13 @@
    "solana"
   ],
   "reddit": null,
-  "sentiment_up": 0.0,
+  "sentiment_up": 100.0,
   "stars": null,
   "telegram": "https://t.me/NosanaCI",
   "telegram_users": null,
   "twitter": "https://x.com/nosana_ai",
   "twitter_followers": null,
-  "watchers": 26470
+  "watchers": 26467
  },
  "notcoin": {
   "categories": [
@@ -4293,6 +4320,52 @@
   "twitter": "https://x.com/OVRtheReality",
   "twitter_followers": null,
   "watchers": 114962
+ },
+ "perle": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Infrastructure",
+   "Solana Ecosystem",
+   "Binance Alpha Spotlight"
+  ],
+  "cex": [
+   "Bitget",
+   "Bithumb",
+   "BloFin",
+   "Coinbase Exchange",
+   "Crypto.com Exchange",
+   "DigiFinex",
+   "Gate",
+   "Hibt",
+   "KCEX",
+   "LBank",
+   "MEXC",
+   "Toobit"
+  ],
+  "cex_count": 14,
+  "chat": null,
+  "commits_4w": null,
+  "description": "Perle Labs is a web3-powered AI platform on Solana that connects verified experts with enterprises and research teams to train and improve AI models. Professionals, researchers, and domain specialists earn rewards and build on-chain reputations by completing high-quality data annotation and validation tasks.  \n\nPain points the project addresses includes:  \n\nHuman Data Bottlenecks: Continuous need for high-volume, high-quality data annotation, evaluation, and RLHF, but existing pipelines lack scalability. \n\nLow-Quality Feedback: Reliance on generic labor pools without domain expertise, leading to noisy signals and degraded AI accuracy. \n\nLack of Verifiability: Opaque processes without audit trails for contributor performance and quality. ",
+  "dex": [
+   "Raydium (CLMM)"
+  ],
+  "discord": "https://discord.com/invite/joinperle",
+  "explorer": "https://solscan.io/token/PERLEQKUNUp1dgFZ8EvyXHdN9d6ZQqfGxALDvfs6pDs",
+  "fetched": "2027-01-02T10:40:41.346198+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.perle.xyz/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 66.67,
+  "stars": null,
+  "telegram": "https://t.me/perlelabs",
+  "telegram_users": null,
+  "twitter": "https://x.com/PerleLabs",
+  "twitter_followers": null,
+  "watchers": 1501
  },
  "pinlink": {
   "categories": [
@@ -5286,12 +5359,12 @@
    "BingX",
    "BitKan",
    "Bitget",
-   "Bitkub",
    "Bitlo",
    "Bitrue",
-   "Bittime"
+   "Bittime",
+   "Bitunix"
   ],
-  "cex_count": 37,
+  "cex_count": 36,
   "chat": null,
   "commits_4w": null,
   "description": "SSV promotes decentralization, security, and liveness across the Ethereum consensus layer and forms the foundation of SSV.network \u2013 a fully decentralized and robust ETH staking network. Using the network will be open and simple for anyone who wants to run an Ethereum validator; from DIY users all the way to staking pools and big institutional staking services. This applies to using the network both as a user or a service provider; regardless of staking configuration, as long as duties are properly executed, anyone is eligible to provide service and reap rewards for doing so. ",
@@ -5301,7 +5374,7 @@
   ],
   "discord": "https://discord.com/invite/eDXSP9R",
   "explorer": "https://etherscan.io/token/0x9d65ff81a3c488d585bbfb0bfe3c7707c7917f54",
-  "fetched": "2027-01-01T02:05:48.160036+00:00",
+  "fetched": "2027-01-02T10:42:07.464631+00:00",
   "genesis": null,
   "github": "https://github.com/ssvlabs",
   "homepage": "https://ssv.network/",
@@ -5309,13 +5382,13 @@
    "ethereum"
   ],
   "reddit": null,
-  "sentiment_up": 66.67,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/ssv_network",
   "twitter_followers": null,
-  "watchers": 10237
+  "watchers": 10240
  },
  "starpower": {
   "categories": [
@@ -5356,6 +5429,51 @@
   "twitter": "https://x.com/starpowerworld",
   "twitter_followers": null,
   "watchers": 427
+ },
+ "stonk-3": {
+  "categories": [
+   "Solana Ecosystem",
+   "Launchpad"
+  ],
+  "cex": [
+   "BingX",
+   "BloFin",
+   "Crypto.com Exchange",
+   "Gate",
+   "KCEX",
+   "LBank",
+   "Manifest",
+   "Poloniex"
+  ],
+  "cex_count": 8,
+  "chat": null,
+  "commits_4w": null,
+  "description": "",
+  "dex": [
+   "Meteora",
+   "Meteora DAMM V2",
+   "Meteora DLMM Pro",
+   "Orca",
+   "Raydium",
+   "Raydium (CLMM)"
+  ],
+  "discord": null,
+  "explorer": "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+  "fetched": "2027-01-02T10:45:36.556332+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://www.stonkfun.xyz/",
+  "platforms": [
+   "solana"
+  ],
+  "reddit": null,
+  "sentiment_up": 100.0,
+  "stars": null,
+  "telegram": "https://t.me/StonkFunXyz",
+  "telegram_users": null,
+  "twitter": "https://x.com/LaunchOnSF",
+  "twitter_followers": null,
+  "watchers": 7359
  },
  "stp-network": {
   "categories": [
@@ -5525,7 +5643,7 @@
   ],
   "discord": "https://discord.gg/GU22h2utj6",
   "explorer": "https://etherscan.io/token/0x19062190b1925b5b6689d7073fdfc8c2976ef8cb",
-  "fetched": "2027-01-01T02:49:01.659802+00:00",
+  "fetched": "2027-01-02T10:43:13.878795+00:00",
   "genesis": null,
   "github": "https://github.com/ethersphere",
   "homepage": "https://ethswarm.org/",
@@ -5534,13 +5652,13 @@
    "xdai"
   ],
   "reddit": "https://www.reddit.com/r/ethswarm/",
-  "sentiment_up": null,
+  "sentiment_up": 0.0,
   "stars": null,
   "telegram": null,
   "telegram_users": null,
   "twitter": "https://x.com/ethswarm",
   "twitter_followers": null,
-  "watchers": 4062
+  "watchers": 4061
  },
  "swftcoin": {
   "categories": [
@@ -5692,7 +5810,7 @@
   ],
   "discord": null,
   "explorer": "https://bscscan.com/token/0x86Bb94DdD16Efc8bc58e6b056e8df71D9e666429",
-  "fetched": "2026-12-30T09:01:30.941560+00:00",
+  "fetched": "2027-01-02T10:41:50.980406+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://testtoken.vip/",
@@ -5706,7 +5824,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/TestonBSC",
   "twitter_followers": null,
-  "watchers": 3156
+  "watchers": 3158
  },
  "the-innovation-game": {
   "categories": [
@@ -5901,7 +6019,7 @@
   ],
   "discord": null,
   "explorer": "https://solscan.io/token/J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
-  "fetched": "2027-01-01T02:47:48.666420+00:00",
+  "fetched": "2027-01-02T10:41:57.432911+00:00",
   "genesis": null,
   "github": null,
   "homepage": "https://triplet.site/",
@@ -5915,7 +6033,7 @@
   "telegram_users": null,
   "twitter": "https://x.com/TripleTonpump",
   "twitter_followers": null,
-  "watchers": 504
+  "watchers": 506
  },
  "unit-00-rei": {
   "categories": [
@@ -6469,5 +6587,62 @@
   "twitter": "https://x.com/Zebec_HQ",
   "twitter_followers": null,
   "watchers": 21702
+ },
+ "zentry": {
+  "categories": [
+   "Artificial Intelligence (AI)",
+   "Infrastructure",
+   "BNB Chain Ecosystem",
+   "Play To Earn",
+   "Ethereum Ecosystem",
+   "Animoca Brands Portfolio",
+   "Base Ecosystem",
+   "DWF Labs Portfolio",
+   "Ronin Ecosystem",
+   "Coinbase Ventures Portfolio",
+   "DeFiance Capital Portfolio",
+   "Pantera Capital Portfolio",
+   "YZi Labs (Prev. Binance Labs) Portfolio",
+   "Binance Alpha Spotlight",
+   "Base Native"
+  ],
+  "cex": [
+   "Bitkub",
+   "Bybit",
+   "Gate",
+   "Hibt",
+   "Mudrex",
+   "OKX",
+   "Ourbit",
+   "Toobit"
+  ],
+  "cex_count": 8,
+  "chat": "https://medium.com/zentry",
+  "commits_4w": null,
+  "description": "Zentry is building the Human-Agentic Operating System\u2014a next-gen AI + crypto infrastructure where human life fuels AI, and AI in turn amplifies human potential. Through its tri-layer stack (zApp, zAI, zData), Zentry transforms everyday activity into structured data, trains intelligent agents, and powers a new user-owned economy. It's not just tech\u2014it\u2019s a platform for civilization-scale co-evolution between people and machines.",
+  "dex": [
+   "PancakeSwap V3 (BSC)",
+   "Uniswap V2 (Ethereum)"
+  ],
+  "discord": "https://discord.gg/zentryofficial",
+  "explorer": "https://etherscan.io/token/0xdbb7a34bf10169d6d2d0d02a6cbb436cf4381bfa",
+  "fetched": "2027-01-02T10:39:31.824143+00:00",
+  "genesis": null,
+  "github": null,
+  "homepage": "https://zentry.com",
+  "platforms": [
+   "base",
+   "binance-smart-chain",
+   "ethereum",
+   "ronin"
+  ],
+  "reddit": null,
+  "sentiment_up": null,
+  "stars": null,
+  "telegram": null,
+  "telegram_users": null,
+  "twitter": "https://x.com/zentry",
+  "twitter_followers": null,
+  "watchers": 4402
  }
 }
